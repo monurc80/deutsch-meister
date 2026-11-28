@@ -6,7 +6,7 @@ window.EXTRA11_WORDS=[
 {"word":"der Kleiderbügel","tr":"elbise askısı","level":"A1.1","example":"Der Kleiderbügel hängt im Schrank.","progressId":"vocab_repl_20261128_01"},
 {"word":"die Rechnung","tr":"hesap, fatura","level":"A1.2","example":"Kann ich bitte die Rechnung haben?"},
 {"word":"die Öffnungszeiten","tr":"açılış saatleri","level":"A1.2","example":"Wie sind Ihre Öffnungszeiten?"},
-{"word":"der Eingang","tr":"giriş","level":"A1.2","example":"Der Eingang befindet sich links."},
+{"word":"der Eingang","tr":"giriş","level":"A1.2","example":"Bitte benutzen Sie den Eingang auf der Rückseite."},
 {"word":"die Verspätung","tr":"gecikme","level":"A1.2","example":"Wegen einer Verspätung kommt der Zug später."},
 {"word":"die Umgebung","tr":"çevre, civar","level":"A2.1","example":"Die Umgebung ist sehr ruhig."},
 {"word":"die Voraussetzung","tr":"ön koşul","level":"A2.1","example":"Gute Deutschkenntnisse sind eine wichtige Voraussetzung."},
