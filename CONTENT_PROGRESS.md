@@ -430,3 +430,15 @@ Kalıp kaynaklarında 962 kayıt ve 962 benzersiz ifade bulunur. Tekrarlar temiz
 - A1.1 `die Türklingel` için aynı kökü gereksiz yere tekrarlayan örnek, zilin konumunu gösteren doğal bir cümleyle değiştirildi. Mevcut `progressId` aynen korundu.
 - Üç düzeltmede de kayıt sayısı, sıra, seviye ve ilerleme kimliği korundu; yeni kelime eklenmedi ve mevcut kullanıcı ilerleme verisi dönüştürülmedi.
 - İlgili kelime dosyalarının JavaScript/JSON yapısı, değişen kayıtlar ve HTML–Service Worker varlık sürümü eşleşmesi doğrulandı. Tarayıcı ve gerçek Supabase oturumuyla uçtan uca test yapılmadı.
+
+
+## 28 Kasım — A1–A2 kelime anlamı ve örnek cümle tutarlılığı
+
+- 603 A1–A2 kelime kaydında alan, seviye, aynı alt seviyede tekrar ve örnek cümle kontrolleri yeniden çalıştırıldı. Kayıt sayısı ve sıralama korunarak yedi içerik düzeltmesi yapıldı.
+- A2.2 `die Versorgung` karşılığı, su sağlama bağlamına uygun olarak `tedarik, sağlama`; `die Beschädigung` karşılığı ise eylem değil sonuç bildirecek şekilde `hasar, zarar` yapıldı.
+- A1.2 `die Strecke` örneği, güzergâhın kendisine süre yükleyen hatalı yapıdan çıkarılıp `Die Strecke zum Bahnhof ist kurz.` olarak düzeltildi.
+- A2.2 `die Überzeugung` için doğal Almanca `Meiner Überzeugung nach ist Bildung sehr wichtig.` kullanıldı.
+- A2.1 `die Öffnungszeit` örneğinde tekil başlık ile çoğul örnek uyumsuzluğu giderildi; müze saatlerini anlatan tekil cümle kullanıldı.
+- A2.2 `die Teilnahme` örneği, A2.1 bankasındaki birebir aynı örnekten ayrıştırılarak etkinlik ve ön kayıt bağlamına taşındı. A1.2 `der Eingang` örneği de daha işlevsel bir yönlendirme cümlesiyle çeşitlendirildi.
+- Yalnızca yedi kelime kaydının `tr`/`example` alanları değiştirildi. Tüm kelime başlıkları, seviyeler, kayıt sırası, dizilerin uzunluğu ve otomatik ilerleme kimliklerinin dayandığı konumlar korundu. Kullanıcı ilerlemesi, tekrar/hata kayıtları ve Supabase şeması değiştirilmedi.
+- JavaScript sözdizimi, JSON dizi ayrıştırma, hedef kayıtların tekilliği, alan dışı değişiklik olmaması, sıra/sayı korunumu ve HTML–Service Worker varlık sürümü eşleşmesi commit öncesinde doğrulandı. Gerçek tarayıcı, mobil cihaz ve Supabase oturumuyla uçtan uca test yapılmadı.
