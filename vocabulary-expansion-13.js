@@ -8,7 +8,7 @@ window.EXTRA13_WORDS=[
 {"word":"das Wartezimmer","tr":"bekleme odası","level":"A1.2","example":"Nehmen Sie bitte im Wartezimmer Platz."},
 {"word":"die Untersuchung","tr":"muayene, inceleme","level":"A2.1","example":"Die Untersuchung dauert zehn Minuten."},
 {"word":"der Stundenplan","tr":"ders programı","level":"A2.1","example":"Unser Stundenplan ist online."},
-{"word":"die Öffnungszeit","tr":"açılış saati","level":"A2.1","example":"Die Öffnungszeiten stehen an der Tür."},
+{"word":"die Öffnungszeit","tr":"açılış saati","level":"A2.1","example":"Die Öffnungszeit des Museums ist von neun bis siebzehn Uhr."},
 {"word":"die Bestätigung","tr":"onay, teyit","level":"A2.2","example":"Sie erhalten eine Bestätigung per E-Mail."},
 {"word":"die Kündigung","tr":"fesih, iptal bildirimi","level":"A2.2","example":"Die Kündigung muss schriftlich erfolgen."}
 ];
