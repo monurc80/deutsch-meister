@@ -409,3 +409,15 @@ Kalıp kaynaklarında 962 kayıt ve 962 benzersiz ifade bulunur. Tekrarlar temiz
 - Yalnızca beş `example` alanı değiştirildi. Kalıp kimlikleri, başlıkları, Türkçe karşılıkları, seviyeleri, indeksleri, kayıt sayıları ve sıraları korundu; kullanıcı ilerlemesi, hata/tekrar kayıtları ve Supabase şeması değiştirilmedi.
 - Veri dosyası sürümleri phrase-expansion-3 v2→v3, phrase-expansion-4 v1→v2 ve phrase-expansion-6 v1→v2; çevrimdışı kabuk önbelleği v35→v36 güncellendi.
 - Doğrulama: değiştirilen üç bankanın kayıt sayısı/sırası ve değişmeyen alanları; hedef kimliklerin tekilliği; JSON ve JavaScript sözdizimi; ana HTML klasik inline script sözdizimi; HTML–Service Worker varlık sürümü eşleşmesi ve önbellek adı kontrol edildi. Gerçek tarayıcı, mobil cihaz, ses ve Supabase oturumuyla uçtan uca test yapılmadı.
+
+
+## 28 Kasım A1–A2 kalıp çevirisi ve kullanım doğallığı
+
+- A1.1 `Ich bin gleich da.` karşılığı, yakın gelecek anlamını daha doğru vermesi için `Az sonra oradayım.` olarak düzeltildi.
+- A1.2 `Das passt mir gut.` karşılığı `Bu bana uyuyor.` yapıldı; giysi bedeni ve uygunluk bağlamında doğal Türkçe kullanıldı.
+- A1.2 `Einmal hin und zurück.` karşılığı, bilet gişesindeki doğal isteği yansıtacak biçimde `Bir gidiş-dönüş bilet, lütfen.` olarak düzeltildi.
+- A2.1 `Ich bin gleich bei dir.` karşılığı, örnekteki iki dakikalık bekleme bağlamına uygun olarak `Hemen yanına geliyorum.` yapıldı.
+- A2.1 `Die Unterlagen sind noch nicht vollständig.` karşılığı `Evraklar henüz tamam değil.` olarak sadeleştirildi.
+- Beş düzeltmede de kalıp kimlikleri, Almanca ifadeler, örnekler, seviye ve kayıt sırası korundu; yalnızca Türkçe karşılıklar değiştirildi.
+- İlgili üç içerik dosyası yeniden ayrıştırıldı; kayıt sayıları ve benzersiz kimlikler korundu.
+- HTML ve Service Worker içerik sürümleri eşitlendi; önbellek kabuğu v36'dan v37'ye yükseltildi.
