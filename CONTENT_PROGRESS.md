@@ -1,29 +1,31 @@
 # Deutsch Meister — İçerik İlerleme Kaydı
 
-Son kontrol: 28 Kasım 2026
+Son kontrol: 29 Kasım 2026
 
 ## Hedefler ve mevcut durum
 
 | İçerik | Hedef | Mevcut | İlerleme | Kalan |
 |---|---:|---:|---:|---:|
-| Benzersiz kelime başlıkları | 5.200 | 1.814 | %34,9 | 3.386 |
+| Benzersiz kelime başlıkları (seviyeler arası tekrarlar çıkarılmış) | 5.200 | 2.024 | %38,9 | 3.176 |
 | Benzersiz kalıp / ifade | 1.400 | 962 | %68,7 | 438 |
 
 ### Kelimeler — alt seviyelere göre
 
-| Alt seviye | Erişilebilir kelime |
-|---|---:|
-| A1.1 | 378 |
-| A1.2 | 264 |
-| A2.1 | 213 |
-| A2.2 | 220 |
-| B1.1 | 180 |
-| B1.2 | 169 |
-| B2.1 | 185 |
-| B2.2 | 205 |
-| **Toplam** | **1.814** |
+Global benzersiz başlık sayısı, artikelden bağımsız normalize edilerek tüm seviyelerde tekrar eden başlıklar tek kez sayılarak hesaplanır. A1–A2 içinde bu yöntemle **1.289** benzersiz başlık vardır. Aşağıdaki tablo ise uygulamadaki ayrı seviye öğrenme kartlarını gösterir; aynı başlık farklı seviyelerde tekrar edebilir.
 
-Kelime bankalarında 1.733 kaynak kaydı bulunur. KAPITEL5 listesindeki 105 kayıt da korunur; uygulamanın mevcut birleştirme ve tekrar ayıklama mantığıyla toplam erişilebilir kelime sayısı 1.814'tür.
+| Alt seviye | Erişilebilir kart |
+|---|---:|
+| A1.1 | 420 |
+| A1.2 | 325 |
+| A2.1 | 287 |
+| A2.2 | 296 |
+| B1.1 | 198 |
+| B1.2 | 193 |
+| B2.1 | 212 |
+| B2.2 | 223 |
+| **Toplam** | **2.154** |
+
+DB içinde 2.128 kaynak kelime kaydı ve KAPITEL5 listesinde 105 kayıt bulunur. Uygulamanın aynı alt seviyedeki tekrarları tekilleştirme kuralıyla 2.154 erişilebilir seviye kartı oluşur. Hedef takibinde seviyeler arası tekrarlar da çıkarılır; bu yöntemle global benzersiz başlık sayısı 2.024, A1–A2 global benzersiz başlık sayısı 1.289'dur.
 
 ### Kalıplar — alt seviyelere göre
 
@@ -442,3 +444,15 @@ Kalıp kaynaklarında 962 kayıt ve 962 benzersiz ifade bulunur. Tekrarlar temiz
 - A2.2 `die Teilnahme` örneği, A2.1 bankasındaki birebir aynı örnekten ayrıştırılarak etkinlik ve ön kayıt bağlamına taşındı. A1.2 `der Eingang` örneği de daha işlevsel bir yönlendirme cümlesiyle çeşitlendirildi.
 - Yalnızca yedi kelime kaydının `tr`/`example` alanları değiştirildi. Tüm kelime başlıkları, seviyeler, kayıt sırası, dizilerin uzunluğu ve otomatik ilerleme kimliklerinin dayandığı konumlar korundu. Kullanıcı ilerlemesi, tekrar/hata kayıtları ve Supabase şeması değiştirilmedi.
 - JavaScript sözdizimi, JSON dizi ayrıştırma, hedef kayıtların tekilliği, alan dışı değişiklik olmaması, sıra/sayı korunumu ve HTML–Service Worker varlık sürümü eşleşmesi commit öncesinde doğrulandı. Gerçek tarayıcı, mobil cihaz ve Supabase oturumuyla uçtan uca test yapılmadı.
+
+
+## 29 Kasım — A1–A2 için 50 yeni benzersiz kelime
+
+- Yeni paket `vocabulary-expansion-17.js` içine 50 kelime eklendi: A1.1 12, A1.2 13, A2.1 13, A2.2 12.
+- Temalar: mutfak ve ev araçları; giyim ve kişisel bakım; ev elektriği ve alışveriş; atık ayrıştırma ve çamaşır işleri.
+- Her kayıtta Almanca başlık (isimlerde artikel), Türkçe anlam, seviyeye uygun Almanca örnek cümle, sözlük/çoğul bilgisi ve tema alanı bulunur. Sayılmayan topluluk adlarında çoğul kullanılmadığı açıkça belirtilir.
+- Yeni 50 başlık, mevcut `WORDS`, Kapitel 5, B1/B2 eski bankası ve `vocabulary-expansion-1..16` dosyalarının tamamına karşı artikelden bağımsız başlık normalizasyonuyla kontrol edildi; hiçbir başlık tekrarı bulunmadı. Yeni paket kendi içinde de 50/50 benzersizdir.
+- Güncel yüklenen bankalar yeniden sayıldığında, bu tur öncesi global benzersiz başlık sayısı 1.974; A1–A2 global benzersiz başlık sayısı 1.239 olarak bulundu. Eski üst özetin 1.814 sayısı güncel kaynak dosyalarını eksik yansıtıyordu. Bu turdaki net +50 ile global benzersiz başlık 2.024'e, A1–A2 benzersiz başlık 1.289'a yükseldi. 5.200 hedefinde ilerleme %38,9; kalan 3.176.
+- Uygulama içi seviye kartları aynı seviye içinde tekilleştirilir ve farklı seviyelerdeki tekrarları ayrı öğrenme adımı olarak korur. Bu nedenle erişilebilir kart sayısı 2.154; global hedef sayısı bundan ayrıdır.
+- Yeni dosya HTML yükleme zincirine ve Service Worker çevrimdışı varlık listesine eklendi; kabuk önbelleği v39 → v40 yükseltildi. Mevcut kelime sırası, eski `w*` kimlikleri, yerel ilerleme, hata/tekrar kayıtları ve Supabase şeması değiştirilmedi.
+- Doğrulama: 50 kayıt; zorunlu alanlar; A1–A2 seviye dağılımı; örnek cümlede hedef başlık; çoğul/sözlük biçimi alanı; mevcut bankalarla ve kendi içinde tekrar kontrolü; HTML/Service Worker sürüm ve varlık eşleşmesi. Gerçek tarayıcı, mobil cihaz ve Supabase oturumuyla uçtan uca test yapılmadı.
