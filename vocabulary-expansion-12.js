@@ -1,7 +1,7 @@
 // Curated vocabulary expansion: daily life, study, travel and professional communication.
 window.EXTRA12_WORDS=[
 {"word":"der Bürgersteig","tr":"kaldırım","level":"A1.1","example":"Bitte geh auf dem Bürgersteig."},
-{"word":"die Türklingel","tr":"kapı zili","level":"A1.1","example":"Die Türklingel klingelt.","progressId":"vocab_repl_20261128_03"},
+{"word":"die Türklingel","tr":"kapı zili","level":"A1.1","example":"Die Türklingel ist neben der Haustür.","progressId":"vocab_repl_20261128_03"},
 {"word":"die Fernbedienung","tr":"uzaktan kumanda","level":"A1.1","example":"Die Fernbedienung liegt auf dem Sofa.","progressId":"vocab_repl_20261128_04"},
 {"word":"die Zimmerpflanze","tr":"ev bitkisi","level":"A1.1","example":"Die Zimmerpflanze braucht Wasser.","progressId":"vocab_repl_20261128_05"},
 {"word":"die Mülltonne","tr":"çöp konteyneri","level":"A1.1","example":"Die Mülltonne steht vor dem Haus.","progressId":"vocab_repl_20261128_06"},

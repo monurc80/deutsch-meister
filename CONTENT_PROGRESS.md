@@ -421,3 +421,12 @@ Kalıp kaynaklarında 962 kayıt ve 962 benzersiz ifade bulunur. Tekrarlar temiz
 - Beş düzeltmede de kalıp kimlikleri, Almanca ifadeler, örnekler, seviye ve kayıt sırası korundu; yalnızca Türkçe karşılıklar değiştirildi.
 - İlgili üç içerik dosyası yeniden ayrıştırıldı; kayıt sayıları ve benzersiz kimlikler korundu.
 - HTML ve Service Worker içerik sürümleri eşitlendi; önbellek kabuğu v36'dan v37'ye yükseltildi.
+
+
+## 28 Kasım A1–A2 kelime anlamı ve örnek doğallığı
+
+- A1.2 `die Traube` Türkçe karşılığı, Almanca sözcüğün salkım anlamını doğru vermesi için `üzüm salkımı` olarak düzeltildi; örnek cümle meyve kâsesi bağlamına taşındı.
+- A1.2 `die Nuss` karşılığındaki yanıltıcı `ceviz türü` ifadesi kaldırılarak daha kapsayıcı `kabuklu yemiş` kullanıldı.
+- A1.1 `die Türklingel` için aynı kökü gereksiz yere tekrarlayan örnek, zilin konumunu gösteren doğal bir cümleyle değiştirildi. Mevcut `progressId` aynen korundu.
+- Üç düzeltmede de kayıt sayısı, sıra, seviye ve ilerleme kimliği korundu; yeni kelime eklenmedi ve mevcut kullanıcı ilerleme verisi dönüştürülmedi.
+- İlgili kelime dosyalarının JavaScript/JSON yapısı, değişen kayıtlar ve HTML–Service Worker varlık sürümü eşleşmesi doğrulandı. Tarayıcı ve gerçek Supabase oturumuyla uçtan uca test yapılmadı.
