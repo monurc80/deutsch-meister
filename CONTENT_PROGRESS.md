@@ -6,26 +6,26 @@ Son kontrol: 29 Kasım 2026
 
 | İçerik | Hedef | Mevcut | İlerleme | Kalan |
 |---|---:|---:|---:|---:|
-| Benzersiz kelime başlıkları (seviyeler arası tekrarlar çıkarılmış) | 5.200 | 2.544 | %48,9 | 2.656 |
+| Benzersiz kelime başlıkları (seviyeler arası tekrarlar çıkarılmış) | 5.200 | 2.604 | %50,1 | 2.596 |
 | Benzersiz kalıp / ifade | 1.400 | 962 | %68,7 | 438 |
 
 ### Kelimeler — alt seviyelere göre
 
-Global benzersiz başlık sayısı, artikelden bağımsız normalize edilerek tüm seviyelerde tekrar eden başlıklar tek kez sayılarak hesaplanır. A1–A2 içinde bu yöntemle **1.809** benzersiz başlık vardır. Aşağıdaki tablo ise uygulamadaki ayrı seviye öğrenme kartlarını gösterir; aynı başlık farklı seviyelerde tekrar edebilir.
+Global benzersiz başlık sayısı, artikelden bağımsız normalize edilerek tüm seviyelerde tekrar eden başlıklar tek kez sayılarak hesaplanır. A1–A2 içinde bu yöntemle **1.869** benzersiz başlık vardır. Aşağıdaki tablo ise uygulamadaki ayrı seviye öğrenme kartlarını gösterir; aynı başlık farklı seviyelerde tekrar edebilir.
 
 | Alt seviye | Erişilebilir kart |
 |---|---:|
 | A1.1 | 433 |
-| A1.2 | 425 |
-| A2.1 | 485 |
-| A2.2 | 505 |
+| A1.2 | 437 |
+| A2.1 | 513 |
+| A2.2 | 525 |
 | B1.1 | 198 |
 | B1.2 | 193 |
 | B2.1 | 212 |
 | B2.2 | 223 |
-| **Toplam** | **2.674** |
+| **Toplam** | **2.734** |
 
-WORDS + EXTRA1–26 ana kelime kaynaklarında 2.648 kayıt ve KAPITEL5 listesinde 105 kayıt bulunur. B1–B2 bankası değişmemiştir. Uygulamanın aynı alt seviyedeki tekrarları tekilleştirme kuralıyla 2.674 erişilebilir seviye kartı oluşur. A1–A2 erişilebilir kart sayıları A1.1 433, A1.2 425, A2.1 485 ve A2.2 505 olmak üzere toplam 1.848'dir. Hedef takibinde seviyeler arası tekrarlar da çıkarılır; bu yöntemle global benzersiz başlık sayısı 2.544, A1–A2 global benzersiz başlık sayısı 1.809'dur.
+WORDS + EXTRA1–27 ana kelime kaynaklarında 2.708 kayıt ve KAPITEL5 listesinde 105 kayıt bulunur. B1–B2 bankası değişmemiştir. Uygulamanın aynı alt seviyedeki tekrarları tekilleştirme kuralıyla 2.674 erişilebilir seviye kartı oluşur. A1–A2 erişilebilir kart sayıları A1.1 433, A1.2 437, A2.1 513 ve A2.2 525 olmak üzere toplam 1.908'dir. Hedef takibinde seviyeler arası tekrarlar da çıkarılır; bu yöntemle global benzersiz başlık sayısı 2.604, A1–A2 global benzersiz başlık sayısı 1.869'dur.
 
 ### Kalıplar — alt seviyelere göre
 
@@ -570,5 +570,19 @@ Kalıp kaynaklarında 962 kayıt ve 962 benzersiz ifade bulunur. Tekrarlar temiz
 - Erişilebilir alt seviye kartları: A1.2 413 → **425**, A2.1 457 → **485**, A2.2 485 → **505**; A1.1 433 olarak korundu. A1–A2 erişilebilir kart toplamı 1.788 → **1.848**; tüm seviyelerde erişilebilir kart toplamı 2.614 → **2.674**. Ana kelime kaynak kayıtları 2.588 → **2.648**; KAPITEL5 105 kayıt olarak korundu.
 - `index.html` yükleme zincirine ve ana `DB` kelime havuzuna `EXTRA26_WORDS` eklendi. Yeni kayıtlar önceki kayıtların sonuna eklenir; mevcut ilerleme kimlikleri ve Supabase şeması değiştirilmedi.
 - Service Worker çevrimdışı varlık listesine paket eklendi; kabuk önbelleği v48 → v49 yükseltildi.
+- Statik doğrulama: 60 kayıt; 60/60 benzersiz normalize başlık ve Türkçe anlam; zorunlu alanlar; artikel; A1–A2 seviye dağılımı; çoğul/tekil notu; Almanca örnek ve Türkçe çeviri; HTML script/DB bağlantısı; Service Worker varlık ve sürüm eşleşmesi.
+- Gerçek tarayıcı, mobil cihaz ve Supabase oturumuyla uçtan uca test yapılmadı.
+
+
+## 29 Kasım — A1–A2 mutfak, yemek hazırlama, restoran ve gıda güvenliği için 60 yeni benzersiz kelime (paket 27)
+
+- Yeni `vocabulary-expansion-27.js` paketine 60 isim eklendi: mutfak araçları ve yüzeyleri (10), fırıncılık ve hamur (10), sebze ve baklagiller (10), otlar ve çeşniler (10), restoran ve sipariş (8), gıda etiketi ve güvenliği (12).
+- Seviye dağılımı: A1.2 12, A2.1 28, A2.2 20. B1–B2 için yeni içerik üretilmedi.
+- Her kayıtta artikel/cinsiyet başlıkta; Türkçe anlam, seviyeye uygun Almanca örnek ve Türkçe çevirisi, çoğul biçimi veya tekil kullanım notu ve tema alanı bulunur.
+- 60 aday; temel `WORDS`, `KAPITEL5`, `B_WORDS` ve `EXTRA_WORDS`–`EXTRA26_WORDS` kaynaklarının tamamıyla artikelden bağımsız normalize edilmiş başlık ve normalize edilmiş Türkçe anlam üzerinden karşılaştırıldı. Önceki bankalarla başlık veya birebir normalize edilmiş anlam çakışması yok; paket içinde de 60/60 başlık ve anlam tekil. Yakın anlamlı mutfak/servis terimleri ayrıca gözden geçirildi.
+- Net artış: global benzersiz kelime 2.544 → **2.604**; A1–A2 benzersiz kelime 1.809 → **1.869**. Bu tur net artış **60**; 5.200 hedefinde ilerleme **%50,1**, kalan **2.596**.
+- Erişilebilir alt seviye kartları: A1.2 425 → **437**, A2.1 485 → **513**, A2.2 505 → **525**; A1.1 433 olarak korundu. A1–A2 erişilebilir kart toplamı 1.848 → **1.908**; tüm seviyelerde erişilebilir kart toplamı 2.674 → **2.734**. Ana kelime kaynak kayıtları 2.648 → **2.708**; KAPITEL5 105 kayıt olarak korundu.
+- `index.html` yükleme zincirine ve ana `DB` kelime havuzuna `EXTRA27_WORDS` eklendi. Yeni kayıtlar önceki kayıtların sonuna eklenir; mevcut ilerleme kimlikleri ve Supabase şeması değiştirilmedi.
+- Service Worker çevrimdışı varlık listesine paket eklendi; kabuk önbelleği v49 → v50 yükseltildi.
 - Statik doğrulama: 60 kayıt; 60/60 benzersiz normalize başlık ve Türkçe anlam; zorunlu alanlar; artikel; A1–A2 seviye dağılımı; çoğul/tekil notu; Almanca örnek ve Türkçe çeviri; HTML script/DB bağlantısı; Service Worker varlık ve sürüm eşleşmesi.
 - Gerçek tarayıcı, mobil cihaz ve Supabase oturumuyla uçtan uca test yapılmadı.
