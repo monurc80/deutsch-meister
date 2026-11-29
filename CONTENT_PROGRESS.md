@@ -6,26 +6,26 @@ Son kontrol: 29 Kasım 2026
 
 | İçerik | Hedef | Mevcut | İlerleme | Kalan |
 |---|---:|---:|---:|---:|
-| Benzersiz kelime başlıkları (seviyeler arası tekrarlar çıkarılmış) | 5.200 | 2.024 | %38,9 | 3.176 |
+| Benzersiz kelime başlıkları (seviyeler arası tekrarlar çıkarılmış) | 5.200 | 2.074 | %39,9 | 3.126 |
 | Benzersiz kalıp / ifade | 1.400 | 962 | %68,7 | 438 |
 
 ### Kelimeler — alt seviyelere göre
 
-Global benzersiz başlık sayısı, artikelden bağımsız normalize edilerek tüm seviyelerde tekrar eden başlıklar tek kez sayılarak hesaplanır. A1–A2 içinde bu yöntemle **1.289** benzersiz başlık vardır. Aşağıdaki tablo ise uygulamadaki ayrı seviye öğrenme kartlarını gösterir; aynı başlık farklı seviyelerde tekrar edebilir.
+Global benzersiz başlık sayısı, artikelden bağımsız normalize edilerek tüm seviyelerde tekrar eden başlıklar tek kez sayılarak hesaplanır. A1–A2 içinde bu yöntemle **1.339** benzersiz başlık vardır. Aşağıdaki tablo ise uygulamadaki ayrı seviye öğrenme kartlarını gösterir; aynı başlık farklı seviyelerde tekrar edebilir.
 
 | Alt seviye | Erişilebilir kart |
 |---|---:|
-| A1.1 | 420 |
-| A1.2 | 325 |
-| A2.1 | 287 |
-| A2.2 | 296 |
+| A1.1 | 430 |
+| A1.2 | 335 |
+| A2.1 | 302 |
+| A2.2 | 311 |
 | B1.1 | 198 |
 | B1.2 | 193 |
 | B2.1 | 212 |
 | B2.2 | 223 |
-| **Toplam** | **2.154** |
+| **Toplam** | **2.204** |
 
-DB içinde 2.128 kaynak kelime kaydı ve KAPITEL5 listesinde 105 kayıt bulunur. Uygulamanın aynı alt seviyedeki tekrarları tekilleştirme kuralıyla 2.154 erişilebilir seviye kartı oluşur. Hedef takibinde seviyeler arası tekrarlar da çıkarılır; bu yöntemle global benzersiz başlık sayısı 2.024, A1–A2 global benzersiz başlık sayısı 1.289'dur.
+DB içinde 2.178 kaynak kelime kaydı ve KAPITEL5 listesinde 105 kayıt bulunur. Uygulamanın aynı alt seviyedeki tekrarları tekilleştirme kuralıyla 2.154 erişilebilir seviye kartı oluşur. Hedef takibinde seviyeler arası tekrarlar da çıkarılır; bu yöntemle global benzersiz başlık sayısı 2.024, A1–A2 global benzersiz başlık sayısı 1.339'dur.
 
 ### Kalıplar — alt seviyelere göre
 
@@ -456,3 +456,17 @@ Kalıp kaynaklarında 962 kayıt ve 962 benzersiz ifade bulunur. Tekrarlar temiz
 - Uygulama içi seviye kartları aynı seviye içinde tekilleştirilir ve farklı seviyelerdeki tekrarları ayrı öğrenme adımı olarak korur. Bu nedenle erişilebilir kart sayısı 2.154; global hedef sayısı bundan ayrıdır.
 - Yeni dosya HTML yükleme zincirine ve Service Worker çevrimdışı varlık listesine eklendi; kabuk önbelleği v39 → v40 yükseltildi. Mevcut kelime sırası, eski `w*` kimlikleri, yerel ilerleme, hata/tekrar kayıtları ve Supabase şeması değiştirilmedi.
 - Doğrulama: 50 kayıt; zorunlu alanlar; A1–A2 seviye dağılımı; örnek cümlede hedef başlık; çoğul/sözlük biçimi alanı; mevcut bankalarla ve kendi içinde tekrar kontrolü; HTML/Service Worker sürüm ve varlık eşleşmesi. Gerçek tarayıcı, mobil cihaz ve Supabase oturumuyla uçtan uca test yapılmadı.
+
+
+## 29 Kasım A1–A2 kelime genişletme: 18. paket
+
+- A1–A2 için 50 yeni isim eklendi: okul ve öğrenme araçları (20), bahçe ve bitkiler (15), aletler ve tamir (15).
+- Her kayıtta artikel/cinsiyet başlıkta korundu; çoğul veya tekil kullanım notu `forms`, Türkçe anlam `tr`, Almanca örnek `example`, örnek cümle çevirisi `exampleTr`, seviye ve tema alanları dolduruldu.
+- 50 başlık, mevcut A1–A2 ve B1–B2 bankalarıyla normalize edilmiş başlık ve Türkçe anlam karşılaştırmasından geçirildi; başlık ve birebir anlam tekrarı bulunmadı.
+- Önceki 17. paketteki 50 kelimenin örnek cümlelerine de Türkçe çeviri eklendi. `Deckel` örneği daha doğal Almanca kullanım için `Leg bitte den Deckel auf den Topf.` olarak düzeltildi.
+- Kritik yükleme hatası giderildi: `vocabulary-expansion-17.js` HTML'de yüklendiği hâlde `DB` kelime havuzuna eklenmemişti. `EXTRA17_WORDS` ve yeni `EXTRA18_WORDS` artık havuza dâhil; önceki kayıtların sırası ve ilerleme kimlikleri korunarak iki paket mevcut bankanın sonuna eklendi.
+- Yeni örnek cümle Türkçe çevirileri ve tema bilgisi, kart çevrildiğinde ve yanıt geri bildiriminde gösterilir.
+- Yeni 50 kayıt için zorunlu alan, seviye, benzersiz başlık/anlam ve örnek cümle kontrolleri başarılı. 17. pakette 50/50 örnek çevirisi eklendi.
+- HTML yükleme zinciri ve Service Worker varlık listesi eşleştirildi; çevrimdışı önbellek v40 → v41 yükseltildi.
+- Yeni toplamlar: **2.074 global benzersiz kelime** (5.200 hedefin %39,9'u; 3.126 kaldı), bunun **1.339'u A1–A2**. Bu turdaki net artış **50**; A1–A2 kart sayısı 1.378'e, tüm seviye kartları 2.204'e çıktı.
+- JavaScript veri paketleri JSON yapısı ve HTML/Service Worker bağlantı kontrolleri başarılı. Gerçek tarayıcı, mobil cihaz ve Supabase uçtan uca testi yapılmadı.
