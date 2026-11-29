@@ -589,7 +589,7 @@ Kalıp kaynaklarında 962 kayıt ve 962 benzersiz ifade bulunur. Tekrarlar temiz
 
 ## 30 Kasım — A1–A2 sürücü kursu, trafik güvenliği, araç bakımı ve resmî araç işlemleri için 60 yeni benzersiz kelime (paket 28)
 
-- Yeni `vocabulary-expansion-28.js` paketine 60 isim eklendi: sürücü kursu ve sınavlar (6), trafik kuralları ve güvenlik (10), araç kumandaları ve parçaları (14), bakım ve arıza yardımı (14), tescil ve sigorta (10), otoyol ve park kuralları (6).
+- Yeni `vocabulary-expansion-28.js` paketine 60 isim eklendi. İçerik; sürücü kursu ve sınavlar, trafik kuralları ve yaya güvenliği, araç kumandaları ve parçaları, periyodik bakım ve arıza yardımı, araç tescili ve sigorta, otoyol ve park kurallarını kapsar.
 - Seviye dağılımı: A1.2 8, A2.1 28, A2.2 24. B1–B2 için yeni içerik üretilmedi.
 - Her kayıtta artikel başlıkta; Türkçe anlam, doğal Almanca örnek, Türkçe çeviri, çoğul biçimi veya tekil kullanım notu ve tema alanı bulunur.
 - 60 aday; temel `WORDS`, `KAPITEL5`, `B_WORDS` ve `EXTRA_WORDS`–`EXTRA27_WORDS` kaynaklarının tamamıyla artikelden bağımsız normalize edilmiş Almanca başlık ve normalize edilmiş Türkçe anlam üzerinden karşılaştırıldı. Önceden bulunan `Fahrgemeinschaft`, `Mietwagen`, `Zebrastreifen`, `Verkehrsschild`, `Parkscheibe`, `Parkuhr`, `Parkgarage`, `Panne`, `Ersatzreifen`, `Scheibenwischer`, `Windschutzscheibe`, `Verbandskasten` ve benzeri adaylar dışarıda bırakıldı. Son pakette başlık veya birebir normalize edilmiş anlam çakışması yok; paket içinde 60/60 başlık ve Türkçe karşılık tekil.
