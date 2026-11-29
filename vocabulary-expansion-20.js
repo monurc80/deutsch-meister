@@ -58,7 +58,7 @@ window.EXTRA20_WORDS=[
     "word": "das Klavier",
     "tr": "piyano",
     "level": "A1.2",
-    "example": "Er übt jeden Abend auf dem Klavier.",
+    "example": "Er übt jeden Abend am Klavier.",
     "exampleTr": "Her akşam piyanoda çalışıyor.",
     "forms": "Plural: die Klaviere",
     "theme": "Musik und Konzert"
@@ -67,7 +67,7 @@ window.EXTRA20_WORDS=[
     "word": "das Konzert",
     "tr": "konser",
     "level": "A1.2",
-    "example": "Am Samstag gehen wir auf ein Konzert.",
+    "example": "Am Samstag gehen wir zu einem Konzert.",
     "exampleTr": "Cumartesi bir konsere gidiyoruz.",
     "forms": "Plural: die Konzerte",
     "theme": "Musik und Konzert"
@@ -202,7 +202,7 @@ window.EXTRA20_WORDS=[
     "word": "die Mannschaft",
     "tr": "takım",
     "level": "A2.1",
-    "example": "Unsere Mannschaft spielt heute gegen eine starke Gruppe.",
+    "example": "Unsere Mannschaft spielt heute gegen ein starkes Team.",
     "exampleTr": "Takımımız bugün güçlü bir gruba karşı oynuyor.",
     "forms": "Plural: die Mannschaften",
     "theme": "Sport und Wettkampf"
