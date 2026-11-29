@@ -364,8 +364,8 @@ window.EXTRA28_WORDS = [
     "word": "das Starthilfekabel",
     "tr": "akü takviye kablosu",
     "level": "A2.2",
-    "example": "Mit einem Starthilfekabel kann man einer leeren Batterie Starthilfe geben.",
-    "exampleTr": "Akü takviye kablosuyla boşalmış bir aküye takviye yapılabilir.",
+    "example": "Mit einem Starthilfekabel kann man ein Auto mit leerer Batterie starten.",
+    "exampleTr": "Aküsü boşalmış bir araba takviye kablosuyla çalıştırılabilir.",
     "forms": "Plural: die Starthilfekabel",
     "theme": "Autopanne und Hilfe"
   },
@@ -526,8 +526,8 @@ window.EXTRA28_WORDS = [
     "word": "der Parkverstoß",
     "tr": "park ihlali",
     "level": "A2.2",
-    "example": "Ein Parkverstoß kann ein Bußgeld kosten.",
-    "exampleTr": "Park ihlali para cezasına neden olabilir.",
+    "example": "Für einen Parkverstoß kann ein Bußgeld verhängt werden.",
+    "exampleTr": "Park ihlali nedeniyle para cezası verilebilir.",
     "forms": "Plural: die Parkverstöße",
     "theme": "Parken und Regeln"
   },
