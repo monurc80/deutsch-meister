@@ -25,7 +25,7 @@ Global benzersiz başlık sayısı, artikelden bağımsız normalize edilerek t�
 | B2.2 | 223 |
 | **Toplam** | **2.204** |
 
-DB içinde 2.178 kaynak kelime kaydı ve KAPITEL5 listesinde 105 kayıt bulunur. Uygulamanın aynı alt seviyedeki tekrarları tekilleştirme kuralıyla 2.154 erişilebilir seviye kartı oluşur. Hedef takibinde seviyeler arası tekrarlar da çıkarılır; bu yöntemle global benzersiz başlık sayısı 2.024, A1–A2 global benzersiz başlık sayısı 1.339'dur.
+DB içinde 2.178 kaynak kelime kaydı ve KAPITEL5 listesinde 105 kayıt bulunur. Uygulamanın aynı alt seviyedeki tekrarları tekilleştirme kuralıyla 2.204 erişilebilir seviye kartı oluşur. Hedef takibinde seviyeler arası tekrarlar da çıkarılır; bu yöntemle global benzersiz başlık sayısı 2.074, A1–A2 global benzersiz başlık sayısı 1.339'dur.
 
 ### Kalıplar — alt seviyelere göre
 
