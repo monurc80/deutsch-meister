@@ -6,26 +6,26 @@ Son kontrol: 29 Kasım 2026
 
 | İçerik | Hedef | Mevcut | İlerleme | Kalan |
 |---|---:|---:|---:|---:|
-| Benzersiz kelime başlıkları (seviyeler arası tekrarlar çıkarılmış) | 5.200 | 2.184 | %42,0 | 3.016 |
+| Benzersiz kelime başlıkları (seviyeler arası tekrarlar çıkarılmış) | 5.200 | 2.244 | %43,2 | 2.956 |
 | Benzersiz kalıp / ifade | 1.400 | 962 | %68,7 | 438 |
 
 ### Kelimeler — alt seviyelere göre
 
-Global benzersiz başlık sayısı, artikelden bağımsız normalize edilerek tüm seviyelerde tekrar eden başlıklar tek kez sayılarak hesaplanır. A1–A2 içinde bu yöntemle **1.449** benzersiz başlık vardır. Aşağıdaki tablo ise uygulamadaki ayrı seviye öğrenme kartlarını gösterir; aynı başlık farklı seviyelerde tekrar edebilir.
+Global benzersiz başlık sayısı, artikelden bağımsız normalize edilerek tüm seviyelerde tekrar eden başlıklar tek kez sayılarak hesaplanır. A1–A2 içinde bu yöntemle **1.509** benzersiz başlık vardır. Aşağıdaki tablo ise uygulamadaki ayrı seviye öğrenme kartlarını gösterir; aynı başlık farklı seviyelerde tekrar edebilir.
 
 | Alt seviye | Erişilebilir kart |
 |---|---:|
 | A1.1 | 433 |
-| A1.2 | 355 |
-| A2.1 | 341 |
-| A2.2 | 359 |
+| A1.2 | 365 |
+| A2.1 | 366 |
+| A2.2 | 384 |
 | B1.1 | 198 |
 | B1.2 | 193 |
 | B2.1 | 212 |
 | B2.2 | 223 |
-| **Toplam** | **2.314** |
+| **Toplam** | **2.374** |
 
-DB içinde 2.288 kaynak kelime kaydı ve KAPITEL5 listesinde 105 kayıt bulunur. Uygulamanın aynı alt seviyedeki tekrarları tekilleştirme kuralıyla 2.314 erişilebilir seviye kartı oluşur. Hedef takibinde seviyeler arası tekrarlar da çıkarılır; bu yöntemle global benzersiz başlık sayısı 2.184, A1–A2 global benzersiz başlık sayısı 1.449'dur.
+WORDS + EXTRA1–21 ana kelime kaynaklarında 2.348 kayıt ve KAPITEL5 listesinde 105 kayıt bulunur. B1–B2 bankası değişmemiştir. Uygulamanın aynı alt seviyedeki tekrarları tekilleştirme kuralıyla 2.374 erişilebilir seviye kartı oluşur. Hedef takibinde seviyeler arası tekrarlar da çıkarılır; bu yöntemle global benzersiz başlık sayısı 2.244, A1–A2 global benzersiz başlık sayısı 1.509'dur.
 
 ### Kalıplar — alt seviyelere göre
 
@@ -494,3 +494,16 @@ Kalıp kaynaklarında 962 kayıt ve 962 benzersiz ifade bulunur. Tekrarlar temiz
 - Alt seviye erişilebilir kart sayıları: A1.1 433, A1.2 355, A2.1 341, A2.2 359; A1–A2 toplamı 1.488. Tüm seviyelerde erişilebilir kart toplamı 2.314. DB kaynak kayıt sayısı 2.238 → 2.288; KAPITEL5 105 kayıt olarak korundu.
 - `index.html` yükleme zincirine ve `DB` havuzuna `EXTRA20_WORDS` eklendi; mevcut kelime kayıtlarının sırası ve ilerleme kimlikleri değiştirilmedi. Service Worker çevrimdışı varlık listesine paket eklendi ve kabuk önbelleği v42 → v43 yükseltildi.
 - Paket içi 50 kayıt, zorunlu alanlar, A1–A2 seviye dağılımı, örnek cümle/çeviri ve başlık/anlam tekilliği ön kontrolleri başarılı. Son dil kontrolünde piyano edatı `am Klavier`, konser yönelimi `zu einem Konzert` ve takım rakibi ifadesi daha doğal Almanca ile düzeltildi. Gerçek tarayıcı, mobil cihaz ve Supabase oturumuyla uçtan uca test yapılmadı.
+
+
+## 29 Kasım A1–A2 konut ve ev bakımı kelime paketi 21
+
+- `vocabulary-expansion-21.js` dosyasına 60 yeni A1–A2 isim başlığı eklendi: 10 A1.2, 25 A2.1 ve 25 A2.2.
+- Temalar: kiralama ve ev arama, bina bölümleri, bina güvenliği, tesisat ve onarım, enerji/yan giderler, atık yönetimi, sigorta ve taşınma belgeleri.
+- Her kayıtta doğru artikel, Türkçe karşılık, doğal Almanca örnek, Türkçe çeviri, çoğul bilgisi (sayılmayan/çoğunlukla tekil adlarda tekil notu), seviye ve tema bulunur.
+- Paket, temel `WORDS` ve `EXTRA1–20` kaynakları, `B_WORDS` ve `KAPITEL5` ile artikelden bağımsız normalize edilmiş başlık ve normalize edilmiş Türkçe anlam üzerinden karşılaştırıldı. Paket içinde veya mevcut bankalarda başlık/anlam çakışması bulunmadı; 60 kaydın tamamı net yeni başlıktır.
+- Global benzersiz kelime sayısı 2.184 → **2.244**; A1–A2 benzersiz kelime sayısı 1.449 → **1.509**. Bu tur net artış **60**, 5.200 hedefine kalan **2.956**.
+- Erişilebilir seviye kartları: A1.2 355 → 365, A2.1 341 → 366, A2.2 359 → 384; toplam 2.314 → **2.374**. B1–B2 içerik ve sayaçları değiştirilmedi.
+- `index.html` içinde paket hem script olarak yüklendi hem de ana `DB` kelime havuzuna eklendi. Service Worker varlık listesi güncellendi; önbellek sürümü v43 → v44.
+- Statik kontrol: 60 kayıt, 60 farklı normalize edilmiş başlık, 60 farklı Türkçe karşılık, zorunlu alanlar, A1–A2 seviye dağılımı, çoğul/tekil notları ve örnek cümlelerde hedef başlığın bulunması başarılı.
+- Gerçek tarayıcı, mobil cihaz ve Supabase hesabıyla uçtan uca test bu turda yapılmadı.
