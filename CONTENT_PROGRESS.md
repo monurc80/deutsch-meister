@@ -6,26 +6,26 @@ Son kontrol: 29 Kasım 2026
 
 | İçerik | Hedef | Mevcut | İlerleme | Kalan |
 |---|---:|---:|---:|---:|
-| Benzersiz kelime başlıkları (seviyeler arası tekrarlar çıkarılmış) | 5.200 | 2.134 | %41,0 | 3.066 |
+| Benzersiz kelime başlıkları (seviyeler arası tekrarlar çıkarılmış) | 5.200 | 2.184 | %42,0 | 3.016 |
 | Benzersiz kalıp / ifade | 1.400 | 962 | %68,7 | 438 |
 
 ### Kelimeler — alt seviyelere göre
 
-Global benzersiz başlık sayısı, artikelden bağımsız normalize edilerek tüm seviyelerde tekrar eden başlıklar tek kez sayılarak hesaplanır. A1–A2 içinde bu yöntemle **1.399** benzersiz başlık vardır. Aşağıdaki tablo ise uygulamadaki ayrı seviye öğrenme kartlarını gösterir; aynı başlık farklı seviyelerde tekrar edebilir.
+Global benzersiz başlık sayısı, artikelden bağımsız normalize edilerek tüm seviyelerde tekrar eden başlıklar tek kez sayılarak hesaplanır. A1–A2 içinde bu yöntemle **1.449** benzersiz başlık vardır. Aşağıdaki tablo ise uygulamadaki ayrı seviye öğrenme kartlarını gösterir; aynı başlık farklı seviyelerde tekrar edebilir.
 
 | Alt seviye | Erişilebilir kart |
 |---|---:|
 | A1.1 | 433 |
-| A1.2 | 345 |
-| A2.1 | 321 |
-| A2.2 | 339 |
+| A1.2 | 355 |
+| A2.1 | 341 |
+| A2.2 | 359 |
 | B1.1 | 198 |
 | B1.2 | 193 |
 | B2.1 | 212 |
 | B2.2 | 223 |
-| **Toplam** | **2.264** |
+| **Toplam** | **2.314** |
 
-DB içinde 2.238 kaynak kelime kaydı ve KAPITEL5 listesinde 105 kayıt bulunur. Uygulamanın aynı alt seviyedeki tekrarları tekilleştirme kuralıyla 2.264 erişilebilir seviye kartı oluşur. Hedef takibinde seviyeler arası tekrarlar da çıkarılır; bu yöntemle global benzersiz başlık sayısı 2.134, A1–A2 global benzersiz başlık sayısı 1.399'dur.
+DB içinde 2.288 kaynak kelime kaydı ve KAPITEL5 listesinde 105 kayıt bulunur. Uygulamanın aynı alt seviyedeki tekrarları tekilleştirme kuralıyla 2.314 erişilebilir seviye kartı oluşur. Hedef takibinde seviyeler arası tekrarlar da çıkarılır; bu yöntemle global benzersiz başlık sayısı 2.184, A1–A2 global benzersiz başlık sayısı 1.449'dur.
 
 ### Kalıplar — alt seviyelere göre
 
@@ -482,3 +482,15 @@ Kalıp kaynaklarında 962 kayıt ve 962 benzersiz ifade bulunur. Tekrarlar temiz
 - Alt seviye erişilebilir kart sayıları: A1.1 433, A1.2 345, A2.1 321, A2.2 339; A1–A2 toplamı 1.438. Tüm seviyelerde erişilebilir kart toplamı 2.264. DB kaynak kayıt sayısı 2.178 → 2.238; KAPITEL5 105 kayıt olarak korundu.
 - `index.html` yükleme zincirine ve `DB` havuzuna `EXTRA19_WORDS` eklendi; mevcut kelime kayıtlarının sırası ve ilerleme kimlikleri değiştirilmedi. Service Worker çevrimdışı varlık listesine paket eklendi ve kabuk önbelleği v41 → v42 yükseltildi.
 - Doğrulama: 60/60 kayıt; zorunlu alanlar; artikel, seviye ve biçim notları; Almanca örnek ve Türkçe çeviri; paket içi tekillik; önceki tüm kelime bankalarıyla tekrar kontrolü; HTML yükleme ve DB bağlantısı; Service Worker varlık/sürüm eşleşmesi. Gerçek tarayıcı, mobil cihaz ve Supabase oturumuyla uçtan uca test yapılmadı.
+
+
+## 29 Kasım — A1–A2 spor, açık hava ve müzik için 50 yeni benzersiz kelime
+
+- Yeni `vocabulary-expansion-20.js` paketine 50 isim eklendi: A1.2 10, A2.1 20 ve A2.2 20.
+- Temalar: yüzme ve plaj; kamp ve yürüyüş; spor ve müsabaka; müzik ve konser; kış etkinlikleri; hava ve doğa.
+- Her kayıtta artikel/cinsiyet başlıkta, Türkçe anlam, Almanca örnek cümle ve Türkçe çevirisi, tekil/çoğul kullanım notu ve tema alanı bulunur.
+- Başlıklar, `WORDS`, `KAPITEL5`, `B_WORDS` ve `EXTRA_WORDS`–`EXTRA19_WORDS` kaynaklarına karşı artikelden bağımsız kontrol edildi. Önceden bulunan `die Regenjacke` ve `die Sonnencreme` adayları tekrar oldukları için pakete alınmadı; `der Wettbewerb` ile yakın anlamlı olabilecek `der Wettkampf` yerine farklı kavram olan `das Turnier` seçildi. Paket içinde 50/50 başlık ve Türkçe karşılık tekil.
+- Net artış: global benzersiz kelime 2.134 → **2.184**; A1–A2 benzersiz kelime 1.399 → **1.449**. 5.200 hedefinde ilerleme **%42,0**; kalan **3.016**.
+- Alt seviye erişilebilir kart sayıları: A1.1 433, A1.2 355, A2.1 341, A2.2 359; A1–A2 toplamı 1.488. Tüm seviyelerde erişilebilir kart toplamı 2.314. DB kaynak kayıt sayısı 2.238 → 2.288; KAPITEL5 105 kayıt olarak korundu.
+- `index.html` yükleme zincirine ve `DB` havuzuna `EXTRA20_WORDS` eklendi; mevcut kelime kayıtlarının sırası ve ilerleme kimlikleri değiştirilmedi. Service Worker çevrimdışı varlık listesine paket eklendi ve kabuk önbelleği v42 → v43 yükseltildi.
+- Paket içi 50 kayıt, zorunlu alanlar, A1–A2 seviye dağılımı, örnek cümle/çeviri ve başlık/anlam tekilliği ön kontrolleri başarılı. Gerçek tarayıcı, mobil cihaz ve Supabase oturumuyla uçtan uca test yapılmadı.
