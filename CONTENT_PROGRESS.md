@@ -1,31 +1,31 @@
 # Deutsch Meister — İçerik İlerleme Kaydı
 
-Son kontrol: 29 Kasım 2026
+Son kontrol: 30 Kasım 2026
 
 ## Hedefler ve mevcut durum
 
 | İçerik | Hedef | Mevcut | İlerleme | Kalan |
 |---|---:|---:|---:|---:|
-| Benzersiz kelime başlıkları (seviyeler arası tekrarlar çıkarılmış) | 5.200 | 2.604 | %50,1 | 2.596 |
+| Benzersiz kelime başlıkları (seviyeler arası tekrarlar çıkarılmış) | 5.200 | 2.664 | %51,2 | 2.536 |
 | Benzersiz kalıp / ifade | 1.400 | 962 | %68,7 | 438 |
 
 ### Kelimeler — alt seviyelere göre
 
-Global benzersiz başlık sayısı, artikelden bağımsız normalize edilerek tüm seviyelerde tekrar eden başlıklar tek kez sayılarak hesaplanır. A1–A2 içinde bu yöntemle **1.869** benzersiz başlık vardır. Aşağıdaki tablo ise uygulamadaki ayrı seviye öğrenme kartlarını gösterir; aynı başlık farklı seviyelerde tekrar edebilir.
+Global benzersiz başlık sayısı, artikelden bağımsız normalize edilerek tüm seviyelerde tekrar eden başlıklar tek kez sayılarak hesaplanır. A1–A2 içinde bu yöntemle **1.929** benzersiz başlık vardır. Aşağıdaki tablo ise uygulamadaki ayrı seviye öğrenme kartlarını gösterir; aynı başlık farklı seviyelerde tekrar edebilir.
 
 | Alt seviye | Erişilebilir kart |
 |---|---:|
 | A1.1 | 433 |
-| A1.2 | 437 |
-| A2.1 | 513 |
-| A2.2 | 525 |
+| A1.2 | 445 |
+| A2.1 | 541 |
+| A2.2 | 549 |
 | B1.1 | 198 |
 | B1.2 | 193 |
 | B2.1 | 212 |
 | B2.2 | 223 |
-| **Toplam** | **2.734** |
+| **Toplam** | **2.794** |
 
-WORDS + EXTRA1–27 ana kelime kaynaklarında 2.708 kayıt ve KAPITEL5 listesinde 105 kayıt bulunur. B1–B2 bankası değişmemiştir. Uygulamanın aynı alt seviyedeki tekrarları tekilleştirme kuralıyla 2.674 erişilebilir seviye kartı oluşur. A1–A2 erişilebilir kart sayıları A1.1 433, A1.2 437, A2.1 513 ve A2.2 525 olmak üzere toplam 1.908'dir. Hedef takibinde seviyeler arası tekrarlar da çıkarılır; bu yöntemle global benzersiz başlık sayısı 2.604, A1–A2 global benzersiz başlık sayısı 1.869'dur.
+WORDS + EXTRA1–28 ana kelime kaynaklarında 2.768 kayıt ve KAPITEL5 listesinde 105 kayıt bulunur. B1–B2 bankası değişmemiştir. Uygulamanın aynı alt seviyedeki tekrarları tekilleştirme kuralıyla 2.794 erişilebilir seviye kartı oluşur. A1–A2 erişilebilir kart sayıları A1.1 433, A1.2 445, A2.1 541 ve A2.2 549 olmak üzere toplam 1.968'dir. Hedef takibinde seviyeler arası tekrarlar da çıkarılır; bu yöntemle global benzersiz başlık sayısı 2.664, A1–A2 global benzersiz başlık sayısı 1.929'dur.
 
 ### Kalıplar — alt seviyelere göre
 
@@ -585,4 +585,17 @@ Kalıp kaynaklarında 962 kayıt ve 962 benzersiz ifade bulunur. Tekrarlar temiz
 - `index.html` yükleme zincirine ve ana `DB` kelime havuzuna `EXTRA27_WORDS` eklendi. Yeni kayıtlar önceki kayıtların sonuna eklenir; mevcut ilerleme kimlikleri ve Supabase şeması değiştirilmedi.
 - Service Worker çevrimdışı varlık listesine paket eklendi; kabuk önbelleği v49 → v50 yükseltildi.
 - Statik doğrulama: 60 kayıt; 60/60 benzersiz normalize başlık ve Türkçe anlam; zorunlu alanlar; artikel; A1–A2 seviye dağılımı; çoğul/tekil notu; Almanca örnek ve Türkçe çeviri; HTML script/DB bağlantısı; Service Worker varlık ve sürüm eşleşmesi.
+- Gerçek tarayıcı, mobil cihaz ve Supabase oturumuyla uçtan uca test yapılmadı.
+
+## 30 Kasım — A1–A2 sürücü kursu, trafik güvenliği, araç bakımı ve resmî araç işlemleri için 60 yeni benzersiz kelime (paket 28)
+
+- Yeni `vocabulary-expansion-28.js` paketine 60 isim eklendi: sürücü kursu ve sınavlar (6), trafik kuralları ve güvenlik (10), araç kumandaları ve parçaları (14), bakım ve arıza yardımı (14), tescil ve sigorta (10), otoyol ve park kuralları (6).
+- Seviye dağılımı: A1.2 8, A2.1 28, A2.2 24. B1–B2 için yeni içerik üretilmedi.
+- Her kayıtta artikel başlıkta; Türkçe anlam, doğal Almanca örnek, Türkçe çeviri, çoğul biçimi veya tekil kullanım notu ve tema alanı bulunur.
+- 60 aday; temel `WORDS`, `KAPITEL5`, `B_WORDS` ve `EXTRA_WORDS`–`EXTRA27_WORDS` kaynaklarının tamamıyla artikelden bağımsız normalize edilmiş Almanca başlık ve normalize edilmiş Türkçe anlam üzerinden karşılaştırıldı. Önceden bulunan `Fahrgemeinschaft`, `Mietwagen`, `Zebrastreifen`, `Verkehrsschild`, `Parkscheibe`, `Parkuhr`, `Parkgarage`, `Panne`, `Ersatzreifen`, `Scheibenwischer`, `Windschutzscheibe`, `Verbandskasten` ve benzeri adaylar dışarıda bırakıldı. Son pakette başlık veya birebir normalize edilmiş anlam çakışması yok; paket içinde 60/60 başlık ve Türkçe karşılık tekil.
+- Net artış: global benzersiz kelime 2.604 → **2.664**; A1–A2 benzersiz kelime 1.869 → **1.929**. Bu tur net artış **60**; 5.200 hedefinde ilerleme **%51,2**, kalan **2.536**.
+- Erişilebilir alt seviye kartları: A1.2 437 → **445**, A2.1 513 → **541**, A2.2 525 → **549**; A1.1 433 olarak korundu. A1–A2 erişilebilir kart toplamı 1.908 → **1.968**; tüm seviyelerde erişilebilir kart toplamı 2.734 → **2.794**. Ana kelime kaynak kayıtları 2.708 → **2.768**; KAPITEL5 105 kayıt olarak korundu.
+- `index.html` yükleme zincirine ve ana `DB` kelime havuzuna `EXTRA28_WORDS` eklendi. Paket, mevcut kelimelerin sonuna eklendi; eski ilerleme kimlikleri, yerel kayıt anahtarı ve Supabase şeması değiştirilmedi.
+- Service Worker çevrimdışı varlık listesine paket eklendi; kabuk önbelleği v50 → v51 yükseltildi.
+- Statik/sentetik doğrulama: 60 kayıt; 60/60 benzersiz normalize başlık ve Türkçe anlam; zorunlu alanlar; artikel; A1–A2 seviye dağılımı; çoğul/tekil notu; Almanca örnek ve Türkçe çeviri; HTML script/DB bağlantısı; Service Worker varlık ve sürüm eşleşmesi.
 - Gerçek tarayıcı, mobil cihaz ve Supabase oturumuyla uçtan uca test yapılmadı.
