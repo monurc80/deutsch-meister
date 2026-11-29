@@ -6,26 +6,26 @@ Son kontrol: 29 Kasım 2026
 
 | İçerik | Hedef | Mevcut | İlerleme | Kalan |
 |---|---:|---:|---:|---:|
-| Benzersiz kelime başlıkları (seviyeler arası tekrarlar çıkarılmış) | 5.200 | 2.304 | %44,3 | 2.896 |
+| Benzersiz kelime başlıkları (seviyeler arası tekrarlar çıkarılmış) | 5.200 | 2.364 | %45,5 | 2.836 |
 | Benzersiz kalıp / ifade | 1.400 | 962 | %68,7 | 438 |
 
 ### Kelimeler — alt seviyelere göre
 
-Global benzersiz başlık sayısı, artikelden bağımsız normalize edilerek tüm seviyelerde tekrar eden başlıklar tek kez sayılarak hesaplanır. A1–A2 içinde bu yöntemle **1.569** benzersiz başlık vardır. Aşağıdaki tablo ise uygulamadaki ayrı seviye öğrenme kartlarını gösterir; aynı başlık farklı seviyelerde tekrar edebilir.
+Global benzersiz başlık sayısı, artikelden bağımsız normalize edilerek tüm seviyelerde tekrar eden başlıklar tek kez sayılarak hesaplanır. A1–A2 içinde bu yöntemle **1.629** benzersiz başlık vardır. Aşağıdaki tablo ise uygulamadaki ayrı seviye öğrenme kartlarını gösterir; aynı başlık farklı seviyelerde tekrar edebilir.
 
 | Alt seviye | Erişilebilir kart |
 |---|---:|
 | A1.1 | 433 |
-| A1.2 | 375 |
-| A2.1 | 391 |
-| A2.2 | 409 |
+| A1.2 | 391 |
+| A2.1 | 409 |
+| A2.2 | 435 |
 | B1.1 | 198 |
 | B1.2 | 193 |
 | B2.1 | 212 |
 | B2.2 | 223 |
-| **Toplam** | **2.434** |
+| **Toplam** | **2.494** |
 
-WORDS + EXTRA1–22 ana kelime kaynaklarında 2.408 kayıt ve KAPITEL5 listesinde 105 kayıt bulunur. B1–B2 bankası değişmemiştir. Uygulamanın aynı alt seviyedeki tekrarları tekilleştirme kuralıyla 2.434 erişilebilir seviye kartı oluşur. Hedef takibinde seviyeler arası tekrarlar da çıkarılır; bu yöntemle global benzersiz başlık sayısı 2.304, A1–A2 global benzersiz başlık sayısı 1.569'dur.
+WORDS + EXTRA1–23 ana kelime kaynaklarında 2.468 kayıt ve KAPITEL5 listesinde 105 kayıt bulunur. B1–B2 bankası değişmemiştir. Uygulamanın aynı alt seviyedeki tekrarları tekilleştirme kuralıyla 2.494 erişilebilir seviye kartı oluşur. A1–A2 erişilebilir kart sayıları A1.1 433, A1.2 391, A2.1 409 ve A2.2 435 olmak üzere toplam 1.668'dir. Hedef takibinde seviyeler arası tekrarlar da çıkarılır; bu yöntemle global benzersiz başlık sayısı 2.364, A1–A2 global benzersiz başlık sayısı 1.629'dur.
 
 ### Kalıplar — alt seviyelere göre
 
@@ -521,3 +521,14 @@ Kalıp kaynaklarında 962 kayıt ve 962 benzersiz ifade bulunur. Tekrarlar temiz
 - Service Worker çevrimdışı varlık listesine paket eklendi; kabuk önbelleği v44 → v45 yükseltildi.
 - Statik doğrulama: 60 kayıt; 60/60 benzersiz normalize başlık ve Türkçe karşılık; zorunlu alanlar; A1–A2 seviye dağılımı; artikel, çoğul/tekil notu, örnek cümle ve çeviri; HTML yükleme/DB bağlantısı ve Service Worker dosya/sürüm eşleşmesi başarılı.
 - Gerçek tarayıcı, mobil cihaz ve Supabase oturumuyla uçtan uca test bu turda yapılmadı.
+
+## 29 Kasım — A1–A2 dijital yaşam, bankacılık ve hava durumu için 60 yeni benzersiz kelime (paket 23)
+
+- Yeni vocabulary-expansion-23.js paketine 60 isim eklendi: dijital cihazlar ve internet (29), bankacılık ve ödeme (13), hava durumu ve doğa (18).
+- Seviye dağılımı: A1.2 16, A2.1 18, A2.2 26. B1–B2 için yeni içerik üretilmedi.
+- Her kayıtta artikel/cinsiyet başlıkta, Türkçe anlam, seviyeye uygun Almanca örnek ve Türkçe çevirisi, çoğul biçimi veya tekil kullanım notu ve tema alanı bulunur.
+- Paket başlıkları ve anlamları, temel WORDS, KAPITEL5, B_WORDS ve EXTRA1–22 kaynaklarına karşı artikelden bağımsız başlık normalizasyonu ve Türkçe anlam normalizasyonuyla denetlendi. Önceden bulunan başlıklar (ör. die Fernbedienung, der Ordner, die Verbindung, der Geldautomat, die Überweisung, der Blitz, der Nebel) pakete alınmadı. Paket içinde 60/60 başlık ve Türkçe karşılık tekil.
+- Net artış: global benzersiz kelime 2.304 → **2.364**; A1–A2 benzersiz kelime 1.569 → **1.629**. 5.200 hedefinde ilerleme **%45,5**; kalan **2.836**.
+- Erişilebilir kartlar: A1.2 375 → **391**, A2.1 391 → **409**, A2.2 409 → **435**; A1.1 433 olarak korundu. A1–A2 toplamı 1.608 → **1.668**; tüm seviyelerde toplam 2.434 → **2.494**. Ana kelime kaynak kayıtları 2.408 → **2.468**; KAPITEL5 105 olarak korundu.
+- index.html yükleme zincirine ve ana DB havuzuna EXTRA23_WORDS eklendi. Yeni kayıtlar mevcut kayıtların sonuna eklendi; eski ilerleme kimlikleri ve Supabase şeması değiştirilmedi. Service Worker listesine yeni paket eklendi, kabuk önbelleği v45 → v46 yükseltildi.
+- Doğrulama: 60 kayıt; 60 benzersiz başlık ve anlam; zorunlu alanlar; artikel, çoğul/tekil notları; seviye dağılımı; Almanca örnek ve Türkçe çeviri; HTML script/DB bağlantısı; Service Worker varlık ve sürüm eşleşmesi. Gerçek tarayıcı, mobil cihaz ve Supabase hesabıyla uçtan uca test yapılmadı.
