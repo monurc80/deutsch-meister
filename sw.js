@@ -1,4 +1,4 @@
-const CACHE_NAME='deutsch-meister-shell-v52';
+const CACHE_NAME='deutsch-meister-shell-v53';
 const APP_ASSETS=[
   "./",
   "./index.html",
@@ -55,6 +55,7 @@ const APP_ASSETS=[
   "./vocabulary-expansion-27.js?v=1",
   "./vocabulary-expansion-28.js?v=1",
   "./vocabulary-expansion-29.js?v=1",
+  "./vocabulary-expansion-30.js?v=1",
   "./phrase-expansion-19.js?v=4",
   "./sentence-writing.js?v=4",
   "./cefr-assessment.js?v=4",

@@ -613,3 +613,18 @@ Kalıp kaynaklarında 962 kayıt ve 962 benzersiz ifade bulunur. Tekrarlar temiz
 - Service Worker çevrimdışı varlık listesine paket eklendi; kabuk önbelleği v51 → v52 yükseltildi.
 - Statik/sentetik doğrulama: 60 kayıt; 60/60 benzersiz normalize başlık ve Türkçe anlam; zorunlu alanlar; artikel; seviye dağılımı; çoğul/tekil notu; Almanca örnek ve Türkçe çeviri; HTML script/DB bağlantısı; Service Worker varlık ve sürüm eşleşmesi. JavaScript paket sözdizimi ve kayıt alanları kontrol edildi.
 - Gerçek tarayıcı, mobil cihaz ve Supabase oturumuyla uçtan uca test yapılmadı.
+
+
+## 30 Kasım — A1–A2 okul yaşamı, öğrenme yöntemleri, kurslar ve sınavlar için 60 yeni benzersiz kelime (paket 30)
+
+- Yeni `vocabulary-expansion-30.js` paketine 60 isim eklendi: okul dersleri ve takvim (12), okul yaşamı ve sınıf etkinlikleri (28), kurs yönetimi, öğrenme materyalleri, değerlendirme ve eğitim danışmanlığı (20).
+- Seviye dağılımı: A1.2 12, A2.1 28, A2.2 20. B1–B2 için yeni içerik üretilmedi.
+- Her kayıtta artikel Almanca başlıkta; Türkçe anlam, seviyeye uygun Almanca örnek ve Türkçe çevirisi, çoğul biçimi veya tekil kullanım notu ve tema alanı bulunur.
+- 60 aday temel `WORDS`, `KAPITEL5`, `B_WORDS` ve `EXTRA_WORDS`–`EXTRA29_WORDS` kaynaklarıyla karşılaştırıldı. Artikelden bağımsız normalize başlık ve Türkçe anlam kontrollerinde seçilen 60 kayıtta çakışma yok; paket içinde de 60/60 başlık ve anlam tekil. `das Zeugnis` ve `die Abschlussprüfung` gibi mevcut başlıklar aday havuzundan çıkarıldı. Yakın anlamlı okul terimleri ayrıca gözden geçirildi.
+- Net artış: global benzersiz kelime 2.724 → **2.784**; A1–A2 benzersiz kelime 1.989 → **2.049**. Bu tur net A1–A2 artışı **60**.
+- 5.200 hedefi A1–A2 benzersiz kelime sayısı üzerinden hesaplandığında doğru ilerleme **%39,4** (2.049 / 5.200), kalan **3.151** kelimedir. Önceki raporlardaki %52,4 değeri global benzersiz sayının hedefle karşılaştırılmasından geliyordu; A1–A2 hedef ilerlemesi olarak kullanılmamalıdır.
+- Ana kelime kaynak kayıtları 2.828 → **2.888**; bu kayıt sayısı benzersiz kelime sayısından ayrı tutulur. KAPITEL5 105 kayıt olarak korundu.
+- `index.html` yükleme zincirine ve ana `DB` havuzuna `EXTRA30_WORDS` eklendi; mevcut kayıtların sırası, ilerleme kimlikleri, yerel kayıt anahtarı ve Supabase şeması değiştirilmedi.
+- Service Worker çevrimdışı varlık listesine paket eklendi; kabuk önbelleği v52 → v53 yükseltildi.
+- Statik/sentetik doğrulama: 60 kayıt; seviye dağılımı 12/28/20; 60/60 normalize başlık ve Türkçe anlam tekilliği; zorunlu alanlar; artikel; çoğul/tekil notu; Almanca örnek ve Türkçe çeviri; HTML script/DB bağlantısı; Service Worker varlık ve sürüm eşleşmesi.
+- Gerçek tarayıcı, mobil cihaz ve Supabase oturumuyla uçtan uca test yapılmadı.
