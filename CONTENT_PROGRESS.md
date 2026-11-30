@@ -6,26 +6,27 @@ Son kontrol: 30 Kasım 2026
 
 | İçerik | Hedef | Mevcut | İlerleme | Kalan |
 |---|---:|---:|---:|---:|
-| Benzersiz kelime başlıkları (seviyeler arası tekrarlar çıkarılmış) | 5.200 | 2.724 | %52,4 | 2.476 |
+| Global benzersiz kelime başlıkları (tüm seviyeler) | — | 2.844 | — | — |
+| A1–A2 benzersiz kelime başlıkları | 5.200 | 2.109 | %40,6 | 3.091 |
 | Benzersiz kalıp / ifade | 1.400 | 962 | %68,7 | 438 |
 
 ### Kelimeler — alt seviyelere göre
 
-Global benzersiz başlık sayısı, artikelden bağımsız normalize edilerek tüm seviyelerde tekrar eden başlıklar tek kez sayılarak hesaplanır. A1–A2 içinde bu yöntemle **1.989** benzersiz başlık vardır. Aşağıdaki tablo ise uygulamadaki ayrı seviye öğrenme kartlarını gösterir; aynı başlık farklı seviyelerde tekrar edebilir.
+Global benzersiz başlık sayısı artikelden bağımsız normalize edilir ve seviyeler arası tekrarlar tek kez sayılır. Güncel global benzersiz başlık sayısı **2.844**, bunun A1–A2 bölümündeki benzersiz başlık sayısı **2.109**'dur. 5.200 kelimelik hedef yalnızca A1–A2 için izlenir; global sayı ayrı raporlanır. Aşağıdaki tablo, uygulamadaki erişilebilir seviye kartlarını gösterir; KAPITEL5 listesi ayrı tutulur.
 
 | Alt seviye | Erişilebilir kart |
 |---|---:|
 | A1.1 | 433 |
-| A1.2 | 457 |
-| A2.1 | 569 |
-| A2.2 | 569 |
+| A1.2 | 469 |
+| A2.1 | 597 |
+| A2.2 | 589 |
 | B1.1 | 198 |
 | B1.2 | 193 |
 | B2.1 | 212 |
 | B2.2 | 223 |
-| **Toplam** | **2.854** |
+| **Toplam** | **2.914** |
 
-WORDS + EXTRA1–29 ana kelime kaynaklarında 2.828 kayıt ve KAPITEL5 listesinde 105 kayıt bulunur. B1–B2 bankası değişmemiştir. Uygulamanın aynı alt seviyedeki tekrarları tekilleştirme kuralıyla 2.854 erişilebilir seviye kartı oluşur. A1–A2 erişilebilir kart sayıları A1.1 433, A1.2 457, A2.1 569 ve A2.2 569 olmak üzere toplam 2.028'dir. Hedef takibinde seviyeler arası tekrarlar da çıkarılır; bu yöntemle global benzersiz başlık sayısı 2.724, A1–A2 global benzersiz başlık sayısı 1.989'dur.
+WORDS + EXTRA_WORDS + EXTRA2–31 ve B_WORDS kaynaklarında toplam 2.948 kayıt bulunur; KAPITEL5 listesi ayrı olarak 105 kayıttır. B1–B2 bankasına bu turda yeni içerik eklenmedi. Uygulamanın aynı alt seviyedeki tekrarları tekilleştirme kuralıyla 2.914 erişilebilir seviye kartı oluşur. A1–A2 erişilebilir kart sayıları A1.1 433, A1.2 469, A2.1 597 ve A2.2 589 olmak üzere toplam 2.088'dir. Seviyeler arası tekrarları da çıkaran hedef sayımında global benzersiz başlık sayısı 2.844, A1–A2 benzersiz başlık sayısı 2.109'dur. Bu turun 60 yeni kaydı hem global hem A1–A2 benzersiz sayısına net +60 ekler; ana kaynak kayıt sayısı da 2.888'den 2.948'e çıkar.
 
 ### Kalıplar — alt seviyelere göre
 
@@ -626,5 +627,19 @@ Kalıp kaynaklarında 962 kayıt ve 962 benzersiz ifade bulunur. Tekrarlar temiz
 - Ana kelime kaynak kayıtları 2.828 → **2.888**; bu kayıt sayısı benzersiz kelime sayısından ayrı tutulur. KAPITEL5 105 kayıt olarak korundu.
 - `index.html` yükleme zincirine ve ana `DB` havuzuna `EXTRA30_WORDS` eklendi; mevcut kayıtların sırası, ilerleme kimlikleri, yerel kayıt anahtarı ve Supabase şeması değiştirilmedi.
 - Service Worker çevrimdışı varlık listesine paket eklendi; kabuk önbelleği v52 → v53 yükseltildi.
+- Statik/sentetik doğrulama: 60 kayıt; seviye dağılımı 12/28/20; 60/60 normalize başlık ve Türkçe anlam tekilliği; zorunlu alanlar; artikel; çoğul/tekil notu; Almanca örnek ve Türkçe çeviri; HTML script/DB bağlantısı; Service Worker varlık ve sürüm eşleşmesi.
+- Gerçek tarayıcı, mobil cihaz ve Supabase oturumuyla uçtan uca test yapılmadı.
+
+
+## 30 Kasım — A1–A2 spor, antrenman, müsabaka ve fitness için 60 yeni benzersiz kelime (paket 31)
+
+- Yeni `vocabulary-expansion-31.js` paketine 60 isim eklendi. İçerik; spor dalları ve kulüp yaşamı (12), antrenman, ekipman ve takım/müsabaka dili (28), yarışma sonuçları, atletizm, fitness ölçümü, spor sakatlıkları ve toparlanma (20).
+- Seviye dağılımı: A1.2 12, A2.1 28, A2.2 20. B1–B2 için yeni içerik üretilmedi.
+- Her kayıtta artikel Almanca başlıkta; Türkçe anlam, seviyeye uygun Almanca örnek ve Türkçe çevirisi, çoğul biçimi veya tekil kullanım notu ve tema alanı bulunur.
+- 60 aday; temel `WORDS`, `KAPITEL5`, `B_WORDS` ve `EXTRA_WORDS`–`EXTRA30_WORDS` kaynaklarının tamamıyla karşılaştırıldı. Artikelden bağımsız normalize Almanca başlık ve Türkçe anlam denetiminde seçilen 60 kayıtta mevcut bankalarla çakışma yok; paket içinde de 60/60 başlık ve anlam tekil. `Mitgliedschaft`, `Training`, `Mannschaft`, `Schiedsrichter`, `Turnier`, `Verlängerung`, `Bandage`, `Spind`, `Trinkflasche`, `Schwimmbrille`, `Stoppuhr`, `Kursleiter`, `Startnummer` ve yakın anlamlı `Turnbeutel` gibi mevcut/örtüşen adaylar pakete alınmadı.
+- Net artış: global benzersiz kelime 2.784 → **2.844**; A1–A2 benzersiz kelime 2.049 → **2.109**. Bu tur net yeni benzersiz kelime artışı **60**. 5.200 A1–A2 hedefinde ilerleme **%40,6**, kalan **3.091**.
+- Ana kelime kaynak kayıtları 2.888 → **2.948**; KAPITEL5 105 kayıt olarak korundu. Erişilebilir alt seviye kartları A1.2 457 → **469**, A2.1 569 → **597**, A2.2 569 → **589**; A1.1 433 olarak korundu. A1–A2 erişilebilir kart toplamı 2.028 → **2.088**; tüm seviyelerde erişilebilir kart toplamı 2.854 → **2.914**.
+- `index.html` yükleme zincirine ve ana `DB` havuzuna `EXTRA31_WORDS` eklendi. Yeni kayıtlar mevcut 30 paketin sonuna eklenir; eski kelime ilerleme kimlikleri, yerel kayıt anahtarı ve Supabase şeması değiştirilmedi.
+- Service Worker çevrimdışı varlık listesine paket eklendi; kabuk önbelleği v53 → v54 yükseltildi.
 - Statik/sentetik doğrulama: 60 kayıt; seviye dağılımı 12/28/20; 60/60 normalize başlık ve Türkçe anlam tekilliği; zorunlu alanlar; artikel; çoğul/tekil notu; Almanca örnek ve Türkçe çeviri; HTML script/DB bağlantısı; Service Worker varlık ve sürüm eşleşmesi.
 - Gerçek tarayıcı, mobil cihaz ve Supabase oturumuyla uçtan uca test yapılmadı.
