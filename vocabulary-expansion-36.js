@@ -163,12 +163,12 @@ window.EXTRA36_WORDS = [
     "theme": "Haarpflege"
   },
   {
-    "word": "die Haarklammer",
-    "tr": "mandal toka",
+    "word": "der Lockenwickler",
+    "tr": "bigudi",
     "level": "A2.1",
-    "example": "Sie befestigt ihre Haare mit einer Haarklammer.",
-    "exampleTr": "Saçlarını mandal tokayla tutturuyor.",
-    "forms": "Plural: die Haarklammern",
+    "example": "Mit Lockenwicklern kann ich meine Haare ohne Hitze locken.",
+    "exampleTr": "Saçlarımı ısı kullanmadan bigudilerle şekillendirebilirim.",
+    "forms": "Plural: die Lockenwickler",
     "theme": "Haarpflege und Styling"
   },
   {
