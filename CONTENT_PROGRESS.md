@@ -1,15 +1,15 @@
 # Deutsch Meister — İçerik İlerleme Kaydı
 
-Son kontrol: 30 Kasım 2026
+Son kontrol: 1 Aralık 2026
 
 ## Hedefler ve mevcut durum
 
 | İçerik | Hedef | Mevcut | İlerleme | Kalan |
 |---|---:|---:|---:|---:|
-| Global benzersiz kelime başlıkları (tüm seviyeler) | — | 3.324 | — | — |
-| A1–A2 benzersiz kelime başlıkları | 5.200 | 2.589 | %49,8 | 2.611 |
+| Global benzersiz kelime başlıkları (tüm seviyeler) | — | 3.384 | — | — |
+| A1–A2 benzersiz kelime başlıkları | 5.200 | 2.649 | %50,9 | 2.551 |
 | Benzersiz kalıp / ifade | 1.400 | 962 | %68,7 | 438 |
-| Ana kelime kaynak kayıtları | — | 3.428 | — | — |
+| Ana kelime kaynak kayıtları | — | 3.488 | — | — |
 | Bu tur eklenen net yeni A1–A2 kelime | — | 60 | — | — |
 
 ### Kelimeler — alt seviyelere göre
@@ -19,16 +19,16 @@ Global benzersiz başlık sayısı artikelden bağımsız normalize edilir ve se
 | Alt seviye | Erişilebilir kart |
 |---|---:|
 | A1.1 | 433 |
-| A1.2 | 572 |
-| A2.1 | 814 |
-| A2.2 | 749 |
+| A1.2 | 582 |
+| A2.1 | 839 |
+| A2.2 | 774 |
 | B1.1 | 198 |
 | B1.2 | 193 |
 | B2.1 | 212 |
 | B2.2 | 223 |
-| **Toplam** | **3.394** |
+| **Toplam** | **3.454** |
 
-WORDS + EXTRA_WORDS + EXTRA2–39 ve B_WORDS kaynaklarında toplam 3.428 kayıt bulunur; KAPITEL5 listesi ayrı olarak 105 kayıttır. B1–B2 bankasına bu turda yeni içerik eklenmedi. Uygulamanın aynı alt seviyedeki tekrarları tekilleştirme kuralıyla 3.394 erişilebilir seviye kartı oluşur. A1–A2 erişilebilir kart sayıları A1.1 433, A1.2 557, A2.1 789 ve A2.2 729 olmak üzere toplam 2.568'dir. Seviyeler arası tekrarları da çıkaran hedef sayımında global benzersiz başlık sayısı 3.324, A1–A2 benzersiz başlık sayısı 2.589'dur. Bu tur 38. pakette 60 yeni A1–A2 benzersiz kelime eklendi; ana kaynak kayıt sayısı 3.308'den 3.428'e çıktı.
+WORDS + EXTRA_WORDS + EXTRA2–40 ve B_WORDS kaynaklarında toplam 3.488 kayıt bulunur; KAPITEL5 listesi ayrı olarak 105 kayıttır. B1–B2 bankasına bu turda yeni içerik eklenmedi. Uygulamanın aynı alt seviyedeki tekrarları tekilleştirme kuralıyla 3.454 erişilebilir seviye kartı oluşur. A1–A2 erişilebilir kart sayıları A1.1 433, A1.2 582, A2.1 839 ve A2.2 774 olmak üzere toplam 2.628'dir. Seviyeler arası tekrarları da çıkaran hedef sayımında global benzersiz başlık sayısı 3.384, A1–A2 benzersiz başlık sayısı 2.649'dur. Bu tur 40. pakette 60 yeni A1–A2 benzersiz kelime eklendi; ana kaynak kayıt sayısı 3.428'den 3.488'e çıktı.
 
 ## 30 Kasım 2026 — A1–A2 Kelime Paketi 39
 
@@ -752,4 +752,17 @@ Kalıp kaynaklarında 962 kayıt ve 962 benzersiz ifade bulunur. Tekrarlar temiz
 - Kritik entegrasyon hatası düzeltildi: `index.html` içinde 33. ve 34. paketlerin script etiketleri iç içe geçmişti; bu nedenle 34. paket dosyası uygulamanın tarayıcı yükleme zincirinde çalışmıyordu. Etiketler ayrı ayrı kapatıldı; 34. paket yeniden etkinleştirildi ve 35. paket hem script zincirine hem ana `DB` havuzuna eklendi. Önceden kaynakta kayıtlı 34. paketin 60 kelimesi yeniden erişilebilir oldu; bu turdaki yeni 60 kelimeyle uygulama DB'sinde toplam erişilebilir kart artışı önceki gerçek çalışma durumuna göre **+120** oldu (önceden kaydedilmiş 60 + bu tur eklenen 60). Kaynak bankadaki net yeni benzersiz kelime artışı **+60** olarak raporlanır.
 - Service Worker çevrimdışı varlık listesine 35. paket eklendi; kabuk önbelleği v57 → **v58** yükseltildi.
 - Statik/sentetik doğrulama: 60 kayıt; seviye dağılımı 10/27/23; 60/60 normalize başlık ve Türkçe anlam tekilliği; zorunlu alanlar; artikel; çoğul/tekil notu; Almanca örnek ve Türkçe çeviri; paket JavaScript sözdizimi ve çalışma zamanı yüklemesi; HTML script etiketlerinin dengesi ve ayrı kapanışı; `DB` bağlantısı; Service Worker varlık ve sürüm eşleşmesi.
+- Gerçek tarayıcı, mobil cihaz ve Supabase oturumuyla uçtan uca test yapılmadı.
+
+
+## 1 Aralık 2026 — A1–A2 Kelime Paketi 40
+
+- Tema: müzik aletleri, müzik toplulukları ve dersleri, nota okuma, müzik teorisi ve ses ekipmanları.
+- Bu tur eklenen kayıt: **60**; seviye dağılımı A1.2 **10**, A2.1 **25**, A2.2 **25**. B1–B2 için yeni içerik üretilmedi.
+- Her kayıtta Almanca başlık ve artikel, çoğul veya tekil kullanım notu, Türkçe anlam, doğal Almanca örnek cümle, Türkçe çeviri ve tema alanı bulunur.
+- Adaylar temel WORDS, EXTRA_WORDS, EXTRA2–EXTRA39 ve B_WORDS kaynaklarının tamamıyla; artikelden bağımsız normalize Almanca başlık ve normalize Türkçe anlam üzerinden karşılaştırıldı. `das Becken` adayı mevcut anlamla çakıştığı için çıkarıldı; pakete alınan 60 kelimede başlık ve anlam tekrarı yoktur. Mevcut `die Note` (okul notu), `die Gitarre`, `das Klavier`, `das Schlagzeug`, `die Flöte`, `die Melodie`, `der Rhythmus`, `das Konzert` ve `das Mikrofon` gibi yakın alan sözcükleriyle karıştırılmadı; yeni terimler ayrı müzik aleti, teori veya ekipman kavramlarıdır.
+- Net artış: global benzersiz kelime **3.324 → 3.384**; A1–A2 benzersiz kelime **2.589 → 2.649**. Bu tur eklenen net yeni A1–A2 kelime **60**. 5.200 hedefinde ilerleme **%50,9**, kalan **2.551**.
+- Ana kelime kaynak kayıtları **3.428 → 3.488**; KAPITEL5 **105** kayıt olarak korundu. Erişilebilir kart toplamı **3.394 → 3.454**; A1–A2 erişilebilir kart toplamı **2.568 → 2.628**.
+- Uygulama entegrasyonu: `vocabulary-expansion-40.js` hem HTML script zincirine hem ana `DB` havuzuna eklendi. Service Worker çevrimdışı varlık listesine paket 40 eklendi; kabuk önbelleği v62 → **v63** yükseltildi.
+- Statik/sentetik doğrulama: 60 kayıt; seviye dağılımı 10/25/25; zorunlu alanlar; artikel; çoğul/tekil notu; örnek ve Türkçe çeviri; normalize başlık/anlam tekilliği; HTML script ve DB entegrasyon bağlantıları; Service Worker varlık ve sürüm eşleşmesi.
 - Gerçek tarayıcı, mobil cihaz ve Supabase oturumuyla uçtan uca test yapılmadı.
