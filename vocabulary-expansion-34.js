@@ -334,13 +334,13 @@ window.EXTRA34_WORDS = [
     "theme": "Kleidungspflege"
   },
   {
-    "word": "die Kleiderstange",
-    "tr": "giysi askı borusu",
-    "level": "A2.1",
-    "example": "Die Hemden hängen an der Kleiderstange.",
-    "exampleTr": "Gömlekler askı borusunda asılı.",
-    "forms": "Plural: die Kleiderstangen",
-    "theme": "Kleidung und Aufbewahrung"
+    "word": "der Bügelbrettbezug",
+    "tr": "ütü masası kılıfı",
+    "level": "A2.2",
+    "example": "Der Bügelbrettbezug ist abnehmbar und waschbar.",
+    "exampleTr": "Ütü masası kılıfı çıkarılabilir ve yıkanabilir.",
+    "forms": "Plural: die Bügelbrettbezüge",
+    "theme": "Kleidungspflege"
   },
   {
     "word": "der Kleidersack",
@@ -397,12 +397,12 @@ window.EXTRA34_WORDS = [
     "theme": "Waschen und Textilpflege"
   },
   {
-    "word": "die Wäschespinne",
-    "tr": "döner çamaşır kurutma askısı",
+    "word": "das Waschmittelfach",
+    "tr": "çamaşır makinesi deterjan gözü",
     "level": "A2.2",
-    "example": "Im Garten steht eine Wäschespinne.",
-    "exampleTr": "Bahçede döner çamaşır kurutma askısı var.",
-    "forms": "Plural: die Wäschespinnen",
+    "example": "Das Waschmittelfach muss regelmäßig gereinigt werden.",
+    "exampleTr": "Çamaşır makinesinin deterjan gözü düzenli olarak temizlenmelidir.",
+    "forms": "Plural: die Waschmittelfächer",
     "theme": "Waschen und Textilpflege"
   },
   {
