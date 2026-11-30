@@ -6,27 +6,27 @@ Son kontrol: 30 Kasım 2026
 
 | İçerik | Hedef | Mevcut | İlerleme | Kalan |
 |---|---:|---:|---:|---:|
-| Global benzersiz kelime başlıkları (tüm seviyeler) | — | 2.904 | — | — |
-| A1–A2 benzersiz kelime başlıkları | 5.200 | 2.169 | %41,7 | 3.031 |
+| Global benzersiz kelime başlıkları (tüm seviyeler) | — | 2.964 | — | — |
+| A1–A2 benzersiz kelime başlıkları | 5.200 | 2.229 | %42,9 | 2.971 |
 | Benzersiz kalıp / ifade | 1.400 | 962 | %68,7 | 438 |
 
 ### Kelimeler — alt seviyelere göre
 
-Global benzersiz başlık sayısı artikelden bağımsız normalize edilir ve seviyeler arası tekrarlar tek kez sayılır. Güncel global benzersiz başlık sayısı **2.904**, bunun A1–A2 bölümündeki benzersiz başlık sayısı **2.169**'dur. 5.200 kelimelik hedef yalnızca A1–A2 için izlenir; global sayı ayrı raporlanır. Aşağıdaki tablo, uygulamadaki erişilebilir seviye kartlarını gösterir; KAPITEL5 listesi ayrı tutulur.
+Global benzersiz başlık sayısı artikelden bağımsız normalize edilir ve seviyeler arası tekrarlar tek kez sayılır. Güncel global benzersiz başlık sayısı **2.964**, bunun A1–A2 bölümündeki benzersiz başlık sayısı **2.229**'dur. 5.200 kelimelik hedef yalnızca A1–A2 için izlenir; global sayı ayrı raporlanır. Aşağıdaki tablo, uygulamadaki erişilebilir seviye kartlarını gösterir; KAPITEL5 listesi ayrı tutulur.
 
 | Alt seviye | Erişilebilir kart |
 |---|---:|
 | A1.1 | 433 |
-| A1.2 | 484 |
-| A2.1 | 622 |
-| A2.2 | 609 |
+| A1.2 | 496 |
+| A2.1 | 650 |
+| A2.2 | 629 |
 | B1.1 | 198 |
 | B1.2 | 193 |
 | B2.1 | 212 |
 | B2.2 | 223 |
-| **Toplam** | **2.974** |
+| **Toplam** | **3.034** |
 
-WORDS + EXTRA_WORDS + EXTRA2–32 ve B_WORDS kaynaklarında toplam 3.008 kayıt bulunur; KAPITEL5 listesi ayrı olarak 105 kayıttır. B1–B2 bankasına bu turda yeni içerik eklenmedi. Uygulamanın aynı alt seviyedeki tekrarları tekilleştirme kuralıyla 2.974 erişilebilir seviye kartı oluşur. A1–A2 erişilebilir kart sayıları A1.1 433, A1.2 484, A2.1 622 ve A2.2 609 olmak üzere toplam 2.148'dir. Seviyeler arası tekrarları da çıkaran hedef sayımında global benzersiz başlık sayısı 2.904, A1–A2 benzersiz başlık sayısı 2.169'dur. Bu turun 60 yeni kaydı hem global hem A1–A2 benzersiz sayısına net +60 ekler; ana kaynak kayıt sayısı da 2.948'den 3.008'e çıkar.
+WORDS + EXTRA_WORDS + EXTRA2–33 ve B_WORDS kaynaklarında toplam 3.068 kayıt bulunur; KAPITEL5 listesi ayrı olarak 105 kayıttır. B1–B2 bankasına bu turda yeni içerik eklenmedi. Uygulamanın aynı alt seviyedeki tekrarları tekilleştirme kuralıyla 3.034 erişilebilir seviye kartı oluşur. A1–A2 erişilebilir kart sayıları A1.1 433, A1.2 496, A2.1 650 ve A2.2 629 olmak üzere toplam 2.208'dir. Seviyeler arası tekrarları da çıkaran hedef sayımında global benzersiz başlık sayısı 2.964, A1–A2 benzersiz başlık sayısı 2.229'dur. 33. paketin 60 yeni kaydı global ve A1–A2 benzersiz sayılarına net +60 ekledi; ana kaynak kayıt sayısı 3.008'den 3.068'e çıktı.
 
 ### Kalıplar — alt seviyelere göre
 
@@ -656,4 +656,18 @@ Kalıp kaynaklarında 962 kayıt ve 962 benzersiz ifade bulunur. Tekrarlar temiz
 - `index.html` yükleme zincirine ve ana `DB` havuzuna `EXTRA32_WORDS` eklendi. Yeni kayıtlar mevcut 31 paketin sonuna eklenir; eski kelime ilerleme kimlikleri, yerel kayıt anahtarı ve Supabase şeması değiştirilmedi.
 - Service Worker çevrimdışı varlık listesine paket eklendi; kabuk önbelleği v54 → v55 yükseltildi.
 - Statik/sentetik doğrulama: 60 kayıt; seviye dağılımı 15/25/20; 60/60 normalize başlık ve Türkçe anlam tekilliği; zorunlu alanlar; artikel; çoğul/tekil notu; Almanca örnek ve Türkçe çeviri; HTML script/DB bağlantısı; Service Worker varlık ve sürüm eşleşmesi.
+- Gerçek tarayıcı, mobil cihaz ve Supabase oturumuyla uçtan uca test yapılmadı.
+
+
+## 30 Kasım — A1–A2 bahçe bakımı, bitkiler, toprak ve bahçe canlıları için 60 yeni benzersiz kelime (paket 33)
+
+- Yeni `vocabulary-expansion-33.js` paketine 60 isim eklendi: bahçe mobilyaları, çiçekler ve bitki bölümleri (12); bahçe araçları, yatakları, sulama, dikim ve yaygın bitkiler (28); süs bitkileri, toprak türleri, bitki zararlıları ve bahçe canlıları (20).
+- Seviye dağılımı: A1.2 12, A2.1 28, A2.2 20. B1–B2 için yeni içerik üretilmedi.
+- Her kayıtta doğru artikel/cinsiyet Almanca başlıkta; Türkçe anlam, seviyeye uygun Almanca örnek cümle ve Türkçe çevirisi, çoğul biçimi veya tekil kullanım notu ve tema alanı bulunur. `der Setzling` (dikime hazır genç fide) ile `der Keimling` (tohumdan yeni çıkan filiz) ayrı gelişim aşamaları olarak tanımlandı; `die Blüte` ile `die Knospe` de birbirinden ayrıldı.
+- 60 aday; temel `WORDS`, `KAPITEL5`, `B_WORDS` ve `EXTRA_WORDS`–`EXTRA32_WORDS` kaynaklarının tamamıyla karşılaştırıldı. Artikelden bağımsız normalize Almanca başlık ve normalize Türkçe anlam denetiminde seçilen 60 kayıtta mevcut bankalarla çakışma yok; paket içinde de 60/60 başlık ve anlam tekil. İlk aday taramasında mevcut bahçe/bitki bankalarında bulunan 21 kayıt çıkarıldı; yakın anlamlı araç, bitki ve bahçe eşyaları ayrı kelime gibi sayılmadı.
+- Net artış: global benzersiz kelime 2.904 → **2.964**; A1–A2 benzersiz kelime 2.169 → **2.229**. Bu tur net yeni benzersiz kelime artışı **60**. 5.200 A1–A2 hedefinde ilerleme **%42,9**, kalan **2.971**.
+- Ana kelime kaynak kayıtları 3.008 → **3.068**; KAPITEL5 105 kayıt olarak korundu. Erişilebilir alt seviye kartları A1.2 484 → **496**, A2.1 622 → **650**, A2.2 609 → **629**; A1.1 433 olarak korundu. A1–A2 erişilebilir kart toplamı 2.148 → **2.208**; tüm seviyelerde erişilebilir kart toplamı 2.974 → **3.034**.
+- `index.html` yükleme zincirine ve ana `DB` kelime havuzuna `EXTRA33_WORDS` eklendi. Yeni kayıtlar önceki paketlerin sonuna eklenir; mevcut kelime ilerleme kimlikleri, yerel kayıt anahtarı ve Supabase şeması değiştirilmedi.
+- Service Worker çevrimdışı varlık listesine paket eklendi; kabuk önbelleği v55 → v56 yükseltildi.
+- Statik/sentetik doğrulama: 60 kayıt; seviye dağılımı 12/28/20; 60/60 normalize başlık ve Türkçe anlam tekilliği; zorunlu alanlar; artikel; çoğul/tekil notu; Almanca örnek ve Türkçe çeviri; paket JavaScript sözdizimi ve yükleme; HTML script/DB bağlantısı; Service Worker varlık ve sürüm eşleşmesi.
 - Gerçek tarayıcı, mobil cihaz ve Supabase oturumuyla uçtan uca test yapılmadı.
