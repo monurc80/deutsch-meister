@@ -20,15 +20,15 @@ Global benzersiz başlık sayısı artikelden bağımsız normalize edilir ve se
 |---|---:|
 | A1.1 | 433 |
 | A1.2 | 512 |
-| A2.1 | 678 |
-| A2.2 | 645 |
+| A2.1 | 676 |
+| A2.2 | 647 |
 | B1.1 | 198 |
 | B1.2 | 193 |
 | B2.1 | 212 |
 | B2.2 | 223 |
 | **Toplam** | **3.094** |
 
-WORDS + EXTRA_WORDS + EXTRA2–34 ve B_WORDS kaynaklarında toplam 3.128 kayıt bulunur; KAPITEL5 listesi ayrı olarak 105 kayıttır. B1–B2 bankasına bu turda yeni içerik eklenmedi. Uygulamanın aynı alt seviyedeki tekrarları tekilleştirme kuralıyla 3.094 erişilebilir seviye kartı oluşur. A1–A2 erişilebilir kart sayıları A1.1 433, A1.2 512, A2.1 678 ve A2.2 645 olmak üzere toplam 2.268'dir. Seviyeler arası tekrarları da çıkaran hedef sayımında global benzersiz başlık sayısı 3.024, A1–A2 benzersiz başlık sayısı 2.289'dur. 34. paketin 60 yeni kaydı global ve A1–A2 benzersiz sayılarına net +60 ekledi; ana kaynak kayıt sayısı 3.068'den 3.128'e çıktı.
+WORDS + EXTRA_WORDS + EXTRA2–34 ve B_WORDS kaynaklarında toplam 3.128 kayıt bulunur; KAPITEL5 listesi ayrı olarak 105 kayıttır. B1–B2 bankasına bu turda yeni içerik eklenmedi. Uygulamanın aynı alt seviyedeki tekrarları tekilleştirme kuralıyla 3.094 erişilebilir seviye kartı oluşur. A1–A2 erişilebilir kart sayıları A1.1 433, A1.2 512, A2.1 676 ve A2.2 647 olmak üzere toplam 2.268'dir. Seviyeler arası tekrarları da çıkaran hedef sayımında global benzersiz başlık sayısı 3.024, A1–A2 benzersiz başlık sayısı 2.289'dur. 34. paketin 60 yeni kaydı global ve A1–A2 benzersiz sayılarına net +60 ekledi; ana kaynak kayıt sayısı 3.068'den 3.128'e çıktı.
 
 ### Kalıplar — alt seviyelere göre
 
@@ -677,13 +677,13 @@ Kalıp kaynaklarında 962 kayıt ve 962 benzersiz ifade bulunur. Tekrarlar temiz
 
 ## 30 Kasım — A1–A2 kıyafet, dikiş, çamaşır ve tekstil bakımı için 60 yeni benzersiz kelime (paket 34)
 
-- Yeni `vocabulary-expansion-34.js` paketine 60 isim eklendi: kıyafet ve kumaş türleri (16); dikiş, terzilik ve giysi parçaları (20); yıkama, tekstil bakımı, örgü ve ayakkabı bakımı (24).
-- Seviye dağılımı: A1.2 16, A2.1 28, A2.2 16. B1–B2 için yeni içerik üretilmedi.
+- Yeni `vocabulary-expansion-34.js` paketine 60 isim eklendi: kıyafet ve kumaş türleri (16); dikiş, terzilik ve giysi parçaları (21); yıkama, tekstil bakımı, örgü ve ayakkabı bakımı (23).
+- Seviye dağılımı: A1.2 16, A2.1 26, A2.2 18. B1–B2 için yeni içerik üretilmedi.
 - Her kayıtta doğru artikel/cinsiyet Almanca başlıkta; Türkçe anlam, seviyeye uygun Almanca örnek cümle ve Türkçe çevirisi, çoğul biçimi veya tekil kullanım notu ve tema alanı bulunur. Malzeme ve bakım ürünü adlarında doğal tekil kullanım notu verildi. `der Schneider` ve `die Schneiderin` erkek/kadın terzi olarak ayrı sözlüksel başlıklardır.
 - 60 aday; temel `WORDS`, `KAPITEL5`, `B_WORDS` ve `EXTRA_WORDS`–`EXTRA33_WORDS` kaynaklarının tamamıyla karşılaştırıldı. Artikelden bağımsız normalize Almanca başlık ve normalize Türkçe anlam denetiminde mevcut bankalarla çakışma yok; paket içinde de 60/60 başlık ve anlam tekil.
 - Net artış: global benzersiz kelime 2.964 → **3.024**; A1–A2 benzersiz kelime 2.229 → **2.289**. Bu tur net yeni benzersiz kelime artışı **60**. 5.200 A1–A2 hedefinde ilerleme **%44,0**, kalan **2.911**.
-- Ana kelime kaynak kayıtları 3.068 → **3.128**; KAPITEL5 105 kayıt olarak korundu. Erişilebilir alt seviye kartları A1.2 496 → **512**, A2.1 650 → **678**, A2.2 629 → **645**; A1.1 433 olarak korundu. A1–A2 erişilebilir kart toplamı 2.208 → **2.268**; tüm seviyelerde erişilebilir kart toplamı 3.034 → **3.094**.
+- Ana kelime kaynak kayıtları 3.068 → **3.128**; KAPITEL5 105 kayıt olarak korundu. Erişilebilir alt seviye kartları A1.2 496 → **512**, A2.1 650 → **676**, A2.2 629 → **647**; A1.1 433 olarak korundu. A1–A2 erişilebilir kart toplamı 2.208 → **2.268**; tüm seviyelerde erişilebilir kart toplamı 3.034 → **3.094**.
 - `index.html` yükleme zincirine ve ana `DB` kelime havuzuna `EXTRA34_WORDS` eklendi. Yeni kayıtlar önceki paketlerin sonuna eklenir; mevcut kelime ilerleme kimlikleri, yerel kayıt anahtarı ve Supabase şeması değiştirilmedi.
 - Service Worker çevrimdışı varlık listesine paket eklendi; kabuk önbelleği v56 → v57 yükseltildi.
-- Statik/sentetik doğrulama: 60 kayıt; seviye dağılımı 16/28/16; 60/60 normalize başlık ve Türkçe anlam tekilliği; zorunlu alanlar; artikel; çoğul/tekil notu; Almanca örnek ve Türkçe çeviri; paket JavaScript veri yapısı; HTML script/DB bağlantısı; Service Worker varlık ve sürüm eşleşmesi.
+- Statik/sentetik doğrulama: 60 kayıt; seviye dağılımı 16/26/18; 60/60 normalize başlık ve Türkçe anlam tekilliği; zorunlu alanlar; artikel; çoğul/tekil notu; Almanca örnek ve Türkçe çeviri; paket JavaScript veri yapısı; HTML script/DB bağlantısı; Service Worker varlık ve sürüm eşleşmesi.
 - Gerçek tarayıcı, mobil cihaz ve Supabase oturumuyla uçtan uca test yapılmadı.
