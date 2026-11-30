@@ -6,29 +6,29 @@ Son kontrol: 30 Kasım 2026
 
 | İçerik | Hedef | Mevcut | İlerleme | Kalan |
 |---|---:|---:|---:|---:|
-| Global benzersiz kelime başlıkları (tüm seviyeler) | — | 3.024 | — | — |
-| A1–A2 benzersiz kelime başlıkları | 5.200 | 2.289 | %44,0 | 2.911 |
+| Global benzersiz kelime başlıkları (tüm seviyeler) | — | 3.084 | — | — |
+| A1–A2 benzersiz kelime başlıkları | 5.200 | 2.349 | %45,2 | 2.851 |
 | Benzersiz kalıp / ifade | 1.400 | 962 | %68,7 | 438 |
-| Ana kelime kaynak kayıtları | — | 3.128 | — | — |
+| Ana kelime kaynak kayıtları | — | 3.188 | — | — |
 | Bu tur eklenen net yeni A1–A2 kelime | — | 60 | — | — |
 
 ### Kelimeler — alt seviyelere göre
 
-Global benzersiz başlık sayısı artikelden bağımsız normalize edilir ve seviyeler arası tekrarlar tek kez sayılır. Güncel global benzersiz başlık sayısı **3.024**, bunun A1–A2 bölümündeki benzersiz başlık sayısı **2.289**'dur. 5.200 kelimelik hedef yalnızca A1–A2 için izlenir; global sayı ayrı raporlanır. Aşağıdaki tablo, uygulamadaki erişilebilir seviye kartlarını gösterir; KAPITEL5 listesi ayrı tutulur.
+Global benzersiz başlık sayısı artikelden bağımsız normalize edilir ve seviyeler arası tekrarlar tek kez sayılır. Güncel global benzersiz başlık sayısı **3.084**, bunun A1–A2 bölümündeki benzersiz başlık sayısı **2.349**'dur. 5.200 kelimelik hedef yalnızca A1–A2 için izlenir; global sayı ayrı raporlanır. Aşağıdaki tablo, uygulamadaki erişilebilir seviye kartlarını gösterir; KAPITEL5 listesi ayrı tutulur.
 
 | Alt seviye | Erişilebilir kart |
 |---|---:|
 | A1.1 | 433 |
-| A1.2 | 512 |
-| A2.1 | 677 |
-| A2.2 | 646 |
+| A1.2 | 522 |
+| A2.1 | 704 |
+| A2.2 | 669 |
 | B1.1 | 198 |
 | B1.2 | 193 |
 | B2.1 | 212 |
 | B2.2 | 223 |
-| **Toplam** | **3.094** |
+| **Toplam** | **3.154** |
 
-WORDS + EXTRA_WORDS + EXTRA2–34 ve B_WORDS kaynaklarında toplam 3.128 kayıt bulunur; KAPITEL5 listesi ayrı olarak 105 kayıttır. B1–B2 bankasına bu turda yeni içerik eklenmedi. Uygulamanın aynı alt seviyedeki tekrarları tekilleştirme kuralıyla 3.094 erişilebilir seviye kartı oluşur. A1–A2 erişilebilir kart sayıları A1.1 433, A1.2 512, A2.1 677 ve A2.2 646 olmak üzere toplam 2.268'dir. Seviyeler arası tekrarları da çıkaran hedef sayımında global benzersiz başlık sayısı 3.024, A1–A2 benzersiz başlık sayısı 2.289'dur. 34. paketin 60 yeni kaydı global ve A1–A2 benzersiz sayılarına net +60 ekledi; ana kaynak kayıt sayısı 3.068'den 3.128'e çıktı.
+WORDS + EXTRA_WORDS + EXTRA2–35 ve B_WORDS kaynaklarında toplam 3.188 kayıt bulunur; KAPITEL5 listesi ayrı olarak 105 kayıttır. B1–B2 bankasına bu turda yeni içerik eklenmedi. Uygulamanın aynı alt seviyedeki tekrarları tekilleştirme kuralıyla 3.154 erişilebilir seviye kartı oluşur. A1–A2 erişilebilir kart sayıları A1.1 433, A1.2 522, A2.1 704 ve A2.2 669 olmak üzere toplam 2.328'dir. Seviyeler arası tekrarları da çıkaran hedef sayımında global benzersiz başlık sayısı 3.084, A1–A2 benzersiz başlık sayısı 2.349'dur. Bu tur 35. pakette 60 yeni A1–A2 benzersiz kelime eklendi. Ayrıca denetimde 34. paketin script etiketi hatalı iç içe geçtiği için uygulama yüklemesinde devre dışı kaldığı görüldü; HTML zinciri düzeltilerek önceki 60 kayıt da yeniden erişilebilir hâle getirildi. Böylece çalışma öncesi uygulama DB'sine göre erişilebilir kart artışı 120 oldu (önceden kaydedilmiş 60 + bu tur eklenen 60); ana kaynak kayıt sayısı 3.128'den 3.188'e çıktı.
 
 ### Kalıplar — alt seviyelere göre
 
@@ -686,4 +686,18 @@ Kalıp kaynaklarında 962 kayıt ve 962 benzersiz ifade bulunur. Tekrarlar temiz
 - `index.html` yükleme zincirine ve ana `DB` kelime havuzuna `EXTRA34_WORDS` eklendi. Yeni kayıtlar önceki paketlerin sonuna eklenir; mevcut kelime ilerleme kimlikleri, yerel kayıt anahtarı ve Supabase şeması değiştirilmedi.
 - Service Worker çevrimdışı varlık listesine paket eklendi; kabuk önbelleği v56 → v57 yükseltildi.
 - Statik/sentetik doğrulama: 60 kayıt; seviye dağılımı 16/27/17; 60/60 normalize başlık ve Türkçe anlam tekilliği; zorunlu alanlar; artikel; çoğul/tekil notu; Almanca örnek ve Türkçe çeviri; paket JavaScript veri yapısı; HTML script/DB bağlantısı; Service Worker varlık ve sürüm eşleşmesi.
+- Gerçek tarayıcı, mobil cihaz ve Supabase oturumuyla uçtan uca test yapılmadı.
+
+
+## 30 Kasım — A1–A2 ev onarımı, su ve elektrik tesisatı, enerji ve atık ayrıştırma için 60 yeni benzersiz kelime (paket 35)
+
+- Yeni `vocabulary-expansion-35.js` paketine 60 isim eklendi: ev yenileme ve onarım araçları (20); su, gaz, elektrik ve enerji sistemleri (26); atık ayrıştırma ve geri dönüşüm (14).
+- Seviye dağılımı: A1.2 10, A2.1 27, A2.2 23. B1–B2 için yeni içerik üretilmedi.
+- Her kayıtta doğru artikel/cinsiyet Almanca başlıkta; Türkçe anlam, seviyeye uygun Almanca örnek cümle ve Türkçe çevirisi, çoğul biçimi veya tekil kullanım notu ve tema alanı bulunur. Malzeme adlarında doğal tekil kullanım notu verildi; `die Solaranlage`, `die Photovoltaikanlage` ve `die Solarzelle` sırasıyla genel güneş enerjisi sistemi, elektrik üreten fotovoltaik sistem ve sistemin hücresi olarak ayrıştırıldı.
+- Adaylar temel `WORDS`, `KAPITEL5`, `B_WORDS`, `EXTRA_WORDS` ve `EXTRA2_WORDS`–`EXTRA34_WORDS` kaynaklarıyla karşılaştırıldı. Artikelden bağımsız normalize başlık ve Türkçe anlam kontrolleri yapıldı; paket içinde 60/60 başlık ve anlam tekil. İlk taramada mevcut bankalarda bulunan 40'tan fazla başlık veya yakın anlamlı aday elendi; örneğin `der Eimer`, `der Lichtschalter`, `der Wasserhahn`, `die Heizkosten`, `die Jalousie`, `der Schwamm`, `das Putzmittel`, `der Sicherungskasten`, `die Glühbirne`, `der Stromausfall`, `die Nebenkostenabrechnung`, `die Biotonne`, `der Abfluss`, `der Komposthaufen`, `die Türklinke`/`der Türgriff` ve `die Regenrinne`/`die Dachrinne` gibi tekrarlar yeni kelime olarak sayılmadı.
+- Net yeni artış: global benzersiz kelime 3.024 → **3.084**; A1–A2 benzersiz kelime 2.289 → **2.349**. Bu tur eklenen net yeni A1–A2 kelime **60**. 5.200 hedefinde ilerleme **%45,2**, kalan **2.851**.
+- Ana kelime kaynak kayıtları 3.128 → **3.188**; KAPITEL5 105 kayıt olarak korundu. Bu turun yeni paket dağılımı A1.2 +10, A2.1 +27, A2.2 +23'tür. Güncel erişilebilir alt seviye kartları A1.1 433, A1.2 522, A2.1 704, A2.2 669; B1.1 198, B1.2 193, B2.1 212, B2.2 223; toplam **3.154** karttır. A1–A2 erişilebilir kart toplamı **2.328**'dir.
+- Kritik entegrasyon hatası düzeltildi: `index.html` içinde 33. ve 34. paketlerin script etiketleri iç içe geçmişti; bu nedenle 34. paket dosyası uygulamanın tarayıcı yükleme zincirinde çalışmıyordu. Etiketler ayrı ayrı kapatıldı; 34. paket yeniden etkinleştirildi ve 35. paket hem script zincirine hem ana `DB` havuzuna eklendi. Önceden kaynakta kayıtlı 34. paketin 60 kelimesi yeniden erişilebilir oldu; bu turdaki yeni 60 kelimeyle uygulama DB'sinde toplam erişilebilir kart artışı önceki gerçek çalışma durumuna göre **+120** oldu (önceden kaydedilmiş 60 + bu tur eklenen 60). Kaynak bankadaki net yeni benzersiz kelime artışı **+60** olarak raporlanır.
+- Service Worker çevrimdışı varlık listesine 35. paket eklendi; kabuk önbelleği v57 → **v58** yükseltildi.
+- Statik/sentetik doğrulama: 60 kayıt; seviye dağılımı 10/27/23; 60/60 normalize başlık ve Türkçe anlam tekilliği; zorunlu alanlar; artikel; çoğul/tekil notu; Almanca örnek ve Türkçe çeviri; paket JavaScript sözdizimi ve çalışma zamanı yüklemesi; HTML script etiketlerinin dengesi ve ayrı kapanışı; `DB` bağlantısı; Service Worker varlık ve sürüm eşleşmesi.
 - Gerçek tarayıcı, mobil cihaz ve Supabase oturumuyla uçtan uca test yapılmadı.
