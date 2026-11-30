@@ -6,26 +6,26 @@ Son kontrol: 30 Kasım 2026
 
 | İçerik | Hedef | Mevcut | İlerleme | Kalan |
 |---|---:|---:|---:|---:|
-| Benzersiz kelime başlıkları (seviyeler arası tekrarlar çıkarılmış) | 5.200 | 2.664 | %51,2 | 2.536 |
+| Benzersiz kelime başlıkları (seviyeler arası tekrarlar çıkarılmış) | 5.200 | 2.724 | %52,4 | 2.476 |
 | Benzersiz kalıp / ifade | 1.400 | 962 | %68,7 | 438 |
 
 ### Kelimeler — alt seviyelere göre
 
-Global benzersiz başlık sayısı, artikelden bağımsız normalize edilerek tüm seviyelerde tekrar eden başlıklar tek kez sayılarak hesaplanır. A1–A2 içinde bu yöntemle **1.929** benzersiz başlık vardır. Aşağıdaki tablo ise uygulamadaki ayrı seviye öğrenme kartlarını gösterir; aynı başlık farklı seviyelerde tekrar edebilir.
+Global benzersiz başlık sayısı, artikelden bağımsız normalize edilerek tüm seviyelerde tekrar eden başlıklar tek kez sayılarak hesaplanır. A1–A2 içinde bu yöntemle **1.989** benzersiz başlık vardır. Aşağıdaki tablo ise uygulamadaki ayrı seviye öğrenme kartlarını gösterir; aynı başlık farklı seviyelerde tekrar edebilir.
 
 | Alt seviye | Erişilebilir kart |
 |---|---:|
 | A1.1 | 433 |
-| A1.2 | 445 |
-| A2.1 | 541 |
-| A2.2 | 549 |
+| A1.2 | 457 |
+| A2.1 | 569 |
+| A2.2 | 569 |
 | B1.1 | 198 |
 | B1.2 | 193 |
 | B2.1 | 212 |
 | B2.2 | 223 |
-| **Toplam** | **2.794** |
+| **Toplam** | **2.854** |
 
-WORDS + EXTRA1–28 ana kelime kaynaklarında 2.768 kayıt ve KAPITEL5 listesinde 105 kayıt bulunur. B1–B2 bankası değişmemiştir. Uygulamanın aynı alt seviyedeki tekrarları tekilleştirme kuralıyla 2.794 erişilebilir seviye kartı oluşur. A1–A2 erişilebilir kart sayıları A1.1 433, A1.2 445, A2.1 541 ve A2.2 549 olmak üzere toplam 1.968'dir. Hedef takibinde seviyeler arası tekrarlar da çıkarılır; bu yöntemle global benzersiz başlık sayısı 2.664, A1–A2 global benzersiz başlık sayısı 1.929'dur.
+WORDS + EXTRA1–29 ana kelime kaynaklarında 2.828 kayıt ve KAPITEL5 listesinde 105 kayıt bulunur. B1–B2 bankası değişmemiştir. Uygulamanın aynı alt seviyedeki tekrarları tekilleştirme kuralıyla 2.854 erişilebilir seviye kartı oluşur. A1–A2 erişilebilir kart sayıları A1.1 433, A1.2 457, A2.1 569 ve A2.2 569 olmak üzere toplam 2.028'dir. Hedef takibinde seviyeler arası tekrarlar da çıkarılır; bu yöntemle global benzersiz başlık sayısı 2.724, A1–A2 global benzersiz başlık sayısı 1.989'dur.
 
 ### Kalıplar — alt seviyelere göre
 
@@ -598,4 +598,18 @@ Kalıp kaynaklarında 962 kayıt ve 962 benzersiz ifade bulunur. Tekrarlar temiz
 - `index.html` yükleme zincirine ve ana `DB` kelime havuzuna `EXTRA28_WORDS` eklendi. Paket, mevcut kelimelerin sonuna eklendi; eski ilerleme kimlikleri, yerel kayıt anahtarı ve Supabase şeması değiştirilmedi.
 - Service Worker çevrimdışı varlık listesine paket eklendi; kabuk önbelleği v50 → v51 yükseltildi.
 - Statik/sentetik doğrulama: 60 kayıt; 60/60 benzersiz normalize başlık ve Türkçe anlam; zorunlu alanlar; artikel; A1–A2 seviye dağılımı; çoğul/tekil notu; Almanca örnek ve Türkçe çeviri; HTML script/DB bağlantısı; Service Worker varlık ve sürüm eşleşmesi.
+- Gerçek tarayıcı, mobil cihaz ve Supabase oturumuyla uçtan uca test yapılmadı.
+
+
+## 30 Kasım — A1–A2 çiftlik yaşamı, tarla tarımı, süt üretimi ve hayvancılık için 60 yeni benzersiz kelime (paket 29)
+
+- Yeni vocabulary-expansion-29.js paketine 60 isim eklendi: çiftlik yaşamı ve hayvanlar (12), tarım ve hasat (28), toprak bakımı, süt üretimi, hayvan besleme ve arıcılık (20).
+- Seviye dağılımı: A1.2 12, A2.1 28, A2.2 20. B1–B2 için yeni içerik üretilmedi.
+- Her kayıtta artikel/cinsiyet Almanca başlıkta; Türkçe anlam, seviyeye uygun Almanca örnek ve Türkçe çevirisi, çoğul biçimi veya çoğul kullanılmama notu ve tema alanı bulunur.
+- Paket başlıkları ve Türkçe anlamları, temel WORDS, KAPITEL5, B_WORDS ve EXTRA1_WORDS–EXTRA28_WORDS kaynaklarıyla artikelden bağımsız normalize başlık ve normalize Türkçe anlam üzerinden denetlendi. İlk aday taramasında mevcut der Zaun kaydı bulunduğu için çıkarıldı ve das Hoftor ile değiştirildi; der Futtertrog de mevcut hayvan mama kabına yakın anlamı nedeniyle die Tränke ile değiştirildi. Son pakette 60/60 başlık ve Türkçe anlam tekil; paket içi tekrar yok.
+- Net artış: global benzersiz kelime 2.664 → **2.724**; A1–A2 benzersiz kelime 1.929 → **1.989**. Bu tur net artış **60**; 5.200 hedefinde ilerleme **%52,4**, kalan **2.476**.
+- Erişilebilir alt seviye kartları: A1.2 445 → **457**, A2.1 541 → **569**, A2.2 549 → **569**; A1.1 433 olarak korundu. A1–A2 erişilebilir kart toplamı 1.968 → **2.028**; tüm seviyelerde erişilebilir kart toplamı 2.794 → **2.854**. Ana kelime kaynak kayıtları 2.768 → **2.828**; KAPITEL5 105 kayıt olarak korundu.
+- index.html yükleme zincirine ve ana DB kelime havuzuna EXTRA29_WORDS eklendi. Yeni kayıtlar önceki kayıtların sonuna eklenir; eski ilerleme kimlikleri, yerel kayıt anahtarı ve Supabase şeması değiştirilmedi.
+- Service Worker çevrimdışı varlık listesine paket eklendi; kabuk önbelleği v51 → v52 yükseltildi.
+- Statik/sentetik doğrulama: 60 kayıt; 60/60 benzersiz normalize başlık ve Türkçe anlam; zorunlu alanlar; artikel; seviye dağılımı; çoğul/tekil notu; Almanca örnek ve Türkçe çeviri; HTML script/DB bağlantısı; Service Worker varlık ve sürüm eşleşmesi. JavaScript paket sözdizimi ve kayıt alanları kontrol edildi.
 - Gerçek tarayıcı, mobil cihaz ve Supabase oturumuyla uçtan uca test yapılmadı.
