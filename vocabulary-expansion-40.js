@@ -379,22 +379,22 @@ window.EXTRA40_WORDS = [
     "theme": "Noten und Musiktheorie"
   },
   {
-    "word": "die ganze Note",
-    "tr": "birlik nota",
+    "word": "die Klaviertaste",
+    "tr": "piyano tuşu",
     "level": "A2.2",
-    "example": "Eine ganze Note dauert in diesem Takt vier Schläge.",
-    "exampleTr": "Bu ölçüde birlik nota dört vuruş sürer.",
-    "forms": "Plural: ganze Noten",
-    "theme": "Noten und Musiktheorie"
+    "example": "Die Klaviertaste ist weiß.",
+    "exampleTr": "Piyano tuşu beyazdır.",
+    "forms": "Plural: die Klaviertasten",
+    "theme": "Musikinstrumente"
   },
   {
-    "word": "die halbe Note",
-    "tr": "ikilik nota",
+    "word": "der Gitarrenständer",
+    "tr": "gitar standı",
     "level": "A2.2",
-    "example": "Eine halbe Note dauert in diesem Takt zwei Schläge.",
-    "exampleTr": "Bu ölçüde ikilik nota iki vuruş sürer.",
-    "forms": "Plural: halbe Noten",
-    "theme": "Noten und Musiktheorie"
+    "example": "Der Gitarrenständer steht neben dem Verstärker.",
+    "exampleTr": "Gitar standı amfinin yanında duruyor.",
+    "forms": "Plural: die Gitarrenständer",
+    "theme": "Musiktechnik"
   },
   {
     "word": "die Tonhöhe",
