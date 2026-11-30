@@ -6,29 +6,29 @@ Son kontrol: 30 Kasım 2026
 
 | İçerik | Hedef | Mevcut | İlerleme | Kalan |
 |---|---:|---:|---:|---:|
-| Global benzersiz kelime başlıkları (tüm seviyeler) | — | 3.084 | — | — |
-| A1–A2 benzersiz kelime başlıkları | 5.200 | 2.349 | %45,2 | 2.851 |
+| Global benzersiz kelime başlıkları (tüm seviyeler) | — | 3.144 | — | — |
+| A1–A2 benzersiz kelime başlıkları | 5.200 | 2.409 | %46,3 | 2.791 |
 | Benzersiz kalıp / ifade | 1.400 | 962 | %68,7 | 438 |
-| Ana kelime kaynak kayıtları | — | 3.188 | — | — |
+| Ana kelime kaynak kayıtları | — | 3.248 | — | — |
 | Bu tur eklenen net yeni A1–A2 kelime | — | 60 | — | — |
 
 ### Kelimeler — alt seviyelere göre
 
-Global benzersiz başlık sayısı artikelden bağımsız normalize edilir ve seviyeler arası tekrarlar tek kez sayılır. Güncel global benzersiz başlık sayısı **3.084**, bunun A1–A2 bölümündeki benzersiz başlık sayısı **2.349**'dur. 5.200 kelimelik hedef yalnızca A1–A2 için izlenir; global sayı ayrı raporlanır. Aşağıdaki tablo, uygulamadaki erişilebilir seviye kartlarını gösterir; KAPITEL5 listesi ayrı tutulur.
+Global benzersiz başlık sayısı artikelden bağımsız normalize edilir ve seviyeler arası tekrarlar tek kez sayılır. Güncel global benzersiz başlık sayısı **3.144**, bunun A1–A2 bölümündeki benzersiz başlık sayısı **2.409**'dur. 5.200 kelimelik hedef yalnızca A1–A2 için izlenir; global sayı ayrı raporlanır. Aşağıdaki tablo, uygulamadaki erişilebilir seviye kartlarını gösterir; KAPITEL5 listesi ayrı tutulur.
 
 | Alt seviye | Erişilebilir kart |
 |---|---:|
 | A1.1 | 433 |
-| A1.2 | 522 |
-| A2.1 | 704 |
-| A2.2 | 669 |
+| A1.2 | 534 |
+| A2.1 | 732 |
+| A2.2 | 689 |
 | B1.1 | 198 |
 | B1.2 | 193 |
 | B2.1 | 212 |
 | B2.2 | 223 |
-| **Toplam** | **3.154** |
+| **Toplam** | **3.214** |
 
-WORDS + EXTRA_WORDS + EXTRA2–35 ve B_WORDS kaynaklarında toplam 3.188 kayıt bulunur; KAPITEL5 listesi ayrı olarak 105 kayıttır. B1–B2 bankasına bu turda yeni içerik eklenmedi. Uygulamanın aynı alt seviyedeki tekrarları tekilleştirme kuralıyla 3.154 erişilebilir seviye kartı oluşur. A1–A2 erişilebilir kart sayıları A1.1 433, A1.2 522, A2.1 704 ve A2.2 669 olmak üzere toplam 2.328'dir. Seviyeler arası tekrarları da çıkaran hedef sayımında global benzersiz başlık sayısı 3.084, A1–A2 benzersiz başlık sayısı 2.349'dur. Bu tur 35. pakette 60 yeni A1–A2 benzersiz kelime eklendi. Ayrıca denetimde 34. paketin script etiketi hatalı iç içe geçtiği için uygulama yüklemesinde devre dışı kaldığı görüldü; HTML zinciri düzeltilerek önceki 60 kayıt da yeniden erişilebilir hâle getirildi. Böylece çalışma öncesi uygulama DB'sine göre erişilebilir kart artışı 120 oldu (önceden kaydedilmiş 60 + bu tur eklenen 60); ana kaynak kayıt sayısı 3.128'den 3.188'e çıktı.
+WORDS + EXTRA_WORDS + EXTRA2–36 ve B_WORDS kaynaklarında toplam 3.248 kayıt bulunur; KAPITEL5 listesi ayrı olarak 105 kayıttır. B1–B2 bankasına bu turda yeni içerik eklenmedi. Uygulamanın aynı alt seviyedeki tekrarları tekilleştirme kuralıyla 3.214 erişilebilir seviye kartı oluşur. A1–A2 erişilebilir kart sayıları A1.1 433, A1.2 534, A2.1 732 ve A2.2 689 olmak üzere toplam 2.388'dir. Seviyeler arası tekrarları da çıkaran hedef sayımında global benzersiz başlık sayısı 3.084, A1–A2 benzersiz başlık sayısı 2.349'dur. Bu tur 36. pakette 60 yeni A1–A2 benzersiz kelime eklendi. Ayrıca denetimde 34. paketin script etiketi hatalı iç içe geçtiği için uygulama yüklemesinde devre dışı kaldığı görüldü; HTML zinciri düzeltilerek önceki 60 kayıt da yeniden erişilebilir hâle getirildi. Böylece çalışma öncesi uygulama DB'sine göre erişilebilir kart artışı 120 oldu (önceden kaydedilmiş 60 + bu tur eklenen 60); ana kaynak kayıt sayısı 3.128'den 3.188'e çıktı.
 
 ### Kalıplar — alt seviyelere göre
 
