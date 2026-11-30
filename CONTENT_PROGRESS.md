@@ -28,7 +28,20 @@ Global benzersiz başlık sayısı artikelden bağımsız normalize edilir ve se
 | B2.2 | 223 |
 | **Toplam** | **3.214** |
 
-WORDS + EXTRA_WORDS + EXTRA2–36 ve B_WORDS kaynaklarında toplam 3.248 kayıt bulunur; KAPITEL5 listesi ayrı olarak 105 kayıttır. B1–B2 bankasına bu turda yeni içerik eklenmedi. Uygulamanın aynı alt seviyedeki tekrarları tekilleştirme kuralıyla 3.214 erişilebilir seviye kartı oluşur. A1–A2 erişilebilir kart sayıları A1.1 433, A1.2 534, A2.1 732 ve A2.2 689 olmak üzere toplam 2.388'dir. Seviyeler arası tekrarları da çıkaran hedef sayımında global benzersiz başlık sayısı 3.084, A1–A2 benzersiz başlık sayısı 2.349'dur. Bu tur 36. pakette 60 yeni A1–A2 benzersiz kelime eklendi. Ayrıca denetimde 34. paketin script etiketi hatalı iç içe geçtiği için uygulama yüklemesinde devre dışı kaldığı görüldü; HTML zinciri düzeltilerek önceki 60 kayıt da yeniden erişilebilir hâle getirildi. Böylece çalışma öncesi uygulama DB'sine göre erişilebilir kart artışı 120 oldu (önceden kaydedilmiş 60 + bu tur eklenen 60); ana kaynak kayıt sayısı 3.128'den 3.188'e çıktı.
+WORDS + EXTRA_WORDS + EXTRA2–36 ve B_WORDS kaynaklarında toplam 3.248 kayıt bulunur; KAPITEL5 listesi ayrı olarak 105 kayıttır. B1–B2 bankasına bu turda yeni içerik eklenmedi. Uygulamanın aynı alt seviyedeki tekrarları tekilleştirme kuralıyla 3.214 erişilebilir seviye kartı oluşur. A1–A2 erişilebilir kart sayıları A1.1 433, A1.2 534, A2.1 732 ve A2.2 689 olmak üzere toplam 2.388'dir. Seviyeler arası tekrarları da çıkaran hedef sayımında global benzersiz başlık sayısı 3.144, A1–A2 benzersiz başlık sayısı 2.409'dur. Bu tur 36. pakette 60 yeni A1–A2 benzersiz kelime eklendi. Ayrıca denetimde 34. paketin script etiketi hatalı iç içe geçtiği için uygulama yüklemesinde devre dışı kaldığı görüldü; HTML zinciri düzeltilerek önceki 60 kayıt da yeniden erişilebilir hâle getirildi. Böylece çalışma öncesi uygulama DB'sine göre erişilebilir kart artışı 120 oldu (önceden kaydedilmiş 60 + bu tur eklenen 60); ana kaynak kayıt sayısı 3.188'den 3.248'e çıktı.
+
+## 30 Kasım 2026 — A1–A2 Kelime Paketi 36
+
+- Tema: kişisel bakım, saç bakımı ve şekillendirme, tıraş, kozmetik, tırnak bakımı ve lens/gözlük bakımı.
+- Bu tur eklenen kayıt: **60**; seviye dağılımı A1.2 **12**, A2.1 **28**, A2.2 **20**.
+- Her kayıtta Almanca başlık ve artikel, çoğul biçim veya tekil kullanım notu, Türkçe anlam, doğal Almanca örnek cümle, Türkçe çeviri ve tema alanı dolduruldu.
+- Eklenmeden önce WORDS, B_WORDS, EXTRA_WORDS–EXTRA35 ve KAPITEL5 ile artikelden bağımsız normalize başlık ve Türkçe anlam kontrolü yapıldı. Paket içinde ve mevcut bankalarda çakışma: **0**.
+- Kaynak kayıtları **3.188 → 3.248**; bu tur net yeni A1–A2 benzersiz kelime **+60**.
+- Güncel global benzersiz başlık **3.144**; A1–A2 benzersiz başlık **2.409 / 5.200 (%46,3)**; A1–A2 hedefinde kalan **2.791**.
+- Uygulama yükleme zincirine EXTRA36_WORDS eklendi; DB dizisine yalnızca sona eklenerek mevcut kelime ilerleme kimliklerinin sırası korundu.
+- Service Worker önbelleği v58 → v59 yükseltildi ve 36. paket çevrimdışı varlık listesine eklendi.
+- Paket alanları, seviye dağılımı, başlık/anlam tekilliği, örnek ve çeviri doluluğu ile uygulama entegrasyon kontrolleri başarılı.
+- Gerçek tarayıcı, mobil cihaz ve Supabase E2E testi bu turda yapılmadı.
 
 ### Kalıplar — alt seviyelere göre
 
