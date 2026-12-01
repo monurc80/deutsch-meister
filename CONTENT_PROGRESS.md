@@ -6,29 +6,29 @@ Son kontrol: 1 Aralık 2026
 
 | İçerik | Hedef | Mevcut | İlerleme | Kalan |
 |---|---:|---:|---:|---:|
-| Global benzersiz kelime başlıkları (tüm seviyeler) | — | 3.608 | — | — |
-| A1–A2 benzersiz kelime başlıkları | 5.200 | 2.873 | %55,3 | 2.327 |
+| Global benzersiz kelime başlıkları (tüm seviyeler) | — | 3.668 | — | — |
+| A1–A2 benzersiz kelime başlıkları | 5.200 | 2.933 | %56,4 | 2.267 |
 | Benzersiz kalıp / ifade | 1.400 | 962 | %68,7 | 438 |
-| Ana kelime kaynak kayıtları | — | 3.712 | — | — |
+| Ana kelime kaynak kayıtları | — | 3.772 | — | — |
 | Bu tur eklenen net yeni A1–A2 kelime | — | 60 | — | — |
 
 ### Kelimeler — alt seviyelere göre
 
-Global benzersiz başlık sayısı artikelden bağımsız normalize edilir ve seviyeler arası tekrarlar tek kez sayılır. Güncel global benzersiz başlık sayısı **3.608**, bunun A1–A2 bölümündeki benzersiz başlık sayısı **2.873**'tür. 5.200 kelimelik hedef yalnızca A1–A2 için izlenir; global sayı ayrı raporlanır. Aşağıdaki tablo, uygulamadaki erişilebilir seviye kartlarını gösterir; KAPITEL5 listesi ayrı tutulur.
+Global benzersiz başlık sayısı artikelden bağımsız normalize edilir ve seviyeler arası tekrarlar tek kez sayılır. Güncel global benzersiz başlık sayısı **3.668**, bunun A1–A2 bölümündeki benzersiz başlık sayısı **2.933**'tür. 5.200 kelimelik hedef yalnızca A1–A2 için izlenir; global sayı ayrı raporlanır. Aşağıdaki tablo, uygulamadaki erişilebilir seviye kartlarını gösterir; KAPITEL5 listesi ayrı tutulur.
 
 | Alt seviye | Erişilebilir kart |
 |---|---:|
 | A1.1 | 433 |
-| A1.2 | 631 |
-| A2.1 | 935 |
-| A2.2 | 853 |
+| A1.2 | 646 |
+| A2.1 | 960 |
+| A2.2 | 873 |
 | B1.1 | 198 |
 | B1.2 | 193 |
 | B2.1 | 212 |
 | B2.2 | 223 |
-| **Toplam** | **3.678** |
+| **Toplam** | **3.738** |
 
-WORDS + EXTRA_WORDS + EXTRA2–44 ve B_WORDS kaynaklarında toplam **3.712 ham kayıt** bulunur; KAPITEL5 listesi ayrı olarak 105 kayıttır. Kaynak kayıtları bu tur öncesinde **3.652**, Paket 44 sonrasında **3.712** oldu. Uygulamanın aynı alt seviyedeki tekrarları tekilleştirme kuralıyla şu anda **3.678 erişilebilir seviye kartı** oluşur. A1–A2 erişilebilir kart sayıları A1.1 433, A1.2 631, A2.1 935 ve A2.2 853 olmak üzere toplam **2.852**'dir. Seviyeler arası tekrarları da çıkaran hedef sayımında global benzersiz başlık sayısı **3.608**, A1–A2 benzersiz başlık sayısı **2.873**'tür. Bu tur 44. pakette **60 net yeni A1–A2 benzersiz kelime** eklendi; 5.200 hedefinde ilerleme **%55,3**, kalan **2.327** kelimedir.
+WORDS + EXTRA_WORDS + EXTRA2–45 ve B_WORDS kaynaklarında toplam **3.772 ham kayıt** bulunur; KAPITEL5 listesi ayrı olarak 105 kayıttır. Uygulamanın aynı alt seviyedeki tekrarları tekilleştirme kuralıyla şu anda **3.738 erişilebilir seviye kartı** oluşur. A1–A2 erişilebilir kart sayıları A1.1 433, A1.2 646, A2.1 960 ve A2.2 873 olmak üzere toplam **2.912**'dir. Seviyeler arası tekrarları da çıkaran hedef sayımında global benzersiz başlık sayısı **3.668**, A1–A2 benzersiz başlık sayısı **2.933**'tür. Bu tur 45. pakette **60 net yeni A1–A2 benzersiz kelime** eklendi; 5.200 hedefinde ilerleme **%56,4**, kalan **2.267** kelimedir.
 
 ### Kalıplar — alt seviyelere göre
 
@@ -45,6 +45,19 @@ WORDS + EXTRA_WORDS + EXTRA2–44 ve B_WORDS kaynaklarında toplam **3.712 ham k
 | **Toplam** | **962** |
 
 Kalıp kaynaklarında 962 kayıt ve 962 benzersiz ifade bulunur. Tekrarlar temizlenmiş, mevcut normalizasyon kuralıyla yeniden kontrol edilmiştir.
+
+## 1 Aralık 2026 — A1–A2 Kelime Paketi 45
+
+- Tema: spor ekipmanları ve koruyucu giysiler, jimnastik aletleri, antrenman, atletizm, yüzme ve futbol terimleri.
+- Bu tur eklenen kayıt: **60**; seviye dağılımı A1.2 **15**, A2.1 **25**, A2.2 **20**. B1–B2 için yeni içerik üretilmedi.
+- Her kayıtta doğru Almanca başlık ve artikel, çoğul biçim veya tekil kullanım notu, Türkçe anlam, doğal ve seviyeye uygun Almanca örnek cümle, Türkçe çeviri ve tema alanı bulunur.
+- Adaylar WORDS, KAPITEL5, B_WORDS, EXTRA_WORDS ve EXTRA2–EXTRA44 kaynaklarının tamamıyla artikelden bağımsız normalize başlık ve Türkçe anlam üzerinden karşılaştırıldı. Seçilen 60 kayıtta mevcut bankalarla başlık/anlam çakışması **0**; paket içi normalize başlık ve anlam tekrarı **0**. Yakın anlamlı veya aynı spor ekipmanını farklı adlarla yineleyen adaylar dışarıda bırakıldı.
+- Net artış: global benzersiz başlık **3.608 → 3.668**; A1–A2 benzersiz başlık **2.873 → 2.933**. Bu tur net yeni A1–A2 kelime **+60**. 5.200 hedefinde ilerleme **%56,4**, kalan **2.267**.
+- Ana kelime kaynak kayıtları **3.712 → 3.772**; KAPITEL5 **105** kayıt olarak ayrı tutuldu. Erişilebilir alt seviye kartları A1.2 **631 → 646**, A2.1 **935 → 960**, A2.2 **853 → 873**; A1.1 433 olarak korundu. A1–A2 erişilebilir kart toplamı **2.852 → 2.912**; tüm seviyelerde erişilebilir kart toplamı **3.678 → 3.738**.
+- `EXTRA45_WORDS`, index.html script yükleme zincirine ve ana DB dizisine EXTRA44_WORDS sonrasına eklendi. Önceki kelime kayıtlarının sırası, ilerleme kimlikleri, yerel kayıt anahtarı ve Supabase şeması değiştirilmedi.
+- Service Worker çevrimdışı varlık listesine 45. paket eklendi; kabuk önbelleği **v67 → v68** yükseltildi.
+- Statik/sentetik kontroller: 60 kayıt; seviye dağılımı 15/25/20; 60/60 normalize başlık ve anlam tekilliği; mevcut bankalarla 0 çakışma; zorunlu alanlar; artikel; çoğul/tekil notu; Almanca örnek ve Türkçe çeviri; JavaScript sözdizimi; index script/DB entegrasyonu; Service Worker varlık ve sürüm eşleşmesi.
+- Gerçek tarayıcı, mobil cihaz ve Supabase oturumuyla uçtan uca test yapılmadı.
 
 ## 1 Aralık 2026 — A1–A2 Kelime Paketi 44
 
