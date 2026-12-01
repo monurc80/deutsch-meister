@@ -6,29 +6,29 @@ Son kontrol: 1 Aralık 2026
 
 | İçerik | Hedef | Mevcut | İlerleme | Kalan |
 |---|---:|---:|---:|---:|
-| Global benzersiz kelime başlıkları (tüm seviyeler) | — | 3.444 | — | — |
-| A1–A2 benzersiz kelime başlıkları | 5.200 | 2.709 | %52,1 | 2.491 |
+| Global benzersiz kelime başlıkları (tüm seviyeler) | — | 3.488 | — | — |
+| A1–A2 benzersiz kelime başlıkları | 5.200 | 2.753 | %52,9 | 2.447 |
 | Benzersiz kalıp / ifade | 1.400 | 962 | %68,7 | 438 |
-| Ana kelime kaynak kayıtları | — | 3.558 | — | — |
-| Bu tur eklenen net yeni A1–A2 kelime | — | 60 | — | — |
+| Ana kelime kaynak kayıtları | — | 3.602 | — | — |
+| Bu tur eklenen net yeni A1–A2 kelime | — | 44 | — | — |
 
 ### Kelimeler — alt seviyelere göre
 
-Global benzersiz başlık sayısı artikelden bağımsız normalize edilir ve seviyeler arası tekrarlar tek kez sayılır. Güncel global benzersiz başlık sayısı **3.444**, bunun A1–A2 bölümündeki benzersiz başlık sayısı **2.709**'dur. 5.200 kelimelik hedef yalnızca A1–A2 için izlenir; global sayı ayrı raporlanır. Aşağıdaki tablo, uygulamadaki erişilebilir seviye kartlarını gösterir; KAPITEL5 listesi ayrı tutulur.
+Global benzersiz başlık sayısı artikelden bağımsız normalize edilir ve seviyeler arası tekrarlar tek kez sayılır. Güncel global benzersiz başlık sayısı **3.488**, bunun A1–A2 bölümündeki benzersiz başlık sayısı **2.753**'tür. 5.200 kelimelik hedef yalnızca A1–A2 için izlenir; global sayı ayrı raporlanır. Aşağıdaki tablo, uygulamadaki erişilebilir seviye kartlarını gösterir; KAPITEL5 listesi ayrı tutulur.
 
 | Alt seviye | Erişilebilir kart |
 |---|---:|
 | A1.1 | 433 |
-| A1.2 | 591 |
-| A2.1 | 865 |
-| A2.2 | 799 |
+| A1.2 | 601 |
+| A2.1 | 885 |
+| A2.2 | 813 |
 | B1.1 | 198 |
 | B1.2 | 193 |
 | B2.1 | 212 |
 | B2.2 | 223 |
-| **Toplam** | **3.514** |
+| **Toplam** | **3.558** |
 
-WORDS + EXTRA_WORDS + EXTRA2–41 ve B_WORDS kaynaklarında toplam **3.558 ham kayıt** bulunur; KAPITEL5 listesi ayrı olarak 105 kayıttır. Kaynak dosyaların yeniden sayımında paket41 öncesi ham kayıt sayısı **3.498** olarak doğrulandı; önceki özet tablosundaki **3.488** sayısı 10 eksikti ve düzeltildi. Uygulamanın aynı alt seviyedeki tekrarları tekilleştirme kuralıyla 3.514 erişilebilir seviye kartı oluşur. A1–A2 erişilebilir kart sayıları A1.1 433, A1.2 591, A2.1 865 ve A2.2 799 olmak üzere toplam **2.688**'dir. Seviyeler arası tekrarları da çıkaran hedef sayımında global benzersiz başlık sayısı **3.444**, A1–A2 benzersiz başlık sayısı **2.709**'dur. Bu tur 41. pakette 60 yeni A1–A2 benzersiz kelime eklendi; 5.200 hedefinde ilerleme **%52,1**, kalan **2.491** kelimedir.
+WORDS + EXTRA_WORDS + EXTRA2–42 ve B_WORDS kaynaklarında toplam **3.602 ham kayıt** bulunur; KAPITEL5 listesi ayrı olarak 105 kayıttır. Paket 41 öncesi ham kayıt sayısı **3.498**, paket 41 sonrasında **3.558** idi. Uygulamanın aynı alt seviyedeki tekrarları tekilleştirme kuralıyla şu anda 3.558 erişilebilir seviye kartı oluşur. A1–A2 erişilebilir kart sayıları A1.1 433, A1.2 601, A2.1 885 ve A2.2 813 olmak üzere toplam **2.732**'dir. Seviyeler arası tekrarları da çıkaran hedef sayımında global benzersiz başlık sayısı **3.488**, A1–A2 benzersiz başlık sayısı **2.753**'tür. Bu tur 42. pakette **44 net yeni A1–A2 benzersiz kelime** eklendi; 5.200 hedefinde ilerleme **%52,9**, kalan **2.447** kelimedir.
 
 ## 1 Aralık 2026 — A1–A2 Kelime Paketi 40
 
@@ -50,6 +50,19 @@ WORDS + EXTRA_WORDS + EXTRA2–41 ve B_WORDS kaynaklarında toplam **3.558 ham k
 - `EXTRA41_WORDS`, ana DB dizisine `EXTRA40_WORDS` sonrasına eklendi. Önceki kelime sırası, ilerleme kimlikleri, yerel kayıt anahtarı ve Supabase şeması değiştirilmedi.
 - Service Worker çevrimdışı varlık listesine 41. paket eklendi; kabuk önbelleği **v63 → v64** yükseltildi.
 - Statik/sentetik kontroller: 60/60 kayıt; 9/26/25 seviye dağılımı; 60/60 normalize başlık ve anlam tekilliği; zorunlu alanlar; artikel; çoğul/tekil notu; Almanca örnek ve Türkçe çeviri; JavaScript sözdizimi; HTML script dengesi ve DB bağlantısı; Service Worker varlık/sürüm eşleşmesi.
+- Gerçek tarayıcı, mobil cihaz ve Supabase oturumuyla uçtan uca test yapılmadı.
+
+## 1 Aralık 2026 — A1–A2 Kelime Paketi 42
+
+- Tema: posta hizmetleri ve adresler, paket teslimatı, çevrim içi siparişler, ambalaj, iadeler ve gümrük işlemleri.
+- Bu tur eklenen kayıt: **44**; seviye dağılımı A1.2 **10**, A2.1 **20**, A2.2 **14**. B1–B2 için yeni içerik üretilmedi.
+- Her kayıtta doğru Almanca artikel, çoğul biçim veya tekil kullanım notu, Türkçe anlam, seviyeye uygun Almanca örnek, Türkçe çeviri ve tema alanı bulunur.
+- Eklenmeden önce WORDS, KAPITEL5, B_WORDS, EXTRA_WORDS ve EXTRA2–EXTRA41 kaynaklarının tamamı artikelden bağımsız normalize başlık ve Türkçe anlam üzerinden tarandı. Seçilen 44 kayıtta mevcut bankalarla başlık/anlam çakışması **0**; paket içi normalize başlık ve anlam tekrarı **0**. Aynı teslimat/teslim alma kavramını farklı adlarla yineleyen adaylar pakete alınmadı.
+- Net artış: global benzersiz başlık **3.444 → 3.488**; A1–A2 benzersiz başlık **2.709 → 2.753**. Bu tur net yeni A1–A2 kelime **+44**. 5.200 hedefinde ilerleme **%52,9**, kalan **2.447**.
+- Ana kelime kaynak kayıtları **3.558 → 3.602**; KAPITEL5 105 kayıt olarak korundu. Erişilebilir alt seviye kartları A1.2 **591 → 601**, A2.1 **865 → 885**, A2.2 **799 → 813**; A1.1 433 olarak korundu. A1–A2 erişilebilir kart toplamı **2.688 → 2.732**; tüm seviyelerde erişilebilir kart toplamı **3.514 → 3.558**.
+- `EXTRA42_WORDS`, ana DB dizisine `EXTRA41_WORDS` sonrasına eklendi. Önceki kelime kayıtlarının sırası, ilerleme kimlikleri, yerel kayıt anahtarı ve Supabase şeması değiştirilmedi.
+- Service Worker çevrimdışı varlık listesine 42. paket eklendi; kabuk önbelleği **v64 → v65** yükseltildi.
+- Statik/sentetik kontroller: 44 kayıt; seviye dağılımı 10/20/14; 44/44 normalize başlık ve anlam tekilliği; mevcut bankalarla 0 çakışma; zorunlu alanlar; artikel; çoğul/tekil notu; Almanca örnek ve Türkçe çeviri; paket JavaScript sözdizimi; index yükleme/DB bağlantısı; Service Worker varlık ve sürüm eşleşmesi.
 - Gerçek tarayıcı, mobil cihaz ve Supabase oturumuyla uçtan uca test yapılmadı.
 
 ## 30 Kasım 2026 — A1–A2 Kelime Paketi 39
