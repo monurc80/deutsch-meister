@@ -6,29 +6,29 @@ Son kontrol: 1 Aralık 2026
 
 | İçerik | Hedef | Mevcut | İlerleme | Kalan |
 |---|---:|---:|---:|---:|
-| Global benzersiz kelime başlıkları (tüm seviyeler) | — | 3.488 | — | — |
-| A1–A2 benzersiz kelime başlıkları | 5.200 | 2.753 | %52,9 | 2.447 |
+| Global benzersiz kelime başlıkları (tüm seviyeler) | — | 3.548 | — | — |
+| A1–A2 benzersiz kelime başlıkları | 5.200 | 2.813 | %54,1 | 2.387 |
 | Benzersiz kalıp / ifade | 1.400 | 962 | %68,7 | 438 |
-| Ana kelime kaynak kayıtları | — | 3.602 | — | — |
-| Bu tur eklenen net yeni A1–A2 kelime | — | 44 | — | — |
+| Ana kelime kaynak kayıtları | — | 3.662 | — | — |
+| Bu tur eklenen net yeni A1–A2 kelime | — | 60 | — | — |
 
 ### Kelimeler — alt seviyelere göre
 
-Global benzersiz başlık sayısı artikelden bağımsız normalize edilir ve seviyeler arası tekrarlar tek kez sayılır. Güncel global benzersiz başlık sayısı **3.488**, bunun A1–A2 bölümündeki benzersiz başlık sayısı **2.753**'tür. 5.200 kelimelik hedef yalnızca A1–A2 için izlenir; global sayı ayrı raporlanır. Aşağıdaki tablo, uygulamadaki erişilebilir seviye kartlarını gösterir; KAPITEL5 listesi ayrı tutulur.
+Global benzersiz başlık sayısı artikelden bağımsız normalize edilir ve seviyeler arası tekrarlar tek kez sayılır. Güncel global benzersiz başlık sayısı **3.548**, bunun A1–A2 bölümündeki benzersiz başlık sayısı **2.813**'tür. 5.200 kelimelik hedef yalnızca A1–A2 için izlenir; global sayı ayrı raporlanır. Aşağıdaki tablo, uygulamadaki erişilebilir seviye kartlarını gösterir; KAPITEL5 listesi ayrı tutulur.
 
 | Alt seviye | Erişilebilir kart |
 |---|---:|
 | A1.1 | 433 |
-| A1.2 | 601 |
-| A2.1 | 885 |
-| A2.2 | 813 |
+| A1.2 | 616 |
+| A2.1 | 910 |
+| A2.2 | 833 |
 | B1.1 | 198 |
 | B1.2 | 193 |
 | B2.1 | 212 |
 | B2.2 | 223 |
-| **Toplam** | **3.558** |
+| **Toplam** | **3.618** |
 
-WORDS + EXTRA_WORDS + EXTRA2–42 ve B_WORDS kaynaklarında toplam **3.602 ham kayıt** bulunur; KAPITEL5 listesi ayrı olarak 105 kayıttır. Paket 41 öncesi ham kayıt sayısı **3.498**, paket 41 sonrasında **3.558** idi. Uygulamanın aynı alt seviyedeki tekrarları tekilleştirme kuralıyla şu anda 3.558 erişilebilir seviye kartı oluşur. A1–A2 erişilebilir kart sayıları A1.1 433, A1.2 601, A2.1 885 ve A2.2 813 olmak üzere toplam **2.732**'dir. Seviyeler arası tekrarları da çıkaran hedef sayımında global benzersiz başlık sayısı **3.488**, A1–A2 benzersiz başlık sayısı **2.753**'tür. Bu tur 42. pakette **44 net yeni A1–A2 benzersiz kelime** eklendi; 5.200 hedefinde ilerleme **%52,9**, kalan **2.447** kelimedir.
+WORDS + EXTRA_WORDS + EXTRA2–43 ve B_WORDS kaynaklarında toplam **3.662 ham kayıt** bulunur; KAPITEL5 listesi ayrı olarak 105 kayıttır. Paket 42 öncesi ham kayıt sayısı **3.558**, paket 42 sonrasında **3.602**, bu tur 43. paket sonrasında **3.662** oldu. Uygulamanın aynı alt seviyedeki tekrarları tekilleştirme kuralıyla şu anda **3.618 erişilebilir seviye kartı** oluşur. A1–A2 erişilebilir kart sayıları A1.1 433, A1.2 616, A2.1 910 ve A2.2 833 olmak üzere toplam **2.792**'dir. Seviyeler arası tekrarları da çıkaran hedef sayımında global benzersiz başlık sayısı **3.548**, A1–A2 benzersiz başlık sayısı **2.813**'tür. Bu tur 43. pakette **60 net yeni A1–A2 benzersiz kelime** eklendi; 5.200 hedefinde ilerleme **%54,1**, kalan **2.387** kelimedir.
 
 ## 1 Aralık 2026 — A1–A2 Kelime Paketi 40
 
@@ -63,6 +63,19 @@ WORDS + EXTRA_WORDS + EXTRA2–42 ve B_WORDS kaynaklarında toplam **3.602 ham k
 - `EXTRA42_WORDS`, ana DB dizisine `EXTRA41_WORDS` sonrasına eklendi. Önceki kelime kayıtlarının sırası, ilerleme kimlikleri, yerel kayıt anahtarı ve Supabase şeması değiştirilmedi.
 - Service Worker çevrimdışı varlık listesine 42. paket eklendi; kabuk önbelleği **v64 → v65** yükseltildi.
 - Statik/sentetik kontroller: 44 kayıt; seviye dağılımı 10/20/14; 44/44 normalize başlık ve anlam tekilliği; mevcut bankalarla 0 çakışma; zorunlu alanlar; artikel; çoğul/tekil notu; Almanca örnek ve Türkçe çeviri; paket JavaScript sözdizimi; index yükleme/DB bağlantısı; Service Worker varlık ve sürüm eşleşmesi.
+- Gerçek tarayıcı, mobil cihaz ve Supabase oturumuyla uçtan uca test yapılmadı.
+
+## 1 Aralık 2026 — A1–A2 Kelime Paketi 43
+
+- Tema: sahil yaşamı, plaj tatili, yüzme ve su güvenliği, deniz/kıyı coğrafyası ve temel tekne türleri.
+- Bu tur eklenen kayıt: **60**; seviye dağılımı A1.2 **15**, A2.1 **25**, A2.2 **20**. B1–B2 için yeni içerik üretilmedi.
+- Her kayıtta doğru Almanca artikel, çoğul biçim veya tekil kullanım notu, Türkçe anlam, seviyeye uygun Almanca örnek cümle, Türkçe çeviri ve tema alanı bulunur.
+- Adaylar temel WORDS, KAPITEL5, B_WORDS, EXTRA_WORDS ve EXTRA2–EXTRA42 kaynaklarıyla artikelden bağımsız normalize başlık ve Türkçe anlam üzerinden kontrol edildi. Seçilen 60 kayıtta mevcut bankalarla başlık/anlam çakışması **0**; paket içinde normalize başlık ve anlam tekrarı **0**. Yakın anlamlı terimler ayrı kelime gibi sayılmadı; cankurtaran ile yüzme alanı gözetimi, plaj koltuğu ile şezlong, yüzme iskelesi ile tekne iskelesi ve gelgitin genel adı ile alçak/yüksek gelgit ayrıştırıldı.
+- Net artış: global benzersiz başlık **3.488 → 3.548**; A1–A2 benzersiz başlık **2.753 → 2.813**. Bu tur net yeni A1–A2 kelime **+60**. 5.200 hedefinde ilerleme **%54,1**, kalan **2.387**.
+- Ana kelime kaynak kayıtları **3.602 → 3.662**; KAPITEL5 105 kayıt olarak korundu. Erişilebilir alt seviye kartları A1.1 **433**, A1.2 **601 → 616**, A2.1 **885 → 910**, A2.2 **813 → 833**; A1–A2 erişilebilir kart toplamı **2.732 → 2.792**; tüm seviyelerde erişilebilir kart toplamı **3.558 → 3.618**.
+- EXTRA43_WORDS, index.html yükleme zincirine ve ana DB dizisine EXTRA42_WORDS sonrasına eklendi. Önceki kelime kayıtlarının sırası, ilerleme kimlikleri, yerel kayıt anahtarı ve Supabase şeması değiştirilmedi.
+- Service Worker çevrimdışı varlık listesine 43. paket eklendi; kabuk önbelleği **v65 → v66** yükseltildi.
+- Statik/sentetik kontroller: 60 kayıt; seviye dağılımı 15/25/20; 60/60 normalize başlık ve anlam tekilliği; mevcut bankalarla 0 çakışma; zorunlu alanlar; artikel; çoğul/tekil notu; Almanca örnek ve Türkçe çeviri; paket JavaScript yükleme/sözdizimi; HTML script ve DB bağlantısı; Service Worker varlık ve sürüm eşleşmesi.
 - Gerçek tarayıcı, mobil cihaz ve Supabase oturumuyla uçtan uca test yapılmadı.
 
 ## 30 Kasım 2026 — A1–A2 Kelime Paketi 39
