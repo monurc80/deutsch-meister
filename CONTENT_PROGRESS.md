@@ -6,29 +6,58 @@ Son kontrol: 1 Aralık 2026
 
 | İçerik | Hedef | Mevcut | İlerleme | Kalan |
 |---|---:|---:|---:|---:|
-| Global benzersiz kelime başlıkları (tüm seviyeler) | — | 3.548 | — | — |
-| A1–A2 benzersiz kelime başlıkları | 5.200 | 2.813 | %54,1 | 2.387 |
+| Global benzersiz kelime başlıkları (tüm seviyeler) | — | 3.608 | — | — |
+| A1–A2 benzersiz kelime başlıkları | 5.200 | 2.873 | %55,3 | 2.327 |
 | Benzersiz kalıp / ifade | 1.400 | 962 | %68,7 | 438 |
-| Ana kelime kaynak kayıtları | — | 3.662 | — | — |
+| Ana kelime kaynak kayıtları | — | 3.712 | — | — |
 | Bu tur eklenen net yeni A1–A2 kelime | — | 60 | — | — |
 
 ### Kelimeler — alt seviyelere göre
 
-Global benzersiz başlık sayısı artikelden bağımsız normalize edilir ve seviyeler arası tekrarlar tek kez sayılır. Güncel global benzersiz başlık sayısı **3.548**, bunun A1–A2 bölümündeki benzersiz başlık sayısı **2.813**'tür. 5.200 kelimelik hedef yalnızca A1–A2 için izlenir; global sayı ayrı raporlanır. Aşağıdaki tablo, uygulamadaki erişilebilir seviye kartlarını gösterir; KAPITEL5 listesi ayrı tutulur.
+Global benzersiz başlık sayısı artikelden bağımsız normalize edilir ve seviyeler arası tekrarlar tek kez sayılır. Güncel global benzersiz başlık sayısı **3.608**, bunun A1–A2 bölümündeki benzersiz başlık sayısı **2.873**'tür. 5.200 kelimelik hedef yalnızca A1–A2 için izlenir; global sayı ayrı raporlanır. Aşağıdaki tablo, uygulamadaki erişilebilir seviye kartlarını gösterir; KAPITEL5 listesi ayrı tutulur.
 
 | Alt seviye | Erişilebilir kart |
 |---|---:|
 | A1.1 | 433 |
-| A1.2 | 616 |
-| A2.1 | 910 |
-| A2.2 | 833 |
+| A1.2 | 631 |
+| A2.1 | 935 |
+| A2.2 | 853 |
 | B1.1 | 198 |
 | B1.2 | 193 |
 | B2.1 | 212 |
 | B2.2 | 223 |
-| **Toplam** | **3.618** |
+| **Toplam** | **3.678** |
 
-WORDS + EXTRA_WORDS + EXTRA2–43 ve B_WORDS kaynaklarında toplam **3.662 ham kayıt** bulunur; KAPITEL5 listesi ayrı olarak 105 kayıttır. Paket 42 öncesi ham kayıt sayısı **3.558**, paket 42 sonrasında **3.602**, bu tur 43. paket sonrasında **3.662** oldu. Uygulamanın aynı alt seviyedeki tekrarları tekilleştirme kuralıyla şu anda **3.618 erişilebilir seviye kartı** oluşur. A1–A2 erişilebilir kart sayıları A1.1 433, A1.2 616, A2.1 910 ve A2.2 833 olmak üzere toplam **2.792**'dir. Seviyeler arası tekrarları da çıkaran hedef sayımında global benzersiz başlık sayısı **3.548**, A1–A2 benzersiz başlık sayısı **2.813**'tür. Bu tur 43. pakette **60 net yeni A1–A2 benzersiz kelime** eklendi; 5.200 hedefinde ilerleme **%54,1**, kalan **2.387** kelimedir.
+WORDS + EXTRA_WORDS + EXTRA2–44 ve B_WORDS kaynaklarında toplam **3.712 ham kayıt** bulunur; KAPITEL5 listesi ayrı olarak 105 kayıttır. Kaynak kayıtları bu tur öncesinde **3.652**, Paket 44 sonrasında **3.712** oldu. Uygulamanın aynı alt seviyedeki tekrarları tekilleştirme kuralıyla şu anda **3.678 erişilebilir seviye kartı** oluşur. A1–A2 erişilebilir kart sayıları A1.1 433, A1.2 631, A2.1 935 ve A2.2 853 olmak üzere toplam **2.852**'dir. Seviyeler arası tekrarları da çıkaran hedef sayımında global benzersiz başlık sayısı **3.608**, A1–A2 benzersiz başlık sayısı **2.873**'tür. Bu tur 44. pakette **60 net yeni A1–A2 benzersiz kelime** eklendi; 5.200 hedefinde ilerleme **%55,3**, kalan **2.327** kelimedir.
+
+### Kalıplar — alt seviyelere göre
+
+| Alt seviye | Benzersiz kalıp |
+|---|---:|
+| A1.1 | 110 |
+| A1.2 | 119 |
+| A2.1 | 127 |
+| A2.2 | 134 |
+| B1.1 | 114 |
+| B1.2 | 116 |
+| B2.1 | 121 |
+| B2.2 | 121 |
+| **Toplam** | **962** |
+
+Kalıp kaynaklarında 962 kayıt ve 962 benzersiz ifade bulunur. Tekrarlar temizlenmiş, mevcut normalizasyon kuralıyla yeniden kontrol edilmiştir.
+
+## 1 Aralık 2026 — A1–A2 Kelime Paketi 44
+
+- Tema: bahçe işleri, bitki yetiştirme, çiçekler, meyve/sebze bahçesi, bahçe donanımı ve hasat.
+- Bu tur eklenen kayıt: **60**; seviye dağılımı A1.2 **15**, A2.1 **25**, A2.2 **20**. B1–B2 için yeni içerik üretilmedi.
+- Her kayıtta doğru Almanca başlık ve artikel, çoğul biçim veya tekil/plural kullanımı notu, Türkçe anlam, seviyeye uygun Almanca örnek cümle, Türkçe çeviri ve tema alanı bulunur.
+- Adaylar WORDS, KAPITEL5, B_WORDS, EXTRA_WORDS ve EXTRA2–EXTRA43 kaynaklarının tamamıyla artikelden bağımsız normalize başlık ve Türkçe anlam üzerinden kontrol edildi. Seçilen 60 kayıtta mevcut bankalarla başlık/anlam çakışması **0**; paket içinde normalize başlık ve anlam tekrarı **0**. Yakın anlamlı adaylar ayrıca gözden geçirildi; aynı bahçe aracı, saksı türü veya bakım işlemini farklı adlarla yineleyen adaylar pakete alınmadı.
+- Net artış: global benzersiz başlık **3.548 → 3.608**; A1–A2 benzersiz başlık **2.813 → 2.873**. Bu tur net yeni A1–A2 kelime **+60**. 5.200 hedefinde ilerleme **%55,3**, kalan **2.327**.
+- Kaynak dosyaları yeniden sayıldığında, önceki ilerleme notunda 10 fazla raporlanan ham kayıt düzeltildi: Paket 43 öncesi gerçek kaynak kayıt sayısı **3.592**, Paket 43 sonrasında **3.652**; Paket 44 sonrasında **3.712** oldu. KAPITEL5 105 kayıt olarak ayrı tutulur. Erişilebilir alt seviye kartları A1.2 **616 → 631**, A2.1 **910 → 935**, A2.2 **833 → 853**; A1.1 433 olarak korundu. A1–A2 erişilebilir kart toplamı **2.792 → 2.852**; tüm seviyelerde erişilebilir kart toplamı **3.618 → 3.678**.
+- EXTRA44_WORDS, index.html yükleme zincirine ve ana DB dizisine EXTRA43_WORDS sonrasına eklendi. Önceki kelime kayıtlarının sırası, ilerleme kimlikleri, yerel kayıt anahtarı ve Supabase şeması değiştirilmedi.
+- Service Worker çevrimdışı varlık listesine 44. paket eklendi; kabuk önbelleği **v66 → v67** yükseltildi.
+- Statik/sentetik kontroller: 60 kayıt; seviye dağılımı 15/25/20; 60/60 normalize başlık ve anlam tekilliği; mevcut bankalarla 0 çakışma; zorunlu alanlar; artikel; çoğul/tekil notu; Almanca örnek ve Türkçe çeviri; paket JavaScript sözdizimi; index yükleme/DB bağlantısı; Service Worker varlık ve sürüm eşleşmesi.
+- Gerçek tarayıcı, mobil cihaz ve Supabase oturumuyla uçtan uca test yapılmadı.
 
 ## 1 Aralık 2026 — A1–A2 Kelime Paketi 40
 
@@ -59,7 +88,7 @@ WORDS + EXTRA_WORDS + EXTRA2–43 ve B_WORDS kaynaklarında toplam **3.662 ham k
 - Her kayıtta doğru Almanca artikel, çoğul biçim veya tekil kullanım notu, Türkçe anlam, seviyeye uygun Almanca örnek, Türkçe çeviri ve tema alanı bulunur.
 - Eklenmeden önce WORDS, KAPITEL5, B_WORDS, EXTRA_WORDS ve EXTRA2–EXTRA41 kaynaklarının tamamı artikelden bağımsız normalize başlık ve Türkçe anlam üzerinden tarandı. Seçilen 44 kayıtta mevcut bankalarla başlık/anlam çakışması **0**; paket içi normalize başlık ve anlam tekrarı **0**. Aynı teslimat/teslim alma kavramını farklı adlarla yineleyen adaylar pakete alınmadı.
 - Net artış: global benzersiz başlık **3.444 → 3.488**; A1–A2 benzersiz başlık **2.709 → 2.753**. Bu tur net yeni A1–A2 kelime **+44**. 5.200 hedefinde ilerleme **%52,9**, kalan **2.447**.
-- Ana kelime kaynak kayıtları **3.558 → 3.602**; KAPITEL5 105 kayıt olarak korundu. Erişilebilir alt seviye kartları A1.2 **591 → 601**, A2.1 **865 → 885**, A2.2 **799 → 813**; A1.1 433 olarak korundu. A1–A2 erişilebilir kart toplamı **2.688 → 2.732**; tüm seviyelerde erişilebilir kart toplamı **3.514 → 3.558**.
+- Ana kelime kaynak kayıtları **3.548 → 3.592**; KAPITEL5 105 kayıt olarak korundu. Erişilebilir alt seviye kartları A1.2 **591 → 601**, A2.1 **865 → 885**, A2.2 **799 → 813**; A1.1 433 olarak korundu. A1–A2 erişilebilir kart toplamı **2.688 → 2.732**; tüm seviyelerde erişilebilir kart toplamı **3.514 → 3.558**.
 - `EXTRA42_WORDS`, ana DB dizisine `EXTRA41_WORDS` sonrasına eklendi. Önceki kelime kayıtlarının sırası, ilerleme kimlikleri, yerel kayıt anahtarı ve Supabase şeması değiştirilmedi.
 - Service Worker çevrimdışı varlık listesine 42. paket eklendi; kabuk önbelleği **v64 → v65** yükseltildi.
 - Statik/sentetik kontroller: 44 kayıt; seviye dağılımı 10/20/14; 44/44 normalize başlık ve anlam tekilliği; mevcut bankalarla 0 çakışma; zorunlu alanlar; artikel; çoğul/tekil notu; Almanca örnek ve Türkçe çeviri; paket JavaScript sözdizimi; index yükleme/DB bağlantısı; Service Worker varlık ve sürüm eşleşmesi.
@@ -72,7 +101,7 @@ WORDS + EXTRA_WORDS + EXTRA2–43 ve B_WORDS kaynaklarında toplam **3.662 ham k
 - Her kayıtta doğru Almanca artikel, çoğul biçim veya tekil kullanım notu, Türkçe anlam, seviyeye uygun Almanca örnek cümle, Türkçe çeviri ve tema alanı bulunur.
 - Adaylar temel WORDS, KAPITEL5, B_WORDS, EXTRA_WORDS ve EXTRA2–EXTRA42 kaynaklarıyla artikelden bağımsız normalize başlık ve Türkçe anlam üzerinden kontrol edildi. Seçilen 60 kayıtta mevcut bankalarla başlık/anlam çakışması **0**; paket içinde normalize başlık ve anlam tekrarı **0**. Yakın anlamlı terimler ayrı kelime gibi sayılmadı; cankurtaran ile yüzme alanı gözetimi, plaj koltuğu ile şezlong, yüzme iskelesi ile tekne iskelesi ve gelgitin genel adı ile alçak/yüksek gelgit ayrıştırıldı.
 - Net artış: global benzersiz başlık **3.488 → 3.548**; A1–A2 benzersiz başlık **2.753 → 2.813**. Bu tur net yeni A1–A2 kelime **+60**. 5.200 hedefinde ilerleme **%54,1**, kalan **2.387**.
-- Ana kelime kaynak kayıtları **3.602 → 3.662**; KAPITEL5 105 kayıt olarak korundu. Erişilebilir alt seviye kartları A1.1 **433**, A1.2 **601 → 616**, A2.1 **885 → 910**, A2.2 **813 → 833**; A1–A2 erişilebilir kart toplamı **2.732 → 2.792**; tüm seviyelerde erişilebilir kart toplamı **3.558 → 3.618**.
+- Ana kelime kaynak kayıtları **3.592 → 3.652**; KAPITEL5 105 kayıt olarak korundu. Erişilebilir alt seviye kartları A1.1 **433**, A1.2 **601 → 616**, A2.1 **885 → 910**, A2.2 **813 → 833**; A1–A2 erişilebilir kart toplamı **2.732 → 2.792**; tüm seviyelerde erişilebilir kart toplamı **3.558 → 3.618**.
 - EXTRA43_WORDS, index.html yükleme zincirine ve ana DB dizisine EXTRA42_WORDS sonrasına eklendi. Önceki kelime kayıtlarının sırası, ilerleme kimlikleri, yerel kayıt anahtarı ve Supabase şeması değiştirilmedi.
 - Service Worker çevrimdışı varlık listesine 43. paket eklendi; kabuk önbelleği **v65 → v66** yükseltildi.
 - Statik/sentetik kontroller: 60 kayıt; seviye dağılımı 15/25/20; 60/60 normalize başlık ve anlam tekilliği; mevcut bankalarla 0 çakışma; zorunlu alanlar; artikel; çoğul/tekil notu; Almanca örnek ve Türkçe çeviri; paket JavaScript yükleme/sözdizimi; HTML script ve DB bağlantısı; Service Worker varlık ve sürüm eşleşmesi.
