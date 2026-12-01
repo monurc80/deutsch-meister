@@ -6,29 +6,29 @@ Son kontrol: 1 Aralık 2026
 
 | İçerik | Hedef | Mevcut | İlerleme | Kalan |
 |---|---:|---:|---:|---:|
-| Global benzersiz kelime başlıkları (tüm seviyeler) | — | 3.788 | — | — |
-| A1–A2 benzersiz kelime başlıkları | 5.200 | 3.032 | %58,3 | 2.168 |
+| Global benzersiz kelime başlıkları (tüm seviyeler) | — | 3.848 | — | — |
+| A1–A2 benzersiz kelime başlıkları | 5.200 | 3.092 | %59,5 | 2.108 |
 | Benzersiz kalıp / ifade | 1.400 | 962 | %68,7 | 438 |
-| Ana kelime kaynak kayıtları | — | 3.892 | — | — |
+| Ana kelime kaynak kayıtları | — | 3.952 | — | — |
 | Bu tur eklenen net yeni A1–A2 kelime | — | 60 | — | — |
 
 ### Kelimeler — alt seviyelere göre
 
-Global benzersiz başlık sayısı artikelden bağımsız normalize edilir ve seviyeler arası tekrarlar tek kez sayılır. Güncel takip sayacı global benzersiz başlık sayısını **3.788**, A1–A2 banka sayacını **3.032** olarak gösterir. 5.200 kelimelik hedef yalnızca A1–A2 aktif bankası için izlenir; KAPITEL5 listesi ayrı tutulur. Aşağıdaki tablo uygulamadaki erişilebilir seviye kartlarını gösterir.
+Global benzersiz başlık sayısı artikelden bağımsız normalize edilir ve seviyeler arası tekrarlar tek kez sayılır. Güncel takip sayacı global benzersiz başlık sayısını **3.848**, A1–A2 banka sayacını **3.092** olarak gösterir. 5.200 kelimelik hedef yalnızca A1–A2 aktif bankası için izlenir; KAPITEL5 listesi ayrı tutulur. Aşağıdaki tablo uygulamadaki erişilebilir seviye kartlarını gösterir.
 
 | Alt seviye | Erişilebilir kart |
 |---|---:|
 | A1.1 | 433 |
-| A1.2 | 673 |
-| A2.1 | 1.009 |
-| A2.2 | 917 |
+| A1.2 | 688 |
+| A2.1 | 1.034 |
+| A2.2 | 937 |
 | B1.1 | 198 |
 | B1.2 | 193 |
 | B2.1 | 212 |
 | B2.2 | 223 |
-| **Toplam** | **3.858** |
+| **Toplam** | **3.918** |
 
-WORDS + EXTRA_WORDS + EXTRA2–47 ve B_WORDS kaynaklarında toplam **3.892 ham kayıt** bulunur; KAPITEL5 listesi ayrı olarak 105 kayıttır. Uygulamanın aynı alt seviyedeki tekrarları tekilleştirme kuralıyla **3.858 erişilebilir seviye kartı** oluşur. A1–A2 erişilebilir kart sayıları A1.1 433, A1.2 673, A2.1 1.009 ve A2.2 917 olmak üzere toplam **3.032**'dir. **Sayım notu:** Önceki A1–A2 takip sayacı 2.993 iken erişilebilir banka toplamı 2.972 idi. Kaynağı doğrulanamayan 21 kayıtlık farkın hedef ilerlemesini şişirmemesi için A1–A2 sayaç tabanı 2.972'ye çekildi ve Paket 47'nin +60 net artışı eklendi. Global sayaç 3.728 tabanından +60 ile 3.788 olarak korundu; KAPITEL5 ayrı tutulur. Bu, raporlama kapsamını aktif bankayla hizalar; 21 kaydın tarihsel kaynak dosya kök nedeni henüz kesinleştirilmemiştir.
+WORDS + EXTRA_WORDS + EXTRA2–48 ve B_WORDS kaynaklarında toplam **3.952 ham kayıt** bulunur; KAPITEL5 listesi ayrı olarak 105 kayıttır. Uygulamanın aynı alt seviyedeki tekrarları tekilleştirme kuralıyla **3.858 erişilebilir seviye kartı** oluşur. A1–A2 erişilebilir kart sayıları A1.1 433, A1.2 688, A2.1 1.034 ve A2.2 937 olmak üzere toplam **3.092**'dir. **Sayım notu:** Önceki A1–A2 takip sayacı 2.993 iken erişilebilir banka toplamı 2.972 idi. Kaynağı doğrulanamayan 21 kayıtlık farkın hedef ilerlemesini şişirmemesi için A1–A2 sayaç tabanı 2.972'ye çekildi ve Paket 47'nin +60 net artışı eklendi. Global sayaç 3.728 tabanından +60 ile 3.788 olarak korundu; KAPITEL5 ayrı tutulur. Bu, raporlama kapsamını aktif bankayla hizalar; 21 kaydın tarihsel kaynak dosya kök nedeni henüz kesinleştirilmemiştir.
 
 ### Kalıplar — alt seviyelere göre
 
@@ -45,6 +45,19 @@ WORDS + EXTRA_WORDS + EXTRA2–47 ve B_WORDS kaynaklarında toplam **3.892 ham k
 | **Toplam** | **962** |
 
 Kalıp kaynaklarında 962 kayıt ve 962 benzersiz ifade bulunur. Tekrarlar temizlenmiş, mevcut normalizasyon kuralıyla yeniden kontrol edilmiştir.
+
+## 1 Aralık 2026 — A1–A2 Kelime Paketi 48
+
+- Tema: günlük dijital cihazlar, internet arayüzü, e-posta, dosya yönetimi, yazdırma, mobil bağlantı, televizyon ve oyun.
+- Bu tur eklenen kayıt: **60**; seviye dağılımı A1.2 **15**, A2.1 **25**, A2.2 **20**. B1–B2 için yeni içerik üretilmedi.
+- Her kayıtta artikel içeren Almanca başlık, çoğul biçimi veya doğal tekil kullanım notu, Türkçe anlam, seviyeye uygun Almanca örnek cümle, Türkçe çeviri ve tema alanı bulunur.
+- Adaylar temel WORDS, KAPITEL5, B_WORDS ve EXTRA_WORDS–EXTRA47 kaynaklarının tamamındaki **3.892 ana banka kaydı** ile karşılaştırıldı. Artikelden bağımsız normalize başlık ve Türkçe anlam eşleşmesinde eklenen 60 kayıtta mevcut banka çakışması **0**; paket içi başlık tekrarı **0**, anlam tekrarı **0**. Yakın anlam denetiminde `die Bildschirmauflösung` mevcut `die Auflösung` ile, `die Audioaufnahme` ise mevcut `die Tonaufnahme` ile örtüştüğü için paketten çıkarıldı. Bunların yerine farklı anlamlı `die Bildwiederholrate` ve `der Internetanbieter` eklendi.
+- Net artış: global benzersiz başlık **3.788 → 3.848**; A1–A2 benzersiz başlık **3.032 → 3.092**. 5.200 hedefinde ilerleme **%59,5**, kalan **2.108**.
+- Ana kelime kaynak kayıtları **3.892 → 3.952**; KAPITEL5 **105** kayıt olarak ayrı tutuldu. Erişilebilir alt seviye kartları A1.1 **433**, A1.2 **688**, A2.1 **1.034**, A2.2 **937**, B1.1 **198**, B1.2 **193**, B2.1 **212**, B2.2 **223**; toplam **3.918** karttır. A1–A2 erişilebilir kart toplamı **3.092**'dir.
+- Uygulama entegrasyonu: `vocabulary-expansion-48.js` HTML script zincirine ve ana `DB` havuzuna eklendi. Mevcut kelime ilerleme kimlikleri, yerel kayıt anahtarı ve Supabase şeması değiştirilmedi.
+- Service Worker çevrimdışı varlık listesine paket 48 eklendi; kabuk önbelleği v70 → **v71** yükseltildi.
+- Statik/sentetik doğrulama: 60 kayıt; seviye dağılımı 15/25/20; 60/60 normalize başlık ve Türkçe anlam tekilliği; zorunlu alanlar; artikel; çoğul/tekil notu; Almanca örnek ve Türkçe çeviri; paket JavaScript veri yapısı; HTML script etiketi ve `DB` entegrasyon bağlantısı; Service Worker varlık ve sürüm eşleşmesi.
+- Gerçek tarayıcı, mobil cihaz ve Supabase oturumuyla uçtan uca test yapılmadı.
 
 ## 1 Aralık 2026 — A1–A2 Kelime Paketi 47
 
