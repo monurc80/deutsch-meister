@@ -6,29 +6,51 @@ Son kontrol: 1 Aralık 2026
 
 | İçerik | Hedef | Mevcut | İlerleme | Kalan |
 |---|---:|---:|---:|---:|
-| Global benzersiz kelime başlıkları (tüm seviyeler) | — | 3.384 | — | — |
-| A1–A2 benzersiz kelime başlıkları | 5.200 | 2.649 | %50,9 | 2.551 |
+| Global benzersiz kelime başlıkları (tüm seviyeler) | — | 3.444 | — | — |
+| A1–A2 benzersiz kelime başlıkları | 5.200 | 2.709 | %52,1 | 2.491 |
 | Benzersiz kalıp / ifade | 1.400 | 962 | %68,7 | 438 |
-| Ana kelime kaynak kayıtları | — | 3.488 | — | — |
+| Ana kelime kaynak kayıtları | — | 3.558 | — | — |
 | Bu tur eklenen net yeni A1–A2 kelime | — | 60 | — | — |
 
 ### Kelimeler — alt seviyelere göre
 
-Global benzersiz başlık sayısı artikelden bağımsız normalize edilir ve seviyeler arası tekrarlar tek kez sayılır. Güncel global benzersiz başlık sayısı **3.324**, bunun A1–A2 bölümündeki benzersiz başlık sayısı **2.589**'dur. 5.200 kelimelik hedef yalnızca A1–A2 için izlenir; global sayı ayrı raporlanır. Aşağıdaki tablo, uygulamadaki erişilebilir seviye kartlarını gösterir; KAPITEL5 listesi ayrı tutulur.
+Global benzersiz başlık sayısı artikelden bağımsız normalize edilir ve seviyeler arası tekrarlar tek kez sayılır. Güncel global benzersiz başlık sayısı **3.444**, bunun A1–A2 bölümündeki benzersiz başlık sayısı **2.709**'dur. 5.200 kelimelik hedef yalnızca A1–A2 için izlenir; global sayı ayrı raporlanır. Aşağıdaki tablo, uygulamadaki erişilebilir seviye kartlarını gösterir; KAPITEL5 listesi ayrı tutulur.
 
 | Alt seviye | Erişilebilir kart |
 |---|---:|
 | A1.1 | 433 |
-| A1.2 | 582 |
-| A2.1 | 839 |
-| A2.2 | 774 |
+| A1.2 | 591 |
+| A2.1 | 865 |
+| A2.2 | 799 |
 | B1.1 | 198 |
 | B1.2 | 193 |
 | B2.1 | 212 |
 | B2.2 | 223 |
-| **Toplam** | **3.454** |
+| **Toplam** | **3.514** |
 
-WORDS + EXTRA_WORDS + EXTRA2–40 ve B_WORDS kaynaklarında toplam 3.488 kayıt bulunur; KAPITEL5 listesi ayrı olarak 105 kayıttır. B1–B2 bankasına bu turda yeni içerik eklenmedi. Uygulamanın aynı alt seviyedeki tekrarları tekilleştirme kuralıyla 3.454 erişilebilir seviye kartı oluşur. A1–A2 erişilebilir kart sayıları A1.1 433, A1.2 582, A2.1 839 ve A2.2 774 olmak üzere toplam 2.628'dir. Seviyeler arası tekrarları da çıkaran hedef sayımında global benzersiz başlık sayısı 3.384, A1–A2 benzersiz başlık sayısı 2.649'dur. Bu tur 40. pakette 60 yeni A1–A2 benzersiz kelime eklendi; ana kaynak kayıt sayısı 3.428'den 3.488'e çıktı.
+WORDS + EXTRA_WORDS + EXTRA2–41 ve B_WORDS kaynaklarında toplam **3.558 ham kayıt** bulunur; KAPITEL5 listesi ayrı olarak 105 kayıttır. Kaynak dosyaların yeniden sayımında paket41 öncesi ham kayıt sayısı **3.498** olarak doğrulandı; önceki özet tablosundaki **3.488** sayısı 10 eksikti ve düzeltildi. Uygulamanın aynı alt seviyedeki tekrarları tekilleştirme kuralıyla 3.514 erişilebilir seviye kartı oluşur. A1–A2 erişilebilir kart sayıları A1.1 433, A1.2 591, A2.1 865 ve A2.2 799 olmak üzere toplam **2.688**'dir. Seviyeler arası tekrarları da çıkaran hedef sayımında global benzersiz başlık sayısı **3.444**, A1–A2 benzersiz başlık sayısı **2.709**'dur. Bu tur 41. pakette 60 yeni A1–A2 benzersiz kelime eklendi; 5.200 hedefinde ilerleme **%52,1**, kalan **2.491** kelimedir.
+
+## 1 Aralık 2026 — A1–A2 Kelime Paketi 40
+
+- Tema: müzik aletleri, müzik toplulukları, müzik eğitimi, nota okuma, müzik teorisi ve ses ekipmanları.
+- Son paket 60 kayıt içerir; seviye dağılımı A1.2 **10**, A2.1 **25**, A2.2 **25**. B1–B2 için yeni içerik üretilmedi.
+- Son kalite turunda çok sözcüklü nota değerleri olan iki aday, tekil sözlük başlıklarıyla değiştirildi: `die Klaviertaste` ve `der Gitarrenständer`. Böylece 60 kaydın tamamı tekil kelime başlığıdır.
+- Net artış: global benzersiz başlık **3.324 → 3.384**; A1–A2 benzersiz başlık **2.589 → 2.649**. 5.200 hedefinde ilerleme **%50,9**, kalan **2.551**.
+- Service Worker kabuk önbelleği **v62 → v63** yükseltildi; 40. paket uygulama yükleme ve çevrimdışı varlık listesinde yer alır.
+- Paket alanları, örnek/çeviri doluluğu, başlık ve anlam tekilliği ile uygulama entegrasyonu statik olarak kontrol edildi. Gerçek tarayıcı, mobil cihaz ve Supabase E2E testi yapılmadı.
+
+## 1 Aralık 2026 — A1–A2 Kelime Paketi 41
+
+- Tema: banka işlemleri, hesap güvenliği, krediler ve faiz, ödeme/fatura terimleri, ücret ve vergi, sigorta ve tasarruf.
+- Bu tur eklenen kayıt: **60**; seviye dağılımı A1.2 **9**, A2.1 **26**, A2.2 **25**. B1–B2 için yeni içerik üretilmedi.
+- Her kayıtta doğru Almanca artikel, çoğul biçim veya tekil kullanım notu, Türkçe anlam, doğal A2 düzeyinde Almanca örnek, Türkçe çeviri ve tema alanı bulunur.
+- Adaylar WORDS, KAPITEL5, B_WORDS, EXTRA_WORDS ve EXTRA2–EXTRA40 kaynaklarının tamamıyla normalize başlık ve Türkçe anlam bazında karşılaştırıldı. Seçilen 60 kayıtta mevcut bankalarla çakışma **0**; paket içi normalize başlık ve anlam tekrarı **0**. Yakın anlamlı adaylar (nakit çekme/para yatırma, kartla/nakit ödeme, cüzdan türleri, makbuz ve ödeme kanıtı, aynı vergi/sigorta kavramının eş adları) pakete alınmadı.
+- Net artış: global benzersiz başlık **3.384 → 3.444**; A1–A2 benzersiz başlık **2.649 → 2.709**. Bu tur net yeni A1–A2 kelime **+60**. 5.200 hedefinde ilerleme **%52,1**, kalan **2.491**.
+- Ham ana kaynak kayıtları yeniden sayımla **3.498 → 3.558**; KAPITEL5 105 kayıt olarak korundu. Erişilebilir alt seviye kartları A1.2 **582 → 591**, A2.1 **839 → 865**, A2.2 **774 → 799**; A1.1 433 olarak korundu. A1–A2 erişilebilir kart toplamı **2.628 → 2.688**; tüm seviyelerde erişilebilir kart toplamı **3.454 → 3.514**.
+- `EXTRA41_WORDS`, ana DB dizisine `EXTRA40_WORDS` sonrasına eklendi. Önceki kelime sırası, ilerleme kimlikleri, yerel kayıt anahtarı ve Supabase şeması değiştirilmedi.
+- Service Worker çevrimdışı varlık listesine 41. paket eklendi; kabuk önbelleği **v63 → v64** yükseltildi.
+- Statik/sentetik kontroller: 60/60 kayıt; 9/26/25 seviye dağılımı; 60/60 normalize başlık ve anlam tekilliği; zorunlu alanlar; artikel; çoğul/tekil notu; Almanca örnek ve Türkçe çeviri; JavaScript sözdizimi; HTML script dengesi ve DB bağlantısı; Service Worker varlık/sürüm eşleşmesi.
+- Gerçek tarayıcı, mobil cihaz ve Supabase oturumuyla uçtan uca test yapılmadı.
 
 ## 30 Kasım 2026 — A1–A2 Kelime Paketi 39
 
