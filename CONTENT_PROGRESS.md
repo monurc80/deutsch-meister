@@ -6,29 +6,29 @@ Son kontrol: 2 Aralık 2026
 
 | İçerik | Hedef | Mevcut | İlerleme | Kalan |
 |---|---:|---:|---:|---:|
-| Global benzersiz kelime başlıkları (tüm seviyeler) | — | 3.968 | — | — |
-| A1–A2 benzersiz kelime başlıkları | 5.200 | 3.212 | %61,8 | 1.988 |
+| Global benzersiz kelime başlıkları (tüm seviyeler) | — | 4.028 | — | — |
+| A1–A2 benzersiz kelime başlıkları | 5.200 | 3.272 | %62,9 | 1.928 |
 | Benzersiz kalıp / ifade | 1.400 | 962 | %68,7 | 438 |
-| Ana kelime kaynak kayıtları | — | 4.072 | — | — |
+| Ana kelime kaynak kayıtları | — | 4.132 | — | — |
 | Bu tur eklenen net yeni A1–A2 kelime | — | 60 | — | — |
 
 ### Kelimeler — alt seviyelere göre
 
-Global benzersiz başlık sayısı artikelden bağımsız normalize edilir ve seviyeler arası tekrarlar tek kez sayılır. Güncel takip sayacı global benzersiz başlık sayısını **3.968**, A1–A2 banka sayacını **3.212** olarak gösterir. 5.200 kelimelik hedef yalnızca A1–A2 aktif bankası için izlenir; KAPITEL5 listesi ayrı tutulur. Aşağıdaki tablo uygulamadaki erişilebilir seviye kartlarını gösterir.
+Global benzersiz başlık sayısı artikelden bağımsız normalize edilir ve seviyeler arası tekrarlar tek kez sayılır. Güncel takip sayacı global benzersiz başlık sayısını **4.028**, A1–A2 banka sayacını **3.272** olarak gösterir. 5.200 kelimelik hedef yalnızca A1–A2 aktif bankası için izlenir; KAPITEL5 listesi ayrı tutulur. Aşağıdaki tablo uygulamadaki erişilebilir seviye kartlarını gösterir.
 
 | Alt seviye | Erişilebilir kart |
 |---|---:|
 | A1.1 | 433 |
-| A1.2 | 712 |
-| A2.1 | 1.086 |
-| A2.2 | 981 |
+| A1.2 | 727 |
+| A2.1 | 1.111 |
+| A2.2 | 1.001 |
 | B1.1 | 198 |
 | B1.2 | 193 |
 | B2.1 | 212 |
 | B2.2 | 223 |
-| **Toplam** | **4.038** |
+| **Toplam** | **4.098** |
 
-WORDS + EXTRA_WORDS + EXTRA2–50 ve B_WORDS kaynaklarında toplam **4.072 ham kelime kaydı** bulunur; KAPITEL5 listesi ayrı olarak 105 kayıttır. Güncel erişilebilir seviye kartı toplamı **4.038**'dir. A1–A2 erişilebilir kart sayıları A1.1 433, A1.2 712, A2.1 1.086 ve A2.2 981 olmak üzere toplam **3.212**'dir. **Sayım notu:** Önceki A1–A2 takip sayacı 2.993 iken erişilebilir banka toplamı 2.972 idi. Kaynağı doğrulanamayan 21 kayıtlık farkın hedef ilerlemesini şişirmemesi için A1–A2 sayaç tabanı 2.972'ye çekildi ve Paket 47'nin +60 net artışı eklendi. Global sayaç 3.728 tabanından +60 ile 3.788 olarak korundu; KAPITEL5 ayrı tutulur. Bu, raporlama kapsamını aktif bankayla hizalar; 21 kaydın tarihsel kaynak dosya kök nedeni henüz kesinleştirilmemiştir.
+WORDS + EXTRA_WORDS + EXTRA2–51 ve B_WORDS kaynaklarında toplam **4.132 ham kelime kaydı** bulunur; KAPITEL5 listesi ayrı olarak 105 kayıttır. Güncel erişilebilir seviye kartı toplamı **4.098**'dir. A1–A2 erişilebilir kart sayıları A1.1 433, A1.2 727, A2.1 1.111 ve A2.2 1.001 olmak üzere toplam **3.272**'dir. **Sayım notu:** Önceki A1–A2 takip sayacı 2.993 iken erişilebilir banka toplamı 2.972 idi. Kaynağı doğrulanamayan 21 kayıtlık farkın hedef ilerlemesini şişirmemesi için A1–A2 sayaç tabanı 2.972'ye çekildi ve Paket 47'nin +60 net artışı eklendi. Global sayaç 3.728 tabanından +60 ile 3.788 olarak korundu; KAPITEL5 ayrı tutulur. Bu, raporlama kapsamını aktif bankayla hizalar; 21 kaydın tarihsel kaynak dosya kök nedeni henüz kesinleştirilmemiştir.
 
 ### Kalıplar — alt seviyelere göre
 
@@ -45,6 +45,19 @@ WORDS + EXTRA_WORDS + EXTRA2–50 ve B_WORDS kaynaklarında toplam **4.072 ham k
 | **Toplam** | **962** |
 
 Kalıp kaynaklarında 962 kayıt ve 962 benzersiz ifade bulunur. Tekrarlar temizlenmiş, mevcut normalizasyon kuralıyla yeniden kontrol edilmiştir.
+
+## 2 Aralık 2026 — A1–A2 Kelime Paketi 51
+
+- Tema: düğün ve evlilik, aile kutlamaları, yıldönümleri, halk festivalleri, panayır/lunapark ve takvimdeki özel günler.
+- Bu tur eklenen kayıt: **60 net yeni benzersiz kelime**; seviye dağılımı A1.2 **15**, A2.1 **25**, A2.2 **20**. B1–B2 için yeni içerik üretilmedi.
+- Her kayıtta artikel içeren Almanca başlık, ayrı artikel ve cinsiyet alanı, çoğul biçimi veya doğal tekil/çoğul kullanım notu, Türkçe anlam, seviyeye uygun Almanca örnek cümle, Türkçe çeviri ve tema alanı bulunur.
+- Adaylar temel WORDS, KAPITEL5, B_WORDS ve EXTRA_WORDS–EXTRA50 kaynaklarının tamamındaki mevcut bankalarla normalize başlık ve Türkçe anlam üzerinden kontrol edildi. **Mevcut başlık çakışması: 0; mevcut anlam çakışması: 0; paket içi başlık ve anlam tekrarı: 0.** die Hochzeit KAPITEL5'te bulunduğu için çıkarıldı; der Jahrmarkt ise die Kirmes ile yakın anlamlı olduğundan ayrıca kelime gibi sayılmadı. Farklı kavram olan der Hochzeitsgast ve das Fahrgeschäft pakette kullanıldı.
+- Net artış: global benzersiz başlık **3.968 → 4.028**; A1–A2 benzersiz başlık **3.212 → 3.272**. 5.200 hedefinde ilerleme **%62,9**, kalan **1.928**.
+- Ana kelime kaynak kayıtları **4.072 → 4.132**; KAPITEL5 **105** kayıt olarak ayrı tutuldu. Erişilebilir kart toplamı **4.038 → 4.098**; A1–A2 erişilebilir kart toplamı **3.212 → 3.272**. Alt seviye artışları A1.2 **+15**, A2.1 **+25**, A2.2 **+20**.
+- EXTRA51_WORDS, index.html script yükleme zincirine ve ana DB havuzuna EXTRA50_WORDS sonrasına eklendi. Önceki kelime kayıtlarının sırası, ilerleme kimlikleri, yerel kayıt anahtarı ve Supabase şeması değiştirilmedi.
+- Service Worker çevrimdışı varlık listesine paket 51 eklendi; kabuk önbelleği **v73 → v74** yükseltildi.
+- Statik/sentetik doğrulama: 60 kayıt; seviye dağılımı 15/25/20; 60/60 normalize başlık ve Türkçe anlam tekilliği; mevcut bankalarla 0 çakışma; zorunlu alanlar; artikel/cinsiyet uyumu; çoğul veya tekil kullanım notu; Almanca örnek ve Türkçe çeviri; paket JSON/veri yapısı; HTML script/DB entegrasyonu; Service Worker varlık ve sürüm eşleşmesi.
+- Gerçek tarayıcı, mobil cihaz ve Supabase oturumuyla uçtan uca test yapılmadı.
 
 ## 2 Aralık 2026 — A1–A2 Kelime Paketi 50
 
