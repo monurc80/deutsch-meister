@@ -6,29 +6,29 @@ Son kontrol: 2 Aralık 2026
 
 | İçerik | Hedef | Mevcut | İlerleme | Kalan |
 |---|---:|---:|---:|---:|
-| Global benzersiz kelime başlıkları (tüm seviyeler) | — | 4.028 | — | — |
-| A1–A2 benzersiz kelime başlıkları | 5.200 | 3.272 | %62,9 | 1.928 |
+| Global benzersiz kelime başlıkları (tüm seviyeler) | — | 4.088 | — | — |
+| A1–A2 benzersiz kelime başlıkları | 5.200 | 3.332 | %64,1 | 1.868 |
 | Benzersiz kalıp / ifade | 1.400 | 962 | %68,7 | 438 |
-| Ana kelime kaynak kayıtları | — | 4.132 | — | — |
+| Ana kelime kaynak kayıtları | — | 4.192 | — | — |
 | Bu tur eklenen net yeni A1–A2 kelime | — | 60 | — | — |
 
 ### Kelimeler — alt seviyelere göre
 
-Global benzersiz başlık sayısı artikelden bağımsız normalize edilir ve seviyeler arası tekrarlar tek kez sayılır. Güncel takip sayacı global benzersiz başlık sayısını **4.028**, A1–A2 banka sayacını **3.272** olarak gösterir. 5.200 kelimelik hedef yalnızca A1–A2 aktif bankası için izlenir; KAPITEL5 listesi ayrı tutulur. Aşağıdaki tablo uygulamadaki erişilebilir seviye kartlarını gösterir.
+Global benzersiz başlık sayısı artikelden bağımsız normalize edilir ve seviyeler arası tekrarlar tek kez sayılır. Güncel takip sayacı global benzersiz başlık sayısını **4.088**, A1–A2 banka sayacını **3.332** olarak gösterir. 5.200 kelimelik hedef yalnızca A1–A2 aktif bankası için izlenir; KAPITEL5 listesi ayrı tutulur. Aşağıdaki tablo uygulamadaki erişilebilir seviye kartlarını gösterir.
 
 | Alt seviye | Erişilebilir kart |
 |---|---:|
 | A1.1 | 433 |
-| A1.2 | 727 |
-| A2.1 | 1.111 |
-| A2.2 | 1.001 |
+| A1.2 | 742 |
+| A2.1 | 1.136 |
+| A2.2 | 1.021 |
 | B1.1 | 198 |
 | B1.2 | 193 |
 | B2.1 | 212 |
 | B2.2 | 223 |
-| **Toplam** | **4.098** |
+| **Toplam** | **4.158** |
 
-WORDS + EXTRA_WORDS + EXTRA2–51 ve B_WORDS kaynaklarında toplam **4.132 ham kelime kaydı** bulunur; KAPITEL5 listesi ayrı olarak 105 kayıttır. Güncel erişilebilir seviye kartı toplamı **4.098**'dir. A1–A2 erişilebilir kart sayıları A1.1 433, A1.2 727, A2.1 1.111 ve A2.2 1.001 olmak üzere toplam **3.272**'dir. **Sayım notu:** Önceki A1–A2 takip sayacı 2.993 iken erişilebilir banka toplamı 2.972 idi. Kaynağı doğrulanamayan 21 kayıtlık farkın hedef ilerlemesini şişirmemesi için A1–A2 sayaç tabanı 2.972'ye çekildi ve Paket 47'nin +60 net artışı eklendi. Global sayaç 3.728 tabanından +60 ile 3.788 olarak korundu; KAPITEL5 ayrı tutulur. Bu, raporlama kapsamını aktif bankayla hizalar; 21 kaydın tarihsel kaynak dosya kök nedeni henüz kesinleştirilmemiştir.
+WORDS + EXTRA_WORDS + EXTRA2–52 ve B_WORDS kaynaklarında toplam **4.192 ham kelime kaydı** bulunur; KAPITEL5 listesi ayrı olarak 105 kayıttır. Güncel erişilebilir seviye kartı toplamı **4.158**'dir. A1–A2 erişilebilir kart sayıları A1.1 433, A1.2 742, A2.1 1.136 ve A2.2 1.021 olmak üzere toplam **3.332**'dir. **Sayım notu:** Önceki A1–A2 takip sayacı 2.993 iken erişilebilir banka toplamı 2.972 idi. Kaynağı doğrulanamayan 21 kayıtlık farkın hedef ilerlemesini şişirmemesi için A1–A2 sayaç tabanı 2.972'ye çekildi ve Paket 47'nin +60 net artışı eklendi. Global sayaç 3.728 tabanından +60 ile 3.788 olarak korundu; KAPITEL5 ayrı tutulur. Bu, raporlama kapsamını aktif bankayla hizalar; 21 kaydın tarihsel kaynak dosya kök nedeni henüz kesinleştirilmemiştir.
 
 ### Kalıplar — alt seviyelere göre
 
@@ -45,6 +45,19 @@ WORDS + EXTRA_WORDS + EXTRA2–51 ve B_WORDS kaynaklarında toplam **4.132 ham k
 | **Toplam** | **962** |
 
 Kalıp kaynaklarında 962 kayıt ve 962 benzersiz ifade bulunur. Tekrarlar temizlenmiş, mevcut normalizasyon kuralıyla yeniden kontrol edilmiştir.
+
+## 2 Aralık 2026 — A1–A2 Kelime Paketi 52
+
+- Tema: okul ve öğrenme; okul malzemeleri, sınıf ve özel derslikler, okul organizasyonu, eğitim türleri, öğrenme çalışmaları, yazı ve noktalama.
+- Bu tur eklenen kayıt: **60 net yeni benzersiz kelime**; seviye dağılımı A1.2 **15**, A2.1 **25**, A2.2 **20**. B1–B2 için yeni içerik üretilmedi.
+- Her kayıtta artikel içeren Almanca başlık, ayrı artikel ve cinsiyet alanı, çoğul biçimi veya doğal tekil kullanım notu, Türkçe anlam, seviyeye uygun Almanca örnek cümle, Türkçe çeviri ve tema alanı bulunur.
+- Adaylar temel WORDS, KAPITEL5, B_WORDS, EXTRA_WORDS ve EXTRA2–EXTRA51 kaynaklarının tamamıyla artikelden bağımsız normalize Almanca başlık ve normalize Türkçe anlam üzerinden karşılaştırıldı. **Mevcut başlık çakışması: 0; mevcut anlam çakışması: 0; paket içi başlık ve anlam tekrarı: 0.** Yakın anlamlı adaylar ayrıca gözden geçirildi; örneğin okul çantası/der Ranzen, sınıf gezisi/die Klassenfahrt, okul bahçesi/der Schulhof ve sınıf sunumu/die Präsentation gibi mevcut kavramlar yeni kelime olarak sayılmadı.
+- Net artış: global benzersiz başlık **4.028 → 4.088**; A1–A2 benzersiz başlık **3.272 → 3.332**. 5.200 hedefinde ilerleme **%64,1**, kalan **1.868**.
+- Ana kelime kaynak kayıtları **4.132 → 4.192**; KAPITEL5 **105** kayıt olarak ayrı tutuldu. Erişilebilir kart toplamı **4.098 → 4.158**; A1–A2 erişilebilir kart toplamı **3.272 → 3.332**. Alt seviye artışları A1.2 **+15**, A2.1 **+25**, A2.2 **+20**.
+- EXTRA52_WORDS, index.html script yükleme zincirine ve ana DB havuzuna EXTRA51_WORDS sonrasına eklendi. Önceki kelime kayıtlarının sırası, ilerleme kimlikleri, yerel kayıt anahtarı ve Supabase şeması değiştirilmedi.
+- Service Worker çevrimdışı varlık listesine paket 52 eklendi; kabuk önbelleği **v74 → v75** yükseltildi.
+- Statik/sentetik doğrulama: 60 kayıt; seviye dağılımı 15/25/20; 60/60 normalize başlık ve Türkçe anlam tekilliği; mevcut bankalarla 0 çakışma; zorunlu alanlar; artikel/cinsiyet uyumu; çoğul veya tekil kullanım notu; Almanca örnek ve Türkçe çeviri; paket JavaScript veri yapısı; HTML script/DB bağlantısı; Service Worker varlık ve sürüm eşleşmesi.
+- Gerçek tarayıcı, mobil cihaz ve Supabase oturumuyla uçtan uca test yapılmadı.
 
 ## 2 Aralık 2026 — A1–A2 Kelime Paketi 51
 
