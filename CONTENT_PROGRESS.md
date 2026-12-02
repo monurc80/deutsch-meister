@@ -6,29 +6,29 @@ Son kontrol: 2 Aralık 2026
 
 | İçerik | Hedef | Mevcut | İlerleme | Kalan |
 |---|---:|---:|---:|---:|
-| Global benzersiz kelime başlıkları (tüm seviyeler) | — | 4.448 | — | — |
-| A1–A2 benzersiz kelime başlıkları | 5.200 | 3.692 | %71,0 | 1.508 |
+| Global benzersiz kelime başlıkları (tüm seviyeler) | — | 4.508 | — | — |
+| A1–A2 benzersiz kelime başlıkları | 5.200 | 3.752 | %72,2 | 1.448 |
 | Benzersiz kalıp / ifade | 1.400 | 962 | %68,7 | 438 |
-| Ana kelime kaynak kayıtları | — | 4.552 | — | — |
+| Ana kelime kaynak kayıtları | — | 4.612 | — | — |
 | Bu tur eklenen net yeni A1–A2 kelime | — | 60 | — | — |
 
 ### Kelimeler — alt seviyelere göre
 
-Global benzersiz başlık sayısı artikelden bağımsız normalize edilir ve seviyeler arası tekrarlar tek kez sayılır. Güncel takip sayacı global benzersiz başlık sayısını **4.448**, A1–A2 banka sayacını **3.692** olarak gösterir. 5.200 kelimelik hedef yalnızca A1–A2 aktif bankası için izlenir; KAPITEL5 listesi ayrı tutulur. Aşağıdaki tablo uygulamadaki erişilebilir seviye kartlarını gösterir.
+Global benzersiz başlık sayısı artikelden bağımsız normalize edilir ve seviyeler arası tekrarlar tek kez sayılır. Güncel takip sayacı global benzersiz başlık sayısını **4.508**, A1–A2 banka sayacını **3.752** olarak gösterir. 5.200 kelimelik hedef yalnızca A1–A2 aktif bankası için izlenir; KAPITEL5 listesi ayrı tutulur. Aşağıdaki tablo uygulamadaki erişilebilir seviye kartlarını gösterir.
 
 | Alt seviye | Erişilebilir kart |
 |---|---:|
 | A1.1 | 433 |
-| A1.2 | 829 |
-| A2.1 | 1.289 |
-| A2.2 | 1.141 |
+| A1.2 | 844 |
+| A2.1 | 1.314 |
+| A2.2 | 1.161 |
 | B1.1 | 198 |
 | B1.2 | 193 |
 | B2.1 | 212 |
 | B2.2 | 223 |
-| **Toplam** | **4.518** |
+| **Toplam** | **4.578** |
 
-WORDS + EXTRA_WORDS + EXTRA2–58 ve B_WORDS kaynaklarında toplam **4.552 ham kelime kaydı** bulunur; KAPITEL5 listesi ayrı olarak 105 kayıttır. Güncel erişilebilir seviye kartı toplamı **4.518**'dir. A1–A2 erişilebilir kart sayıları A1.1 **433**, A1.2 **829**, A2.1 **1.289** ve A2.2 **1.141** olmak üzere toplam **3.692**'dir. Global benzersiz başlık takip sayacı **4.448**, A1–A2 benzersiz başlık sayacı **3.692**'dir. **Tarihsel sayım notu:** Önceki A1–A2 takip sayacı ile erişilebilir banka arasında 21 kayıtlık fark tespit edilmişti. Bu farkın kaynak dosya düzeyindeki kök nedeni kesinleştirilemediği için hedef ilerlemesi erişilebilir aktif banka tabanından izlenmektedir; kullanıcı ilerleme kimlikleri ve Supabase şeması değiştirilmemiştir. KAPITEL5 ayrı tutulur.
+WORDS + EXTRA_WORDS + EXTRA2–59 ve B_WORDS kaynaklarında toplam **4.612 ham kelime kaydı** bulunur; KAPITEL5 listesi ayrı olarak 105 kayıttır. Güncel erişilebilir seviye kartı toplamı **4.578**'dir. A1–A2 erişilebilir kart sayıları A1.1 **433**, A1.2 **844**, A2.1 **1.314** ve A2.2 **1.161** olmak üzere toplam **3.752**'dir. Global benzersiz başlık takip sayacı **4.508**, A1–A2 benzersiz başlık sayacı **3.752**'dir. **Tarihsel sayım notu:** Önceki A1–A2 takip sayacı ile erişilebilir banka arasında 21 kayıtlık fark tespit edilmişti. Bu farkın kaynak dosya düzeyindeki kök nedeni kesinleştirilemediği için hedef ilerlemesi erişilebilir aktif banka tabanından izlenmektedir; kullanıcı ilerleme kimlikleri ve Supabase şeması değiştirilmemiştir. KAPITEL5 ayrı tutulur.
 
 ### Kalıplar — alt seviyelere göre
 
@@ -1035,4 +1035,18 @@ Kalıp kaynaklarında 962 kayıt ve 962 benzersiz ifade bulunur. Tekrarlar temiz
 - Uygulama entegrasyonu: `EXTRA58_WORDS` HTML script zincirine ve ana DB havuzuna EXTRA57_WORDS sonrasına eklendi. Önceki kelime sırası, ilerleme kimlikleri, yerel kayıt anahtarı ve Supabase şeması değiştirilmedi.
 - Service Worker çevrimdışı varlık listesine Paket 58 eklendi; kabuk önbelleği **v80 → v81** yükseltildi.
 - Statik/sentetik doğrulama: 60 kayıt; seviye dağılımı 15/25/20; normalize başlık/anlam tekilliği 60/60; mevcut bankalarla 0 başlık ve 0 anlam çakışması; zorunlu alanlar; artikel/cinsiyet uyumu; çoğul veya tekil kullanım notu; Almanca örnek ve Türkçe çeviri; HTML script/DB entegrasyonu; Service Worker varlık/sürüm eşleşmesi.
+- Gerçek tarayıcı, mobil cihaz ve Supabase oturumuyla uçtan uca test yapılmadı.
+
+
+## 2 Aralık 2026 — A1–A2 Kelime Paketi 59
+
+- Tema: otel konaklaması ve misafir hizmetleri; oda türleri ve yatak donanımı, giriş/çıkış işlemleri, resepsiyon ve bagaj hizmetleri, pansiyon seçenekleri, konaklama alanları ve banyo donanımı.
+- Bu tur eklenen kayıt: **60 net yeni benzersiz A1–A2 kelime**; seviye dağılımı A1.2 **15**, A2.1 **25**, A2.2 **20**. B1–B2 için yeni içerik üretilmedi.
+- Her kayıtta doğru Almanca başlık, artikel/cinsiyet, çoğul biçimi veya doğal tekil/çoğul kullanım notu, Türkçe anlam, seviyeye uygun Almanca örnek cümle, Türkçe çeviri ve tema alanı bulunur.
+- Adaylar temel WORDS, KAPITEL5, B_WORDS, EXTRA_WORDS ve EXTRA2–EXTRA58 bankalarının tamamıyla artikelden bağımsız normalize Almanca başlık ve normalize Türkçe anlam üzerinden kontrol edildi. **Eklenen 60 kayıtta mevcut başlık çakışması: 0; mevcut anlam çakışması: 0; paket içi başlık tekrarı: 0; paket içi anlam tekrarı: 0.** Aynı kavramı yineleyen yakın anlamlı adaylar da çıkarıldı.
+- Net artış: global benzersiz kelime **4.448 → 4.508**; A1–A2 benzersiz kelime **3.692 → 3.752**. 5.200 hedefinde ilerleme **%72,2**, kalan **1.448**.
+- Ana kelime kaynak kayıtları **4.552 → 4.612**; erişilebilir kart toplamı **4.518 → 4.578**; A1–A2 erişilebilir kart toplamı **3.692 → 3.752**. KAPITEL5 **105** kayıt olarak ayrı tutuldu. Alt seviye artışları A1.2 **+15**, A2.1 **+25**, A2.2 **+20**.
+- `EXTRA59_WORDS`, index.html script yükleme zincirine ve ana DB havuzuna EXTRA58_WORDS sonrasına eklendi. Önceki kelime sırası, ilerleme kimlikleri, yerel kayıt anahtarı ve Supabase şeması değiştirilmedi.
+- Service Worker çevrimdışı varlık listesine Paket 59 eklendi; kabuk önbelleği **v81 → v82** yükseltildi.
+- Statik/sentetik doğrulama: 60 kayıt; seviye dağılımı 15/25/20; normalize başlık ve Türkçe anlam tekilliği 60/60; mevcut bankalarla 0 başlık ve 0 anlam çakışması; zorunlu alanlar; artikel/cinsiyet uyumu; çoğul/tekil kullanım; Almanca örnek ve Türkçe çeviri; paket JavaScript veri yapısı; HTML script/DB entegrasyonu; Service Worker varlık/sürüm eşleşmesi.
 - Gerçek tarayıcı, mobil cihaz ve Supabase oturumuyla uçtan uca test yapılmadı.
