@@ -6,10 +6,10 @@ Son kontrol: 2 Aralık 2026
 
 | İçerik | Hedef | Mevcut | İlerleme | Kalan |
 |---|---:|---:|---:|---:|
-| Global benzersiz kelime başlıkları (tüm seviyeler) | — | 4.208 | — | — |
-| A1–A2 benzersiz kelime başlıkları | 5.200 | 3.452 | %66,4 | 1.748 |
+| Global benzersiz kelime başlıkları (tüm seviyeler) | — | 4.268 | — | — |
+| A1–A2 benzersiz kelime başlıkları | 5.200 | 3.512 | %67,5 | 1.688 |
 | Benzersiz kalıp / ifade | 1.400 | 962 | %68,7 | 438 |
-| Ana kelime kaynak kayıtları | — | 4.312 | — | — |
+| Ana kelime kaynak kayıtları | — | 4.372 | — | — |
 | Bu tur eklenen net yeni A1–A2 kelime | — | 60 | — | — |
 
 ### Kelimeler — alt seviyelere göre
@@ -19,16 +19,16 @@ Global benzersiz başlık sayısı artikelden bağımsız normalize edilir ve se
 | Alt seviye | Erişilebilir kart |
 |---|---:|
 | A1.1 | 433 |
-| A1.2 | 772 |
-| A2.1 | 1.186 |
-| A2.2 | 1.061 |
+| A1.2 | 784 |
+| A2.1 | 1.214 |
+| A2.2 | 1.081 |
 | B1.1 | 198 |
 | B1.2 | 193 |
 | B2.1 | 212 |
 | B2.2 | 223 |
-| **Toplam** | **4.278** |
+| **Toplam** | **4.338** |
 
-WORDS + EXTRA_WORDS + EXTRA2–54 ve B_WORDS kaynaklarında toplam **4.312 ham kelime kaydı** bulunur; KAPITEL5 listesi ayrı olarak 105 kayıttır. Güncel erişilebilir seviye kartı toplamı **4.278**'dir. A1–A2 erişilebilir kart sayıları A1.1 433, A1.2 757, A2.1 1.161 ve A2.2 1.041 olmak üzere toplam **3.452**'dir. **Sayım notu:** Önceki A1–A2 takip sayacı 2.993 iken erişilebilir banka toplamı 2.972 idi. Kaynağı doğrulanamayan 21 kayıtlık farkın hedef ilerlemesini şişirmemesi için A1–A2 sayaç tabanı 2.972'ye çekildi ve Paket 47'nin +60 net artışı eklendi. Global sayaç 3.728 tabanından +60 ile 3.788 olarak korundu; KAPITEL5 ayrı tutulur. Bu, raporlama kapsamını aktif bankayla hizalar; 21 kaydın tarihsel kaynak dosya kök nedeni henüz kesinleştirilmemiştir.
+WORDS + EXTRA_WORDS + EXTRA2–55 ve B_WORDS kaynaklarında toplam **4.372 ham kelime kaydı** bulunur; KAPITEL5 listesi ayrı olarak 105 kayıttır. Güncel erişilebilir seviye kartı toplamı **4.338**'dir. A1–A2 erişilebilir kart sayıları A1.1 **433**, A1.2 **784**, A2.1 **1.214** ve A2.2 **1.081** olmak üzere toplam **3.512**'dir. Global benzersiz başlık takip sayacı **4.268**, A1–A2 benzersiz başlık sayacı **3.512**'dir. **Tarihsel sayım notu:** Önceki A1–A2 takip sayacı ile erişilebilir banka arasında 21 kayıtlık fark tespit edilmişti. Bu farkın kaynak dosya düzeyindeki kök nedeni kesinleştirilemediği için hedef ilerlemesi erişilebilir aktif banka tabanından izlenmektedir; kullanıcı ilerleme kimlikleri ve Supabase şeması değiştirilmemiştir. KAPITEL5 ayrı tutulur.
 
 ### Kalıplar — alt seviyelere göre
 
@@ -973,4 +973,18 @@ Kalıp kaynaklarında 962 kayıt ve 962 benzersiz ifade bulunur. Tekrarlar temiz
 - Uygulama entegrasyonu: `vocabulary-expansion-54.js` dosyası HTML script zincirine ve ana DB havuzuna EXTRA53_WORDS sonrasına eklendi. Önceki kayıt sırası, ilerleme kimlikleri, yerel kayıt anahtarı ve Supabase şeması değiştirilmedi.
 - Service Worker çevrimdışı varlık listesine Paket 54 eklendi; kabuk önbelleği **v76 → v77** yükseltildi.
 - Statik/sentetik doğrulama: 60 kayıt; seviye dağılımı 15/25/20; normalize başlık ve Türkçe anlam tekilliği; mevcut bankalarla 0 çakışma; zorunlu alanlar; artikel/cinsiyet uyumu; çoğul; Almanca örnek ve Türkçe çeviri; paket veri yapısı; HTML script ve DB entegrasyonu; Service Worker varlık/sürüm eşleşmesi.
+- Gerçek tarayıcı, mobil cihaz ve Supabase oturumuyla uçtan uca test yapılmadı.
+
+
+## 2 Aralık 2026 — A1–A2 Kelime Paketi 55
+
+- Tema: tiyatro ve etkinlikler, müze ziyareti, görsel sanatlar, seramik ve fotoğrafçılık.
+- Bu tur eklenen kayıt: **60 net yeni benzersiz A1–A2 kelime**; seviye dağılımı A1.2 **12**, A2.1 **28**, A2.2 **20**. B1–B2 için yeni içerik üretilmedi.
+- Her kayıtta artikel içeren Almanca başlık, ayrı artikel ve cinsiyet, çoğul biçim veya doğal tekil kullanım notu, Türkçe anlam, seviyeye uygun Almanca örnek cümle, Türkçe çeviri ve tema alanı bulunur.
+- Adaylar WORDS, KAPITEL5, B_WORDS, EXTRA_WORDS ve EXTRA2–EXTRA54 kaynaklarının tamamındaki mevcut kayıtlarla artikelden bağımsız normalize Almanca başlık ve normalize Türkçe anlam üzerinden karşılaştırıldı. **Mevcut başlık çakışması: 0; mevcut anlam çakışması: 0; paket içi başlık ve anlam tekrarı: 0.** Tekrar kontrolünde mevcut olduğu için die Aufführung, der Applaus, die Generalprobe, die Ermäßigung, das Bühnenbild, die Requisite, die Skizze, die Leinwand, das Mikrofon ve der Bildausschnitt gibi adaylar pakete alınmadı. Çekim biçimleri ayrı kelime olarak sayılmadı; yakın anlamlılar ayrıca gözden geçirildi.
+- Net artış: global benzersiz başlık **4.208 → 4.268**; A1–A2 benzersiz başlık **3.452 → 3.512**. 5.200 hedefinde ilerleme **%67,5**, kalan **1.688**.
+- Ana kelime kaynak kayıtları **4.312 → 4.372**; KAPITEL5 **105** kayıt olarak ayrı tutuldu. Erişilebilir kart toplamı **4.278 → 4.338**; A1–A2 erişilebilir kart toplamı **3.452 → 3.512**. Alt seviye artışları A1.2 **+12**, A2.1 **+28**, A2.2 **+20**.
+- `EXTRA55_WORDS`, index.html script yükleme zincirine ve ana DB havuzuna EXTRA54_WORDS sonrasına eklendi. Önceki kayıt sırası, ilerleme kimlikleri, yerel kayıt anahtarı ve Supabase şeması değiştirilmedi.
+- Service Worker çevrimdışı varlık listesine Paket 55 eklendi; kabuk önbelleği **v77 → v78** yükseltildi.
+- Statik/sentetik doğrulama: 60 kayıt; seviye dağılımı 12/28/20; normalize başlık/anlam tekilliği; mevcut bankalarla 0 çakışma; zorunlu alanlar; artikel/cinsiyet uyumu; çoğul veya tekil kullanım notu; Almanca örnek ve Türkçe çeviri; paket JSON/veri yapısı; HTML script/DB entegrasyonu; Service Worker varlık/sürüm eşleşmesi.
 - Gerçek tarayıcı, mobil cihaz ve Supabase oturumuyla uçtan uca test yapılmadı.
