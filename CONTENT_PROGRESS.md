@@ -26,7 +26,7 @@ Global benzersiz başlık sayısı artikelden bağımsız normalize edilir ve se
 | B1.2 | 193 |
 | B2.1 | 212 |
 | B2.2 | 223 |
-| **Toplam** | **4.158** |
+| **Toplam** | **4.218** |
 
 WORDS + EXTRA_WORDS + EXTRA2–53 ve B_WORDS kaynaklarında toplam **4.252 ham kelime kaydı** bulunur; KAPITEL5 listesi ayrı olarak 105 kayıttır. Güncel erişilebilir seviye kartı toplamı **4.218**'dir. A1–A2 erişilebilir kart sayıları A1.1 433, A1.2 757, A2.1 1.161 ve A2.2 1.041 olmak üzere toplam **3.392**'dir. **Sayım notu:** Önceki A1–A2 takip sayacı 2.993 iken erişilebilir banka toplamı 2.972 idi. Kaynağı doğrulanamayan 21 kayıtlık farkın hedef ilerlemesini şişirmemesi için A1–A2 sayaç tabanı 2.972'ye çekildi ve Paket 47'nin +60 net artışı eklendi. Global sayaç 3.728 tabanından +60 ile 3.788 olarak korundu; KAPITEL5 ayrı tutulur. Bu, raporlama kapsamını aktif bankayla hizalar; 21 kaydın tarihsel kaynak dosya kök nedeni henüz kesinleştirilmemiştir.
 
