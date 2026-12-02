@@ -6,29 +6,29 @@ Son kontrol: 2 Aralık 2026
 
 | İçerik | Hedef | Mevcut | İlerleme | Kalan |
 |---|---:|---:|---:|---:|
-| Global benzersiz kelime başlıkları (tüm seviyeler) | — | 4.088 | — | — |
-| A1–A2 benzersiz kelime başlıkları | 5.200 | 3.332 | %64,1 | 1.868 |
+| Global benzersiz kelime başlıkları (tüm seviyeler) | — | 4.148 | — | — |
+| A1–A2 benzersiz kelime başlıkları | 5.200 | 3.392 | %65,2 | 1.808 |
 | Benzersiz kalıp / ifade | 1.400 | 962 | %68,7 | 438 |
-| Ana kelime kaynak kayıtları | — | 4.192 | — | — |
+| Ana kelime kaynak kayıtları | — | 4.252 | — | — |
 | Bu tur eklenen net yeni A1–A2 kelime | — | 60 | — | — |
 
 ### Kelimeler — alt seviyelere göre
 
-Global benzersiz başlık sayısı artikelden bağımsız normalize edilir ve seviyeler arası tekrarlar tek kez sayılır. Güncel takip sayacı global benzersiz başlık sayısını **4.088**, A1–A2 banka sayacını **3.332** olarak gösterir. 5.200 kelimelik hedef yalnızca A1–A2 aktif bankası için izlenir; KAPITEL5 listesi ayrı tutulur. Aşağıdaki tablo uygulamadaki erişilebilir seviye kartlarını gösterir.
+Global benzersiz başlık sayısı artikelden bağımsız normalize edilir ve seviyeler arası tekrarlar tek kez sayılır. Güncel takip sayacı global benzersiz başlık sayısını **4.148**, A1–A2 banka sayacını **3.392** olarak gösterir. 5.200 kelimelik hedef yalnızca A1–A2 aktif bankası için izlenir; KAPITEL5 listesi ayrı tutulur. Aşağıdaki tablo uygulamadaki erişilebilir seviye kartlarını gösterir.
 
 | Alt seviye | Erişilebilir kart |
 |---|---:|
 | A1.1 | 433 |
-| A1.2 | 742 |
-| A2.1 | 1.136 |
-| A2.2 | 1.021 |
+| A1.2 | 757 |
+| A2.1 | 1.161 |
+| A2.2 | 1.041 |
 | B1.1 | 198 |
 | B1.2 | 193 |
 | B2.1 | 212 |
 | B2.2 | 223 |
 | **Toplam** | **4.158** |
 
-WORDS + EXTRA_WORDS + EXTRA2–52 ve B_WORDS kaynaklarında toplam **4.192 ham kelime kaydı** bulunur; KAPITEL5 listesi ayrı olarak 105 kayıttır. Güncel erişilebilir seviye kartı toplamı **4.158**'dir. A1–A2 erişilebilir kart sayıları A1.1 433, A1.2 742, A2.1 1.136 ve A2.2 1.021 olmak üzere toplam **3.332**'dir. **Sayım notu:** Önceki A1–A2 takip sayacı 2.993 iken erişilebilir banka toplamı 2.972 idi. Kaynağı doğrulanamayan 21 kayıtlık farkın hedef ilerlemesini şişirmemesi için A1–A2 sayaç tabanı 2.972'ye çekildi ve Paket 47'nin +60 net artışı eklendi. Global sayaç 3.728 tabanından +60 ile 3.788 olarak korundu; KAPITEL5 ayrı tutulur. Bu, raporlama kapsamını aktif bankayla hizalar; 21 kaydın tarihsel kaynak dosya kök nedeni henüz kesinleştirilmemiştir.
+WORDS + EXTRA_WORDS + EXTRA2–53 ve B_WORDS kaynaklarında toplam **4.252 ham kelime kaydı** bulunur; KAPITEL5 listesi ayrı olarak 105 kayıttır. Güncel erişilebilir seviye kartı toplamı **4.218**'dir. A1–A2 erişilebilir kart sayıları A1.1 433, A1.2 757, A2.1 1.161 ve A2.2 1.041 olmak üzere toplam **3.392**'dir. **Sayım notu:** Önceki A1–A2 takip sayacı 2.993 iken erişilebilir banka toplamı 2.972 idi. Kaynağı doğrulanamayan 21 kayıtlık farkın hedef ilerlemesini şişirmemesi için A1–A2 sayaç tabanı 2.972'ye çekildi ve Paket 47'nin +60 net artışı eklendi. Global sayaç 3.728 tabanından +60 ile 3.788 olarak korundu; KAPITEL5 ayrı tutulur. Bu, raporlama kapsamını aktif bankayla hizalar; 21 kaydın tarihsel kaynak dosya kök nedeni henüz kesinleştirilmemiştir.
 
 ### Kalıplar — alt seviyelere göre
 
@@ -947,4 +947,17 @@ Kalıp kaynaklarında 962 kayıt ve 962 benzersiz ifade bulunur. Tekrarlar temiz
 - Ana kelime kaynak kayıtları **3.428 → 3.488**; KAPITEL5 **105** kayıt olarak korundu. Erişilebilir kart toplamı **3.394 → 3.454**; A1–A2 erişilebilir kart toplamı **2.568 → 2.628**.
 - Uygulama entegrasyonu: `vocabulary-expansion-40.js` hem HTML script zincirine hem ana `DB` havuzuna eklendi. Service Worker çevrimdışı varlık listesine paket 40 eklendi; kabuk önbelleği v62 → **v63** yükseltildi.
 - Statik/sentetik doğrulama: 60 kayıt; seviye dağılımı 10/25/25; zorunlu alanlar; artikel; çoğul/tekil notu; örnek ve Türkçe çeviri; normalize başlık/anlam tekilliği; HTML script ve DB entegrasyon bağlantıları; Service Worker varlık ve sürüm eşleşmesi.
+- Gerçek tarayıcı, mobil cihaz ve Supabase oturumuyla uçtan uca test yapılmadı.
+
+
+## 2 Aralık 2026 — A1–A2 Kelime Paketi 53
+
+- Tema: mutfak gereçleri, mutfak düzeni, küçük ev aletleri, yemek hazırlama ve fırıncılık.
+- Bu tur eklenen kayıt: **60**; seviye dağılımı A1.2 **15**, A2.1 **25**, A2.2 **20**. B1–B2 için yeni içerik üretilmedi.
+- Her kayıtta doğru Almanca başlık ve artikel/cinsiyet, çoğul biçim, Türkçe anlam, doğal Almanca örnek, Türkçe çeviri ve tema alanı bulunur.
+- Adaylar mevcut WORDS, EXTRA_WORDS, EXTRA2–EXTRA52 ve B_WORDS kaynaklarıyla normalize Almanca başlık ve Türkçe anlam üzerinden karşılaştırıldı. Aynı anlamı veren yakın adaylar (ör. Backofen, Mikrowelle, Schneebesen, Sieb, Backpapier, Schneidebrett, Sparschäler, Schöpfkelle, Pfannenwender, Küchenzange, Spülbecken, Vorspeise ve Beilage) pakete alınmadı; seçilen 60 kayıtta başlık ve anlam tekrarı yoktur.
+- Net artış: global benzersiz kelime **4.088 → 4.148**; A1–A2 benzersiz kelime **3.332 → 3.392**. Bu tur eklenen net yeni A1–A2 kelime **60**. 5.200 hedefinde ilerleme **%65,2**, kalan **1.808**.
+- Ana kelime kaynak kayıtları **4.192 → 4.252**; KAPITEL5 **105** kayıt olarak ayrı tutuldu. Erişilebilir kart toplamı **4.158 → 4.218**; A1–A2 erişilebilir kart toplamı **3.332 → 3.392**.
+- Uygulama entegrasyonu: `vocabulary-expansion-53.js` HTML script zincirine ve ana DB havuzuna eklendi. Service Worker çevrimdışı varlık listesine Paket 53 eklendi; kabuk önbelleği v75 → **v76** yükseltildi.
+- Statik/sentetik doğrulama: 60 kayıt; seviye dağılımı 15/25/20; normalize başlık/anlam tekilliği; zorunlu alanlar; artikel/cinsiyet; çoğul; Almanca örnek ve Türkçe çeviri; paket JavaScript sözdizimi; HTML script ve DB entegrasyonu; Service Worker varlık/sürüm eşleşmesi.
 - Gerçek tarayıcı, mobil cihaz ve Supabase oturumuyla uçtan uca test yapılmadı.
