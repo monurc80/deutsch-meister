@@ -1001,3 +1001,24 @@ Kalıp kaynaklarında 962 kayıt ve 962 benzersiz ifade bulunur. Tekrarlar temiz
 - Service Worker çevrimdışı varlık listesine Paket 55 eklendi; kabuk önbelleği **v77 → v78** yükseltildi.
 - Statik/sentetik doğrulama: 60 kayıt; seviye dağılımı 12/28/20; normalize başlık/anlam tekilliği; mevcut bankalarla 0 çakışma; zorunlu alanlar; artikel/cinsiyet uyumu; çoğul veya tekil kullanım notu; Almanca örnek ve Türkçe çeviri; paket JSON/veri yapısı; HTML script/DB entegrasyonu; Service Worker varlık/sürüm eşleşmesi.
 - Gerçek tarayıcı, mobil cihaz ve Supabase oturumuyla uçtan uca test yapılmadı.
+
+## 2 Aralık 2026 — A1–A2 Kelime Paketi 56 (ilerleme kaydı düzeltmesi)
+
+- `vocabulary-expansion-56.js` içinde bulunan 60 kelimelik “Werkzeuge und Heimwerken” paketi önceki commit `b99cfb4` ile uygulamaya zaten eklenmişti; bu bölüm, o committe eksik kalan ilerleme kaydını tamamlar.
+- Seviye dağılımı A1.2 **15**, A2.1 **25**, A2.2 **20**. B1–B2 için yeni içerik üretilmedi.
+- Net artış: global benzersiz kelime **4.268 → 4.328**; A1–A2 benzersiz kelime **3.512 → 3.572**. 5.200 hedefinde ilerleme **%68,7**, kalan **1.628**.
+- Ana kelime kaynak kayıtları **4.372 → 4.432**; erişilebilir kart toplamı **4.338 → 4.398**; A1–A2 erişilebilir kart toplamı **3.512 → 3.572**. KAPITEL5 **105** kayıt olarak ayrı tutuldu.
+- Paket 56'nın 60 kayıt içerdiği ve seviye dağılımı kaynak dosyadan yeniden doğrulandı. Gerçek tarayıcı, mobil cihaz ve Supabase E2E testi yapılmadı.
+
+## 2 Aralık 2026 — A1–A2 Kelime Paketi 57
+
+- Tema: posta ve paket gönderimi; tren yolculuğu ve havaalanı/ uçuş işlemleri.
+- Bu tur eklenen kayıt: **60 net yeni benzersiz A1–A2 kelime**; seviye dağılımı A1.2 **15**, A2.1 **25**, A2.2 **20**. B1–B2 için yeni içerik üretilmedi.
+- Her kayıtta artikel içeren Almanca başlık, ayrı artikel ve cinsiyet, çoğul biçim veya doğal tekil kullanım notu, Türkçe anlam, seviyeye uygun Almanca örnek cümle, Türkçe çeviri ve tema alanı bulunur.
+- Adaylar WORDS, KAPITEL5, B_WORDS, EXTRA_WORDS ve EXTRA2–EXTRA56 bankalarıyla artikelden bağımsız normalize Almanca başlık ve normalize Türkçe anlam üzerinden karşılaştırıldı. **Mevcut başlık çakışması: 0; mevcut anlam çakışması: 0; paket içi başlık ve anlam tekrarı: 0.** Aynı kavramı tekrar edeceği için Briefmarke, Zustellung/Lieferbenachrichtigung, Lieferzeit, Abholstation, Bahnsteig, Durchsage, Bordkarte, Rolltreppe, Zwischenstopp ve Check-in-Schalter gibi adaylar pakete alınmadı.
+- Net artış: global benzersiz kelime **4.328 → 4.388**; A1–A2 benzersiz kelime **3.572 → 3.632**. 5.200 hedefinde ilerleme **%69,8**, kalan **1.568**.
+- Ana kelime kaynak kayıtları **4.432 → 4.492**; erişilebilir kart toplamı **4.398 → 4.458**; A1–A2 erişilebilir kart toplamı **3.572 → 3.632**. KAPITEL5 **105** kayıt olarak ayrı tutuldu.
+- Uygulama entegrasyonu: `EXTRA57_WORDS` HTML script zincirine ve ana DB havuzuna EXTRA56_WORDS sonrasına eklendi. Önceki kayıt sırası, ilerleme kimlikleri, yerel kayıt anahtarı ve Supabase şeması değiştirilmedi.
+- Service Worker çevrimdışı varlık listesine Paket 57 eklendi; kabuk önbelleği **v79 → v80** yükseltildi.
+- Statik/sentetik doğrulama: 60 kayıt; seviye dağılımı 15/25/20; normalize başlık/anlam tekilliği; mevcut bankalarla 0 çakışma; zorunlu alanlar; artikel/cinsiyet uyumu; çoğul veya tekil kullanım notu; Almanca örnek ve Türkçe çeviri; paket JavaScript/veri yapısı; HTML script ve DB entegrasyonu; Service Worker varlık/sürüm eşleşmesi.
+- Gerçek tarayıcı, mobil cihaz ve Supabase oturumuyla uçtan uca test yapılmadı.
