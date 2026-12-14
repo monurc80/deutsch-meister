@@ -332,52 +332,7 @@ window.A1_MIXED_DSI_WORDS = [
  function progress(){
   if(!data.moduleProgress)data.moduleProgress={};
   if(!data.moduleProgress[KEY])data.moduleProgress[KEY]={known:[],missed:[],index:0,mode:'cards',category:'all',answered:0,correct:0,quizIndex:0,revealed:false};
-  const p=data.moduleProgress[KEY,
-["der Kopf","baş; kafa","Vücut ve sağlık","Augen, Ohren, Nase und Mund sind am Kopf.","Gözler, kulaklar, burun ve ağız başta bulunur.","die Köpfe"],
-["die Kopfschmerzen (Pl.)","baş ağrısı","Vücut ve sağlık","Mein Kopf tut weh. Ich habe Kopfschmerzen.","Başım ağrıyor. Baş ağrım var.",""],
-["der Körper","vücut","Vücut ve sağlık","Mein Körper ist fit.","Vücudum zinde.","die Körper"],
-["krank","hasta","Vücut ve sağlık","Wenn du krank bist, musst du zu Hause bleiben.","Hastaysan evde kalmalısın.",""],
-["das Krankenhaus","hastane","Vücut ve sağlık","Er hatte einen Unfall. Er muss ins Krankenhaus.","Kaza geçirdi. Hastaneye gitmesi gerekiyor.","die Krankenhäuser"],
-["die Krankheit","hastalık","Vücut ve sağlık","Husten und Schnupfen sind Krankheiten.","Öksürük ve nezle hastalıklardır.","die Krankheiten"],
-["mehrmals","birkaç kez; defalarca","Zaman","Du kannst es mehrmals versuchen.","Birkaç kez deneyebilirsin.",""],
-["der Meister","şampiyon; usta (erkek)","Spor","Wer ist Deutscher Fußballmeister?","Almanya futbol şampiyonu kim?","die Meister"],
-["die Meisterin","şampiyon; usta (kadın)","Spor","Wer ist Deutsche Meisterin im Hochsprung?","Yüksek atlamada Almanya şampiyonu kim?","die Meisterinnen"],
-["der Mund","ağız","Vücut ve sağlık","Ein Mensch hat einen Mund und eine Nase.","İnsanın bir ağzı ve bir burnu vardır.","die Münder"],
-["müssen","zorunda olmak","Dil bilgisi","Du musst nicht aufstehen.","Ayağa kalkmak zorunda değilsin.","muss, musst, muss"],
-["die Nase","burun","Vücut ve sağlık","Ein Mensch hat eine Nase.","İnsanın bir burnu vardır.","die Nasen"],
-["der Nationalspieler","millî takım oyuncusu (erkek)","Spor","Nenne drei deutsche Fußball-Nationalspieler!","Üç Alman millî futbolcu say!","die Nationalspieler"],
-["nichts","hiçbir şey","Günlük ifadeler","Das ist nichts.","Bu hiçbir şey.",""],
-["das Ohr","kulak","Vücut ve sağlık","Ein Mensch hat zwei Ohren.","İnsanın iki kulağı vardır.","die Ohren"],
-["präsentieren","sunmak; takdim etmek","Okul ve sosyal yaşam","Präsentiert eure Lieblingssportler!","En sevdiğiniz sporcuları sunun!",""],
-["der Profisportler","profesyonel sporcu (erkek)","Spor","Er möchte Profisportler werden.","Profesyonel sporcu olmak istiyor.","die Profisportler"],
-["das Quiz","bilgi yarışması; test","Okul ve sosyal yaşam","Wir machen ein Vokabel-Quiz.","Kelime testi yapıyoruz.","die Quiz"],
-["der Rücken","sırt","Vücut ve sağlık","Vorne ist der Bauch, hinten ist der Rücken.","Önde karın, arkada sırt vardır.","die Rücken"],
-["schlecht","kötü","Günlük ifadeler","Das ist schlecht.","Bu kötü.",""],
-["schlimm","fena; kötü; ciddi","Vücut ve sağlık","Die Schmerzen sind nicht so schlimm.","Ağrılar o kadar kötü değil.",""],
-["der Schmerz","ağrı; acı","Vücut ve sağlık","Ich habe Schmerzen am Rücken.","Sırtımda ağrı var.","die Schmerzen"],
-["seit","-den beri","Zaman","Seit wann lernst du Deutsch?","Ne zamandan beri Almanca öğreniyorsun?",""],
-["der Sieger","kazanan; şampiyon (erkek)","Spor","Der Sieger bekommt einen Preis.","Kazanan bir ödül alır.","die Sieger"],
-["die Siegerin","kazanan; şampiyon (kadın)","Spor","Die Siegerin bekommt einen Preis.","Kadın kazanan bir ödül alır.","die Siegerinnen"],
-["der Spieler","oyuncu (erkek)","Spor","Kennst du drei Spieler von Bayern München?","Bayern Münih'ten üç oyuncu tanıyor musun?","die Spieler"],
-["die Spielerin","oyuncu (kadın)","Spor","Sie ist eine gute Spielerin.","O iyi bir oyuncu.","die Spielerinnen"],
-["der Spitzname","takma ad; lakap","Günlük ifadeler","Sein Spitzname ist Maschine.","Onun lakabı Makine.","die Spitznamen"],
-["die Sportart","spor dalı","Spor","Nenne zehn Sportarten!","On spor dalı say!","die Sportarten"],
-["der Sportler","sporcu (erkek)","Spor","Wer ist dein Lieblingssportler?","En sevdiğin sporcu kim?","die Sportler"],
-["die Sportlerin","sporcu (kadın)","Spor","Sie ist eine bekannte Sportlerin.","O tanınmış bir kadın sporcu.","die Sportlerinnen"],
-["die Tablette","tablet ilaç; hap","Vücut ve sağlık","Er kauft Tabletten gegen Kopfschmerzen.","Baş ağrısına karşı tablet alıyor.","die Tabletten"],
-["das Talent","yetenek","Spor","Sie ist talentiert. Sie hat Talent.","Yetenekli. Yeteneği var.","die Talente"],
-["telefonieren","telefonla konuşmak; aramak","Günlük ifadeler","Sie telefoniert mit ihrer Mutter.","Annesiyle telefonda konuşuyor.",""],
-["der Tipp","tavsiye; ipucu","Günlük ifadeler","Ich gebe dir einen Tipp.","Sana bir tavsiye vereyim.","die Tipps"],
-["um","hakkında; etrafında; saat ...'de","Dil bilgisi","Worum geht es in dem Kapitel?","Bu bölüm ne hakkında?",""],
-["der Unfall","kaza","Ulaşım","Kim sagt, sie hatte einen Fahrradunfall.","Kim bisiklet kazası geçirdiğini söylüyor.","die Unfälle"],
-["wehtun","ağrımak; acımak","Vücut ve sağlık","Mein Kopf tut weh.","Başım ağrıyor.","tut weh, tat weh, hat wehgetan"],
-["werden","olmak; hâline gelmek","Dil bilgisi","Was möchtest du später werden?","İleride ne olmak istersin?","wird, wirst, wird"],
-["wie lange","ne kadar süre","Soru kelimeleri","Wie lange dauert ein Fußballspiel?","Bir futbol maçı ne kadar sürer?",""],
-["wie oft","ne sıklıkla; kaç kez","Soru kelimeleri","Wie oft trainierst du?","Ne sıklıkla antrenman yapıyorsun?",""],
-["der Zahn","diş","Vücut ve sağlık","Ein Mensch hat 32 Zähne.","İnsanın 32 dişi vardır.","die Zähne"],
-["die Zahnschmerzen (Pl.)","diş ağrısı","Vücut ve sağlık","Ich habe Zahnschmerzen.","Dişim ağrıyor.",""]
-
-];['known','missed'].forEach(k=>{if(!Array.isArray(p[k]))p[k]=[]});return p;
+  const p=data.moduleProgress[KEY];['known','missed'].forEach(k=>{if(!Array.isArray(p[k]))p[k]=[]});return p;
  }
  function list(p,modeOverride){
   let a=words().map((w,i)=>({id:'a1dsi_'+i,word:w[0],tr:w[1],group:w[2],example:w[3],exampleTr:w[4],plural:w[5]||'',i}));
