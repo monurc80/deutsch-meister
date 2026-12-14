@@ -191,4 +191,15 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden&&authUser&
 
 // Writing mode reuses the card tab without dropping its tab state.
 const cardsOriginal=cards;cards=function(){return mode==='write'?writeCard():cardsOriginal()};
-</script><script src="./a1-mixed-dsi-module.js?v=2"></script><script>render();restoreAccount();</script></body></html>
+</script><script src="./a1-mixed-dsi-module.js?v=2"></script><script>
+window.addEventListener('error',function(e){
+ const box=document.getElementById('view');
+ if(box)box.innerHTML='<section class="panel warning"><h2>Uygulama hatası</h2><p>'+String(e.message||'Bilinmeyen JavaScript hatası').replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]))+'</p><p class="tiny">Dosya: '+String(e.filename||'').split('/').pop()+' · Satır: '+(e.lineno||'?')+'</p></section>';
+});
+window.addEventListener('unhandledrejection',function(e){
+ const box=document.getElementById('view');
+ if(box)box.innerHTML='<section class="panel warning"><h2>Uygulama bağlantı hatası</h2><p>'+String(e.reason&&e.reason.message||e.reason||'Bilinmeyen hata')+'</p></section>';
+});
+window.setTab=setTab;window.setLevel=setLevel;
+try{render();restoreAccount()}catch(e){const box=document.getElementById('view');if(box)box.innerHTML='<section class="panel warning"><h2>Açılış hatası</h2><p>'+String(e.message||e)+'</p></section>';console.error(e)}
+</script></body></html>
