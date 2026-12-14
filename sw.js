@@ -1,4 +1,4 @@
-const CACHE_NAME='deutsch-meister-shell-v82';
+const CACHE_NAME='deutsch-meister-shell-v83';
 const APP_ASSETS=[
   "./",
   "./index.html",
@@ -91,7 +91,8 @@ const APP_ASSETS=[
   "./b-cefr-assessment.js?v=1",
   "./cefr-speaking.js?v=1",
   "./pronunciation-drills.js?v=1",
-  "./dashboard.js?v=1"
+  "./dashboard.js?v=1",
+  "./a1-mixed-dsi-module.js?v=1"
 ];
 self.addEventListener('install',event=>{
  event.waitUntil((async()=>{
