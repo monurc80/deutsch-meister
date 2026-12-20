@@ -6,29 +6,29 @@ Son kontrol: 20 Aralık 2026
 
 | İçerik | Hedef | Mevcut | İlerleme | Kalan |
 |---|---:|---:|---:|---:|
-| Global benzersiz kelime başlıkları (tüm seviyeler) | — | 4.508 | — | — |
-| A1–A2 benzersiz kelime başlıkları | 5.200 | 3.752 | %72,2 | 1.448 |
+| Global benzersiz kelime başlıkları (tüm seviyeler) | — | 4.568 | — | — |
+| A1–A2 benzersiz kelime başlıkları | 5.200 | 3.812 | %73,3 | 1.388 |
 | Benzersiz kalıp / ifade | 1.400 | 992 | %70,9 | 408 |
-| Ana kelime kaynak kayıtları | — | 4.612 | — | — |
+| Ana kelime kaynak kayıtları | — | 4.672 | — | — |
 | Bu tur eklenen net yeni A1–A2 kelime | — | 60 | — | — |
 
 ### Kelimeler — alt seviyelere göre
 
-Global benzersiz başlık sayısı artikelden bağımsız normalize edilir ve seviyeler arası tekrarlar tek kez sayılır. Güncel takip sayacı global benzersiz başlık sayısını **4.508**, A1–A2 banka sayacını **3.752** olarak gösterir. 5.200 kelimelik hedef yalnızca A1–A2 aktif bankası için izlenir; KAPITEL5 listesi ayrı tutulur. Aşağıdaki tablo uygulamadaki erişilebilir seviye kartlarını gösterir.
+Global benzersiz başlık sayısı artikelden bağımsız normalize edilir ve seviyeler arası tekrarlar tek kez sayılır. Güncel takip sayacı global benzersiz başlık sayısını **4.568**, A1–A2 banka sayacını **3.812** olarak gösterir. 5.200 kelimelik hedef yalnızca A1–A2 aktif bankası için izlenir; KAPITEL5 listesi ayrı tutulur. Aşağıdaki tablo uygulamadaki erişilebilir seviye kartlarını gösterir.
 
 | Alt seviye | Erişilebilir kart |
 |---|---:|
 | A1.1 | 433 |
-| A1.2 | 844 |
-| A2.1 | 1.314 |
-| A2.2 | 1.161 |
+| A1.2 | 859 |
+| A2.1 | 1.339 |
+| A2.2 | 1.181 |
 | B1.1 | 198 |
 | B1.2 | 193 |
 | B2.1 | 212 |
 | B2.2 | 223 |
-| **Toplam** | **4.578** |
+| **Toplam** | **4.638** |
 
-WORDS + EXTRA_WORDS + EXTRA2–59 ve B_WORDS kaynaklarında toplam **4.612 ham kelime kaydı** bulunur; KAPITEL5 listesi ayrı olarak 105 kayıttır. Güncel erişilebilir seviye kartı toplamı **4.578**'dir. A1–A2 erişilebilir kart sayıları A1.1 **433**, A1.2 **844**, A2.1 **1.314** ve A2.2 **1.161** olmak üzere toplam **3.752**'dir. Global benzersiz başlık takip sayacı **4.508**, A1–A2 benzersiz başlık sayacı **3.752**'dir. **Tarihsel sayım notu:** Önceki A1–A2 takip sayacı ile erişilebilir banka arasında 21 kayıtlık fark tespit edilmişti. Bu farkın kaynak dosya düzeyindeki kök nedeni kesinleştirilemediği için hedef ilerlemesi erişilebilir aktif banka tabanından izlenmektedir; kullanıcı ilerleme kimlikleri ve Supabase şeması değiştirilmemiştir. KAPITEL5 ayrı tutulur.
+WORDS + EXTRA_WORDS + EXTRA2–60 ve B_WORDS kaynaklarında toplam **4.672 ham kelime kaydı** bulunur; KAPITEL5 listesi ayrı olarak 105 kayıttır. Güncel erişilebilir seviye kartı toplamı **4.578**'dir. A1–A2 erişilebilir kart sayıları A1.1 **433**, A1.2 **859**, A2.1 **1.339** ve A2.2 **1.181** olmak üzere toplam **3.752**'dir. Global benzersiz başlık takip sayacı **4.508**, A1–A2 benzersiz başlık sayacı **3.752**'dir. **Tarihsel sayım notu:** Önceki A1–A2 takip sayacı ile erişilebilir banka arasında 21 kayıtlık fark tespit edilmişti. Bu farkın kaynak dosya düzeyindeki kök nedeni kesinleştirilemediği için hedef ilerlemesi erişilebilir aktif banka tabanından izlenmektedir; kullanıcı ilerleme kimlikleri ve Supabase şeması değiştirilmemiştir. KAPITEL5 ayrı tutulur.
 
 ### Kalıplar — alt seviyelere göre
 
@@ -1060,3 +1060,13 @@ Kalıp kaynaklarında 962 kayıt ve 962 benzersiz ifade bulunur. Tekrarlar temiz
 - İfade hedefi **962 → 992** olarak güncellendi; 1.400 hedefinde ilerleme **%70,9**, kalan **408**.
 - Service Worker kabuk önbelleği **v83 → v84** yükseltildi.
 - Doğrulama: 30 kayıt, zorunlu alanlar, seviye/li eşleşmesi ve benzersiz kimlikler kontrol edildi. Gerçek tarayıcı ve Supabase uçtan uca testi bu değişiklikte yapılmadı.
+
+
+## 20 Aralık 2026 — A1–A2 Kelime Paketi 60
+
+- Tema: kurs ve etkinlik kayıtları, alışveriş/ödeme, banka işlemleri, iş hayatı, müşteri hizmetleri ve resmî kurum işlemleri.
+- Bu tur **60 net yeni kelime kaydı** eklendi. Seviye dağılımı A1.2 **15**, A2.1 **25**, A2.2 **20**.
+- Her kayıtta Almanca isim, artikel, cinsiyet, çoğul biçimi veya tekil kullanım notu, Türkçe anlam, Almanca örnek cümle, Türkçe çeviri ve tema bulunur.
+- `EXTRA60_WORDS` HTML script yükleme zincirine ve ana kelime havuzuna EXTRA59_WORDS sonrasına eklendi. Service Worker çevrimdışı varlık listesine bağlandı; kabuk önbelleği **v84 → v85** yükseltildi.
+- Takip sayacı: A1–A2 benzersiz kelime **3.752 → 3.812**; 5.200 hedefinde **%73,3**, kalan **1.388**. Global benzersiz başlık sayacı **4.508 → 4.568**; ana kaynak kayıtları **4.612 → 4.672**. Erişilebilir toplam kart sayısı **4.578 → 4.638**.
+- Bu paketteki kayıtlar alan/format ve seviye dağılımı bakımından kontrol edildi. Önceki tüm banka dosyalarıyla tam anlamsal tekrar taraması ve gerçek tarayıcı/Supabase E2E testi bu turda yapılmadı.
