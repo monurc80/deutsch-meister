@@ -58,8 +58,5 @@ window.EXTRA21_PHRASES=[
 {phrase:"Könnten Sie bitte jemanden vorbeischicken?",tr:"Birini gönderebilir misiniz lütfen?",example:"Könnten Sie bitte heute noch jemanden vorbeischicken?",level:"A2.1",li:2,id:"xp25_A2_57"},
 {phrase:"Ich habe den Schaden bereits dem Vermieter gemeldet.",tr:"Hasarı ev sahibine zaten bildirdim.",example:"Ich habe den Schaden bereits dem Vermieter gemeldet und Fotos geschickt.",level:"A2.2",li:3,id:"xp25_A2_58"},
 {phrase:"Bitte schalten Sie das Gerät zuerst aus.",tr:"Lütfen önce cihazı kapatın.",example:"Bitte schalten Sie das Gerät zuerst aus und ziehen Sie den Stecker.",level:"A1.2",li:1,id:"xp25_A2_59"},
-{phrase:"Wir sollten den Energieverbrauch besser kontrollieren.",tr:"Enerji tüketimini daha iyi kontrol etmeliyiz.",example:"Wir sollten den Energieverbrauch besser kontrollieren, um Kosten zu sparen.",level:"A2.2",li:3,id:"xp25_A2_60"},
-{phrase:"Ich trenne Papier, Glas und Verpackungen.",tr:"Kâğıt, cam ve ambalajları ayrı topluyorum.",example:"Zu Hause trenne ich Papier, Glas und Verpackungen.",level:"A1.2",li:1,id:"xp25_A2_61"},
-{phrase:"Könnten wir dafür eine umweltfreundlichere Lösung finden?",tr:"Bunun için daha çevre dostu bir çözüm bulabilir miyiz?",example:"Könnten wir dafür eine umweltfreundlichere Lösung finden, die nicht teurer ist?",level:"A2.2",li:3,id:"xp25_A2_62"},
-{phrase:"Ich versuche, weniger Wasser zu verbrauchen.",tr:"Daha az su tüketmeye çalışıyorum.",example:"Ich versuche, weniger Wasser zu verbrauchen und kürzer zu duschen.",level:"A2.1",li:2,id:"xp25_A2_63"}
+{phrase:"Wir sollten den Energieverbrauch besser kontrollieren.",tr:"Enerji tüketimini daha iyi kontrol etmeliyiz.",example:"Wir sollten den Energieverbrauch besser kontrollieren, um Kosten zu sparen.",level:"A2.2",li:3,id:"xp25_A2_60"}
 ];
