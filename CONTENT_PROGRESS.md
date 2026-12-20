@@ -1,6 +1,6 @@
 # Deutsch Meister — İçerik İlerleme Kaydı
 
-Son kontrol: 2 Aralık 2026
+Son kontrol: 20 Aralık 2026
 
 ## Hedefler ve mevcut durum
 
@@ -8,7 +8,7 @@ Son kontrol: 2 Aralık 2026
 |---|---:|---:|---:|---:|
 | Global benzersiz kelime başlıkları (tüm seviyeler) | — | 4.508 | — | — |
 | A1–A2 benzersiz kelime başlıkları | 5.200 | 3.752 | %72,2 | 1.448 |
-| Benzersiz kalıp / ifade | 1.400 | 962 | %68,7 | 438 |
+| Benzersiz kalıp / ifade | 1.400 | 992 | %70,9 | 408 |
 | Ana kelime kaynak kayıtları | — | 4.612 | — | — |
 | Bu tur eklenen net yeni A1–A2 kelime | — | 60 | — | — |
 
@@ -1050,3 +1050,13 @@ Kalıp kaynaklarında 962 kayıt ve 962 benzersiz ifade bulunur. Tekrarlar temiz
 - Service Worker çevrimdışı varlık listesine Paket 59 eklendi; kabuk önbelleği **v81 → v82** yükseltildi.
 - Statik/sentetik doğrulama: 60 kayıt; seviye dağılımı 15/25/20; normalize başlık ve Türkçe anlam tekilliği 60/60; mevcut bankalarla 0 başlık ve 0 anlam çakışması; zorunlu alanlar; artikel/cinsiyet uyumu; çoğul/tekil kullanım; Almanca örnek ve Türkçe çeviri; paket JavaScript veri yapısı; HTML script/DB entegrasyonu; Service Worker varlık/sürüm eşleşmesi.
 - Gerçek tarayıcı, mobil cihaz ve Supabase oturumuyla uçtan uca test yapılmadı.
+
+
+## 20 Aralık 2026 — A1–A2 İfade Paketi 20
+
+- Bu tur **30 yeni Almanca iletişim kalıbı** eklendi. A1.2, A2.1 ve A2.2 seviyelerinde günlük iletişim, randevu, açıklama isteme, karar bildirme, özür ve resmî iletişim konuları işlendi.
+- Her kayıtta Almanca ifade, Türkçe anlam, bağlamı gösteren Almanca örnek ve sabit ilerleme kimliği bulunur.
+- EXTRA20_PHRASES dizisi uygulamaya eklendi; ifade bankası birleştirmesine ve Service Worker çevrimdışı varlık listesine bağlandı.
+- İfade hedefi **962 → 992** olarak güncellendi; 1.400 hedefinde ilerleme **%70,9**, kalan **408**.
+- Service Worker kabuk önbelleği **v83 → v84** yükseltildi.
+- Doğrulama: 30 kayıt, zorunlu alanlar, seviye/li eşleşmesi ve benzersiz kimlikler kontrol edildi. Gerçek tarayıcı ve Supabase uçtan uca testi bu değişiklikte yapılmadı.
