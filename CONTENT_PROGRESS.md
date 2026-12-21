@@ -10,7 +10,7 @@ Son kontrol: 20 Aralık 2026
 | A1–A2 benzersiz kelime başlıkları | 5.200 | 3.932 | %75,6 | 1.268 |
 | Benzersiz kalıp / ifade | 1.400 | 1.052 | %75,1 | 348 |
 | Ana kelime kaynak kayıtları | — | 4.792 | — | — |
-| Bu tur eklenen net yeni A1–A2 kelime | — | 60 | — | — |
+| Bu tur eklenen net yeni A1–A2 kelime | — | 120 | — | — |
 
 ### Kelimeler — alt seviyelere göre
 
