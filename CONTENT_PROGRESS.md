@@ -28,7 +28,7 @@ Global benzersiz başlık sayısı artikelden bağımsız normalize edilir ve se
 | B2.2 | 223 |
 | **Toplam** | **4.758** |
 
-WORDS + EXTRA_WORDS + EXTRA2–61 ve B_WORDS kaynaklarında toplam **4.792 ham kelime kaydı** bulunur; KAPITEL5 listesi ayrı olarak 105 kayıttır. Güncel erişilebilir seviye kartı toplamı **4.578**'dir. A1–A2 erişilebilir kart sayıları A1.1 **433**, A1.2 **898**, A2.1 **1.399** ve A2.2 **1.202** olmak üzere toplam **3.752**'dir. Global benzersiz başlık takip sayacı **4.508**, A1–A2 benzersiz başlık sayacı **3.752**'dir. **Tarihsel sayım notu:** Önceki A1–A2 takip sayacı ile erişilebilir banka arasında 21 kayıtlık fark tespit edilmişti. Bu farkın kaynak dosya düzeyindeki kök nedeni kesinleştirilemediği için hedef ilerlemesi erişilebilir aktif banka tabanından izlenmektedir; kullanıcı ilerleme kimlikleri ve Supabase şeması değiştirilmemiştir. KAPITEL5 ayrı tutulur.
+WORDS + EXTRA_WORDS + EXTRA2–61 ve B_WORDS kaynaklarında toplam **4.792 ham kelime kaydı** bulunur; KAPITEL5 listesi ayrı olarak 105 kayıttır. Güncel erişilebilir seviye kartı toplamı **4.758**'dir. A1–A2 erişilebilir kart sayıları A1.1 **433**, A1.2 **898**, A2.1 **1.399** ve A2.2 **1.202** olmak üzere toplam **3.932**'dir. Global benzersiz başlık takip sayacı **4.688**, A1–A2 benzersiz başlık sayacı **3.932**'dir. **Tarihsel sayım notu:** Önceki A1–A2 takip sayacı ile erişilebilir banka arasında 21 kayıtlık fark tespit edilmişti. Bu farkın kaynak dosya düzeyindeki kök nedeni kesinleştirilemediği için hedef ilerlemesi erişilebilir aktif banka tabanından izlenmektedir; kullanıcı ilerleme kimlikleri ve Supabase şeması değiştirilmemiştir. KAPITEL5 ayrı tutulur.
 
 ### Kalıplar — alt seviyelere göre
 
